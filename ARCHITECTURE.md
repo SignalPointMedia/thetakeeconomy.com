@@ -261,3 +261,4 @@ signal-archive/
 | 2026-08-19 | Mid-session reflow restricted to reader-triggered actions (CLS) | Decided (§5.2) |
 | 2026-08-19 | In-browser LLM inference beyond bounded tasks out of scope for v1 | Decided |
 | 2026-08-19 | Code exists only in local git; not yet pushed to GitHub | **Action required** |
+| 2026-08-27 | Front end pushed to GitHub (initially as a separate `signal-archive` repo), then merged into this repo alongside the box-skill architecture | Resolved |

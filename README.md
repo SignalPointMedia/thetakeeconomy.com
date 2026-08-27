@@ -8,32 +8,63 @@ template per content type.
 
 ## Status
 
-This repository holds:
+This repository now holds both the live front end and the architecture
+docs, merged 2026-08-27 from two previously separate repos (the working
+front end had ended up in `signal-archive`, an earlier working name for
+this project, while the architecture skeleton was built here):
 
+- `index.html` / `issue.html` / `builder.html` / `app.js` / `builder.js`
+  / `reader.js` / `data.js` / `style.css` / `base.css` / `reader.css` /
+  `builder.css` / `assets/` — the real, working front end.
 - `ARCHITECTURE.md` — the consolidated v1.0 architecture spec (box
   system, box-skill model, attention engine, build pipeline).
 - `skills/` — draft `SKILL.md` skeletons for the four narrative box
-  types, plus the reference-image pointer format.
-- `prototype/` — earlier single-file HTML bundles kept as historical
-  reference; they predate the skill-driven architecture and are **not**
-  the current front end.
+  types, plus the reference-image pointer format. Not yet wired up to
+  the front end above — the front end still hardcodes `content-box--*`
+  layout in `app.js`/`style.css` rather than compiling from these skills.
+- `prototype/` — superseded, single-file HTML bundles kept only as
+  historical reference.
 
-The real front-end split described in `ARCHITECTURE.md` §8
-(`index.html` / `app.js` / `style.css` / `data.js` / `builder.html`) is
-still not in this repo — bring that over from wherever the live working
-copy currently is before this becomes the canonical, versioned home for
-the project. Per `ARCHITECTURE.md`'s own decisions log, the code
-previously existed only in local git and had not been pushed anywhere
-durable; this repo (and adding the live front end next) is the fix for
-that.
+## Pages
+
+| File | Description |
+|---|---|
+| `index.html` | Catalog/index page — a gallery of boxes sized by weight; resize handles cycle sm/md/lg/xl and the grid reflows. Filter chips, dark mode, full SEO metadata (Open Graph, JSON-LD `CollectionPage`). |
+| `issue.html` | Single-issue page — an Archive.org-style flipbook reader (two-page spread, thumbnails, deep-zoom modal) plus a boxed-content section demonstrating headline/image/body/ad/quote/meta box types. |
+| `builder.html` | "Box Builder" — the AI-authoring concept tool: Audio/Video/Image/AI skill folders hold discoverable references; selecting one renders a live preview using the same box templates as `issue.html`. |
+
+Known open item (from the original build): `issue.html` is a standalone
+flipbook destination page, but the goal per `ARCHITECTURE.md` §3 is for
+page-turning to be a scroll-driven overlay on top of normal boxed pages,
+not a separate page you navigate to. That reconciliation hasn't been
+done yet.
+
+## Running locally
+
+No build step — static files only.
+
+```bash
+python3 -m http.server 3000
+```
+
+Then open `http://localhost:3000/index.html`. Use `python3 -m http.server`,
+not `npx serve --single` — the latter 301-redirects and strips query
+strings, which breaks issue navigation (`issue.html?v=12`).
 
 ## Layout
 
 ```
-ARCHITECTURE.md — consolidated architecture spec (source of truth)
-skills/          — box-type skills (feature-story, dossier, interview, field-note)
-docs/            — supporting specs (reference-image pointer format, etc.)
-prototype/       — historical single-file HTML bundles, pre-skill-driven-box
+index.html / issue.html / builder.html   Pages
+base.css / style.css                     Design tokens, typography, box-weight grid
+reader.css / reader.js                   Flipbook reader + deep-zoom modal
+builder.css / builder.js                 Box Builder tool
+app.js                                    Theme toggle, mobile nav, gallery reflow logic
+data.js                                   Sample catalog, issue, and builder reference data
+assets/covers/, assets/scans/            Generated cover art and spread scans
+ARCHITECTURE.md                          Consolidated architecture spec (source of truth)
+skills/                                   Box-type skills (feature-story, dossier, interview, field-note)
+docs/                                     Supporting specs (reference-image pointer format, etc.)
+prototype/                                Superseded single-file HTML bundles
 ```
 
 See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the full spec,

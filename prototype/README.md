@@ -1,11 +1,12 @@
-# Prototype (pre-skill-driven-box)
+# Prototype (superseded)
 
-These are single-file HTML bundles generated in earlier working sessions,
-kept here as historical/reference material. They predate — and do not yet
+**Superseded 2026-08-27:** the real, multi-file front end (`index.html`,
+`issue.html`, `builder.html`, `app.js`, etc.) now lives at the repo root
+— merged in from the `signal-archive` repo, which held the actual working
+code. The single-file bundles below are earlier, rougher exports and are
+kept only as historical/reference material. They predate — and do not
 implement — the skill-driven box architecture described in
-[`/ARCHITECTURE.md`](../ARCHITECTURE.md). Per that spec's Known Gaps log
-(2026-08-19), this code previously existed only in local git and had not
-been pushed anywhere durable; this repo is the fix for that.
+[`/ARCHITECTURE.md`](../ARCHITECTURE.md).
 
 - **`The-Signal-Archive.html`** — early catalog/index prototype under the
   project's earlier working name "Signal Archive" (superseded by
@@ -15,8 +16,6 @@ been pushed anywhere durable; this repo is the fix for that.
   instance (a "Deep Dive" episode box) from the Box Builder authoring
   tool, useful as a reference for what a composed box output looks like.
 
-Neither file should be treated as the current front end. The real
-front-end split (`index.html` / `app.js` / `style.css` / `data.js` /
-`builder.html`, per `/ARCHITECTURE.md` §8) has not been added to this
-repo yet — bring that over next, from wherever the live working copy
-currently is.
+Neither file should be treated as the current front end — use the real
+`index.html` / `app.js` / `style.css` / `data.js` / `builder.html` at the
+repo root instead.
