@@ -21,17 +21,20 @@ progressive disclosure model:
 
 | box type | status | one-line purpose |
 |---|---|---|
-| `feature-story` | draft skeleton | Single-subject long-form narrative with a hero image |
+| `feature-story` | draft, real layout grammar carried over from prior work | Single-subject long-form narrative with a hero image |
 | `dossier` | draft skeleton | Multi-source investigative piece with timeline + citations |
 | `interview` | draft skeleton | Q&A transcript with a subject headshot |
-| `field-note` | draft skeleton, description unconfirmed | Working guess: short-form dispatch/observation |
+| `field-note` | draft skeleton, box type confirmed | Short-form dispatch (confirmed by `/ARCHITECTURE.md` §2.3) |
 
 None of these are implementation-complete. Layout grammar, typography, and
-SEO rules are all `TODO` placeholders — only the folder shape and the
-reference-image pointer format are settled. `field-note` additionally has
-an unconfirmed `description`, since its content shape was never specified
-in prior discussion; don't rely on it for real router matching until
-someone confirms it.
+SEO rules are mostly `TODO` placeholders — `feature-story` has real layout
+rules carried over from an earlier retrofit draft, the rest don't yet.
+See [`/ARCHITECTURE.md`](../ARCHITECTURE.md) for the consolidated spec
+these box types are drawn from, including the full box-type list (this
+repo only has skill folders for the four narrative/content types so far —
+media boxes like `image`/`video`/`audio`/`gallery` and system boxes like
+`algorithm`/`authoring` are named in the spec but have no skill folder
+yet).
 
 ## Reference-image pointers
 

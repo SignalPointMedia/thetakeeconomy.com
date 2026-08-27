@@ -1,12 +1,11 @@
 ---
 name: field-note
 description: >
-  UNCONFIRMED DRAFT — placeholder only. Working guess: a short-form
-  dispatch/observation box, shorter than feature-story and without the
+  Box skill for short-form dispatches. Router match: brief, single-item
+  observational pieces, shorter than a feature-story and without the
   multi-source structure of dossier or the Q&A structure of interview.
-  This description has not been confirmed and should not be relied on for
-  router matching until reviewed, since the router's only signal at
-  discovery time is this text.
+  Confirmed by ARCHITECTURE.md §2.3 (2026-08-19): "field-note — short-form
+  dispatch."
 box_type: field-note
 version: 0.1.0
 status: draft
@@ -14,15 +13,15 @@ status: draft
 
 # Field Note Box
 
-Status: DRAFT skeleton, description UNCONFIRMED — this box type was named
-alongside feature-story, dossier, and interview in earlier discussion, but
-its layout grammar and exact content shape were never specified. Confirm
-the actual definition before writing real router-matching copy or layout
-rules; everything below is a structural placeholder only.
+Status: DRAFT skeleton. The box type itself is confirmed
+(`/ARCHITECTURE.md` §2.3: "field-note — short-form dispatch"), but exact
+length bounds, layout grammar, and typography are not yet specified —
+those below are still placeholders pending confirmation.
 
 ## Layout grammar
 
-- TODO — needs definition.
+- TODO — needs definition (length bounds, image treatment, whether it
+  supports pull-quotes).
 
 ## Typography constraints
 

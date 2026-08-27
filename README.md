@@ -8,20 +8,35 @@ template per content type.
 
 ## Status
 
-This repository currently holds the **skill architecture skeleton only**:
-folder structure, draft `SKILL.md` files, and the reference-image pointer
-format. The site's actual front end (`index.html`, `issue.html`,
-`app.js`, `style.css`, etc.) and the working prototype are not yet in
-this repo — bring those over from wherever they currently live before
-this becomes the canonical, versioned home for the project.
+This repository holds:
+
+- `ARCHITECTURE.md` — the consolidated v1.0 architecture spec (box
+  system, box-skill model, attention engine, build pipeline).
+- `skills/` — draft `SKILL.md` skeletons for the four narrative box
+  types, plus the reference-image pointer format.
+- `prototype/` — earlier single-file HTML bundles kept as historical
+  reference; they predate the skill-driven architecture and are **not**
+  the current front end.
+
+The real front-end split described in `ARCHITECTURE.md` §8
+(`index.html` / `app.js` / `style.css` / `data.js` / `builder.html`) is
+still not in this repo — bring that over from wherever the live working
+copy currently is before this becomes the canonical, versioned home for
+the project. Per `ARCHITECTURE.md`'s own decisions log, the code
+previously existed only in local git and had not been pushed anywhere
+durable; this repo (and adding the live front end next) is the fix for
+that.
 
 ## Layout
 
 ```
-skills/     — box-type skills (feature-story, dossier, interview, field-note)
-docs/       — architecture specs (reference-image pointer format, etc.)
+ARCHITECTURE.md — consolidated architecture spec (source of truth)
+skills/          — box-type skills (feature-story, dossier, interview, field-note)
+docs/            — supporting specs (reference-image pointer format, etc.)
+prototype/       — historical single-file HTML bundles, pre-skill-driven-box
 ```
 
-See [`skills/README.md`](skills/README.md) for the box-skill model and
+See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the full spec,
+[`skills/README.md`](skills/README.md) for the box-skill model, and
 [`docs/reference-image-pointer-format.md`](docs/reference-image-pointer-format.md)
 for how reference images are addressed and resolved.
