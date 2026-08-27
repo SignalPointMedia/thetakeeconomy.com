@@ -1,0 +1,14 @@
+{
+  "box_type": "feature-story",
+  "skill_version": "0.1.0",
+  "images": [
+    {
+      "ref_key": "hero-default",
+      "file": "reference/images/hero-default.jpg",
+      "purpose": "Default hero crop for the lead image slot",
+      "ratio": "16:9",
+      "alt_text": "PLACEHOLDER - replace before use",
+      "status": "placeholder"
+    }
+  ]
+}

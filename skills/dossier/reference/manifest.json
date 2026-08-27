@@ -1,0 +1,14 @@
+{
+  "box_type": "dossier",
+  "skill_version": "0.1.0",
+  "images": [
+    {
+      "ref_key": "timeline-default",
+      "file": "reference/images/timeline-default.jpg",
+      "purpose": "Default header treatment for the timeline block",
+      "ratio": "16:9",
+      "alt_text": "PLACEHOLDER - replace before use",
+      "status": "placeholder"
+    }
+  ]
+}
