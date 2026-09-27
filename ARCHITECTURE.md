@@ -1,8 +1,8 @@
 # Signal Archive — Consolidated Architecture
 
-**Status:** v1.0 — consolidated spec
+**Status:** v1.1 — consolidated spec
 **Author:** Colin Mattis, SignalPoint Media Group
-**Last updated:** 2026-08-19
+**Last updated:** 2026-09-27
 
 This document merges the corrected product concept, the box-skill system, the
 attention lifecycle, and the build pipeline into a single source of truth. It
@@ -63,7 +63,12 @@ Each box independently supports a subset of:
 - `interview` — Q&A structure with speaker attribution
 - `dossier` — multi-source investigative piece (timeline, citation blocks)
 - `field-note` — short-form dispatch
-- `image` / `video` / `audio` / `gallery` — media boxes
+- `image` / `video` / `audio` / `gallery` — native media boxes (self-hosted or
+  direct-file assets; deep zoom, TTS, and mode-switching all apply per §2.2)
+- `video-embed` / `audio-embed` — third-party platform embeds (YouTube,
+  YouTube Shorts, Instagram Reels, Spotify, TikTok pending validation). A
+  distinct type from `video`/`audio` because the capability manifest is
+  constrained by the source platform, not by this system — see §4.4.
 - `ad` — classified/house ad (also a box; participates in reflow)
 - `pull-quote` — standalone emphasis box
 - `meta` — issue/catalog information
@@ -132,6 +137,71 @@ deliberate: one disclosure ladder serves both.
 At compose time the router sees only Tier-1 metadata for all installed box
 skills and matches incoming content to the correct box type. No hardcoded
 per-type templates in the pipeline — the skill owns the presentation logic.
+
+### 4.4 Third-party embed skills
+
+**Correction, 2026-09-27:** `video-embed`/`audio-embed` are not thin wrappers
+around the native `video`/`audio` boxes. Each source platform imposes real
+constraints the router and the box shell must both respect. Findings below
+are verified against each platform's own documentation, not assumed from the
+native-media capability manifest in §2.2.
+
+#### Platform findings (verified 2026-09-27)
+
+| Platform | Native aspect | Embed mechanism | Height control | Notes / constraints |
+|---|---|---|---|---|
+| YouTube (long-form) | 16:9 | `<iframe>`, direct URL — no API key | Box-controlled | CSS `aspect-ratio` wrapper, `width:100%`/`height:100%` iframe. Resizes cleanly to any container. |
+| YouTube Shorts | 9:16 | `<iframe>` via `youtube-nocookie.com/embed/ID` — no API key | Box-controlled | Must use a 9:16 wrapper, not 16:9 — a portrait video in a landscape box letterboxes or crops. Aspect ratio is dictated by source format, not a design choice per instance. |
+| Instagram Reels | 9:16 | oEmbed (`GET /instagram_oembed`) + `embed.js` | **Content-controlled** | Requires a Meta app access token and Meta App Review before oEmbed will return anything — a real setup dependency, not just a code path. Script computes its own height from post length; the box cannot set height, only max-width (`maxwidth` param). Static feed posts are out of scope — Reels only. |
+| Spotify (audio) | n/a | iframe API or oEmbed | Box-controlled | Most flexible of the five — height/width adjustable via the iframe API or embed-creation menu, no fixed aspect ratio. No API key required for basic embed. |
+| TikTok | 9:16 | oEmbed → `<blockquote>` + async `embed.js` | **Unverified — pending live test** | oEmbed metadata reports `width: 100%`, but the generated `<blockquote>` carries an inline `max-width: 605px; min-width: 325px`. Whether that cap survives in practice (script may override it, or may not) has not been confirmed against live rendering. **Router rule: if the live-render test shows the 605px cap holds, drop `tiktok` as a supported embed source rather than ship a box that silently refuses to fill its container.** |
+
+#### Rendering modes
+
+This forces a real fork in the `video-embed`/`audio-embed` skill's template logic that does not exist for native media boxes:
+
+- **Box-controlled height** (YouTube, YouTube Shorts, Spotify) — the skill sets
+  the aspect ratio, the wrapper locks it, the embed fills at 100%/100%.
+  Standard grid sizing rules from §5 apply unmodified.
+- **Content-controlled height** (Instagram Reels) — the skill sets width only;
+  the platform's own script computes height from caption length and post
+  type. The grid row for this box must be `auto` height, not a fixed
+  weight-derived row-span — §5's grid-weight model needs an explicit
+  exception path for this box type, not a workaround at render time.
+
+#### Aspect-ratio rule
+
+The box's aspect ratio matches its content's native orientation — this is a
+specification, not a per-instance design decision. A Shorts/Reels box is a
+9:16 box. A YouTube long-form box is 16:9. There is no case where the box
+should pick a ratio independent of the source format; doing so produces
+letterboxing or cropping with no offsetting benefit.
+
+#### Pipeline addition: chosen story → published embed box
+
+Extends the general compose pipeline (§7) for this box family specifically:
+
+1. **Input** — editor or discovery process supplies a source URL.
+2. **Platform detection** — parse the URL to identify platform + content
+   type (`youtube-long`, `youtube-shorts`, `instagram-reel`, `spotify-audio`,
+   `tiktok` pending §4.4 validation). Determines the oEmbed/API call, the
+   aspect ratio, and the rendering mode below.
+3. **Fetch embed data** — call the platform's oEmbed endpoint or construct
+   the iframe URL directly (YouTube needs neither key nor token; Instagram
+   Reels needs a Meta app access token + App Review approval in place
+   *before* this box type can go live at all — a credentialing dependency,
+   not a code dependency).
+4. **Metadata capture** — title, thumbnail, author/creator, publish date
+   from the oEmbed response, feeding both the box caption and the §5
+   attention-engine inputs (recency, etc.) without manual re-entry.
+5. **Box instantiation** — `{platform, contentType, embedId|embedHtml,
+   aspectRatio, renderMode, metadata, sourceUrl}`.
+6. **Render** — box-controlled types get the CSS aspect-ratio wrapper;
+   content-controlled types (Reels) get width-only constraint with grid row
+   set to `auto`.
+7. **Placement** — box drops into either a topic page's fixed lineup or the
+   attention-weighted gallery (§5), per whichever page composition calls it.
+8. **Publish** — committed to content data, site rebuilds per §7.
 
 ---
 
@@ -262,3 +332,7 @@ signal-archive/
 | 2026-08-19 | In-browser LLM inference beyond bounded tasks out of scope for v1 | Decided |
 | 2026-08-19 | Code exists only in local git; not yet pushed to GitHub | **Action required** |
 | 2026-08-27 | Front end pushed to GitHub (initially as a separate `signal-archive` repo), then merged into this repo alongside the box-skill architecture | Resolved |
+| 2026-09-27 | `video-embed`/`audio-embed` box types added (§2.3, §4.4): third-party platform embeds (YouTube, YouTube Shorts, Instagram Reels, Spotify, TikTok) verified against each platform's documentation. Native `video`/`audio` boxes unaffected — this is a new type, not a redefinition. | Decided (§4.4) |
+| 2026-09-27 | Box-controlled vs. content-controlled height established as a required fork in embed-skill template logic — Instagram Reels cannot be forced into a fixed-height grid row; §5's grid-weight model needs an `auto`-height exception for this box type | Decided (§4.4) |
+| 2026-09-27 | TikTok embed viability unresolved — oEmbed metadata claims `width: 100%` but generated markup carries an inline 605px max-width cap; live-render test required before TikTok ships as a supported source | **Action required** |
+| 2026-09-27 | Instagram Reels embed requires a Meta app access token + App Review approval — this is a credentialing dependency that must be in place before that box type can go live, independent of code readiness | **Action required** |
