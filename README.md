@@ -25,6 +25,12 @@ this project, while the architecture skeleton was built here):
 - `prototype/` — superseded, single-file HTML bundles kept only as
   historical reference.
 
+## Operations
+
+- [`CHARTER.md`](CHARTER.md): the Editorial Charter. These are the reader-facing promises every issue is checked against before it publishes.
+- [`ops/tte-webmaster/`](ops/tte-webmaster/SKILL.md): the webmaster skill (Fugue Voice I). It covers take intake, issue composition, verification, and site health.
+- Takes come in through the **Submit a take** issue form and are tracked in `takes/`; issue plans live in `issues/`.
+
 ## Pages
 
 | File | Description |

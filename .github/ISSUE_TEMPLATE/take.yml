@@ -1,0 +1,48 @@
+name: Submit a take
+description: Hand the webmaster a take for a future issue of The Take Economy.
+title: "Take: "
+labels: ["take"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The webmaster will restate this take, list the facts it depends on, and propose a box. Nothing is built until you reply `confirm`.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source links
+      description: One per line. Articles, videos, posts, documents. Attach files below if there is no link.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: take
+    attributes:
+      label: The take
+      description: What is the argument or angle? Your words are kept as the framing.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: Optional. Why readers should care, or what the coverage is missing.
+  - type: dropdown
+    id: box
+    attributes:
+      label: Box type
+      description: Optional. Leave as "Webmaster decides" if unsure.
+      options:
+        - Webmaster decides
+        - Feature (long-form)
+        - Dossier (multi-source, timeline, citations)
+        - Interview
+        - Field note (place, date, point)
+        - Video embed
+        - Audio embed
+      default: 0
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Files and notes
+      description: Optional. Drag files here (PDFs, images, audio) or add anything else the webmaster should know.
