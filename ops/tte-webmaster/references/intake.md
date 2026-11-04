@@ -23,7 +23,13 @@ Read this when an issue is labeled `take` or when Colin confirms one.
 **Concerns:** <weak sourcing, disputes (Charter C-04), embed limits (C-16), or "none">
 
 Reply `confirm` or correct any line. Charter status: <CANONICAL | PROPOSAL>.
+
+— TTE webmaster <!-- tte-webmaster -->
 ```
+
+## Signature
+
+The webmaster posts from the same GitHub account Colin uses. So every comment it posts on GitHub must end with the line `— TTE webmaster <!-- tte-webmaster -->`. The intake automation ignores signed comments. A comment without the signature is treated as Colin's.
 
 ## claims.yaml format
 
