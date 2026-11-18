@@ -2,7 +2,7 @@
 
 Concept spec for thetakeeconomy.com. Builds on the existing box-based magazine architecture, attention engine, and scroll-as-page-turn layer in `SignalPointMedia/thetakeeconomy`.
 
-Status: PROPOSAL, revision 3. Nothing here is built yet.
+Status: PROPOSAL, revision 3. Nothing here is built yet, except the citation template and neutral-voice lint ([citation-template.md](citation-template.md)).
 
 Revision 2 changes: the paying entity is never named anywhere on the site; the claim we make is algorithmic amplification detection; canonical tags go from mirror pages to the current take (business decision); appointee lifetime-opinion skills added (Section 5a).
 
@@ -59,6 +59,8 @@ Each take box carries an **Amplification signal** badge. Clicking it explains ho
 ### The guardrail on deliverers
 
 Deliverers are named, because their delivery is the example. Showing a named streamer or outlet in a "paid to carry this take" selector is a factual claim about that source. Include a source only when there's a record of payment, such as a sponsorship disclosure on the content, a public filing, or a paid-placement label. The record stays internal and isn't shown. Algorithmic amplification patterns are enough to flag the narrative, but not enough to label a specific named source as paid.
+
+This is enforced in code. In a source record, `deliverer.paid_delivery: true` fails validation unless `internal.payment_record_ref` is set, and no rendered output ever contains the `internal` block. See the [citation template](citation-template.md).
 
 ---
 

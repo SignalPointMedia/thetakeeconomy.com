@@ -17,6 +17,7 @@ Post the report below as a PR comment. Do not fix anything yourself.
 ## Checks that need a method
 
 - **C-01/C-03**: every factual sentence in a box maps to a ledger claim with `verified` status, and every source link returns HTTP 200.
+- **C-06**: run `python scripts/tte_cite.py check` on the branch. Any lint hit is a FAIL. List every `neutral_overrides` entry in the evidence column, with its reason, so Colin sees each exception.
 - **C-17**: the pull-quote text is found verbatim in the linked story.
 - **C-24**: measure CLS with Lighthouse or a Playwright PerformanceObserver on page load and on scroll; it must be below 0.1.
 - **C-33/C-34**: list every script and request origin on the page. Any origin other than the site itself, the font host, or a click-to-load embed after the reader clicks counts as a FAIL.

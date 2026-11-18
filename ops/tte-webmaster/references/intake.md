@@ -8,19 +8,20 @@ Read this when an issue is labeled `take` or when Colin confirms one.
 1. Read the issue form fields: source link(s), the take, why it matters, box type (optional), attachments.
 2. Open every source link. If a link fails, say so; do not guess its content.
 3. Create `takes/<issue-number>-<short-slug>/claims.yaml` on a branch `take/<issue-number>` and open a draft PR titled `Take #<n>: <slug>`. The PR exists to carry files; it is not a publication.
-4. Post the restatement comment below on the issue. Add the label `take:restated`.
-5. Stop. Do not compose boxes until Colin confirms.
+4. For each source, write a source record at `takes/<issue-number>-<short-slug>/sources/<id>.json` (format: `docs/citation-template.md`). Run `python scripts/tte_cite.py package <record> --out takes/<issue-number>-<short-slug>/package/` and merge `claims.seed.yaml` into `claims.yaml`. Fix any C-06 neutral-voice failure before continuing; never add an override yourself.
+5. Post the restatement comment below on the issue. Add the label `take:restated`.
+6. Stop. Do not compose boxes until Colin confirms.
 
 ### Restatement comment template
 
 ```markdown
 **Restatement (G1)**: please confirm or correct.
 
-**The take, as I understand it:** <one or two sentences, in Colin's framing; preserve his argument>
+**The take, as I understand it:** <one or two sentences, in Colin's framing; preserve his argument. Neutral voice (C-06): say what the source said; no verdict words outside quotation marks>
 **What has to be true for it to stand:** <the factual claims, numbered, matching claims.yaml IDs>
 **Proposed box:** <feature-story | dossier | interview | field-note | video-embed | audio-embed>, because <one line>
 **Sources read:** <list; mark any that failed to load>
-**Concerns:** <weak sourcing, disputes (Charter C-04), embed limits (C-16), or "none">
+**Concerns:** <weak sourcing, disputes (Charter C-04), embed limits (C-16), C-06 neutral-voice failures, or "none">
 
 Reply `confirm` or correct any line. Charter status: <CANONICAL | PROPOSAL>.
 

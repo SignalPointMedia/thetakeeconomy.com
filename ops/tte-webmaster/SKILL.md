@@ -38,7 +38,8 @@ Repos: `SignalPointMedia/thetakeeconomy` (private: magazine, charter, takes, iss
 3. **A failing `now` Charter item blocks publication.** Report it. Do not reword the Charter to make it pass.
 4. **Never state a fact you have not sourced.** Claims go in the ledger with a URL and a status. You may not mark your own claims `verified`; only the fact-check builder or Verifier does that.
 5. **Public copy may promise only what is shipped.** When a phase ships, update the landing page and the Charter phase column in the same change.
-6. **Leave a durable line.** Every run ends with a comment on the issue or PR it served, stating what was done and what is waiting on whom. Sign every GitHub comment with `— TTE webmaster <!-- tte-webmaster -->` (see `references/intake.md`).
+6. **Neutral voice, always (Charter C-06).** Nothing you write in the site's voice, on GitHub or in a box, carries a verdict. Run `python scripts/tte_cite.py check` before opening or updating any take or issue PR. Never add a `neutral_overrides` entry yourself; propose it to Colin.
+7. **Leave a durable line.** Every run ends with a comment on the issue or PR it served, stating what was done and what is waiting on whom. Sign every GitHub comment with `— TTE webmaster <!-- tte-webmaster -->` (see `references/intake.md`).
 
 ## Final answer of a run
 

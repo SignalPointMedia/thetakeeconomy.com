@@ -1,6 +1,6 @@
 # The Take Economy — Editorial Charter
 
-**Status:** CANONICAL (approved 2026-11-04 by Colin Mattis)
+**Status:** CANONICAL (approved 2026-11-04 by Colin Mattis; amended 2026-11-10, C-06)
 **Owner (root composer):** Colin Mattis
 **Steward (Voice I):** the webmaster — any session running `ops/tte-webmaster`
 **Source of the promises:** the public landing page at https://thetakeeconomy.com (repo `SignalPointMedia/thetakeeconomy.com`) and `ARCHITECTURE.md` in this repo.
@@ -29,6 +29,7 @@ If an item here conflicts with `ARCHITECTURE.md`, the charter wins on what reade
 | C-03 | Sources are visible to the reader. | Each box that states facts shows its sources to the reader as links, through a citation block or inline links. Links resolve at publish time. | now |
 | C-04 | Disputed facts are shown as disputed. | When credible sources conflict, the box states the conflict and cites both sides. It does not pick one silently. | now |
 | C-05 | Corrections are public. | A post-publish correction is made in place with a dated correction note on the box. It is also logged in `issues/<issue>/CORRECTIONS.md`. | now |
+| C-06 | Our own words carry no verdict. | Every field written in the site's voice passes `python scripts/tte_cite.py check`: source-record restatements, research questions, and clip labels; `claims.yaml` claim text; and built issue pages. The terms in `ops/tte-webmaster/references/neutral-terms.json` (for example *allegation*, *claims that*, *admits*, *slams*, *debunked*) may appear only inside an attributed quotation of the source's own words, or with a `neutral_overrides` entry approved by Colin. The Verifier lists every override. | now |
 
 ## B. The site is the magazine
 
@@ -84,3 +85,4 @@ This charter is CANONICAL once approved. Voices (agents, Claude, Perplexity) res
 | Date | Change | Approved by |
 |---|---|---|
 | 2026-11-04 | Initial charter approved with rulings O-1 to O-3 as recommended | Colin Mattis |
+| 2026-11-10 | Added C-06 (neutral voice), enforced by `scripts/tte_cite.py` and the `tte-check` workflow. Requested by Colin. | Colin Mattis, by merging the amendment PR |
