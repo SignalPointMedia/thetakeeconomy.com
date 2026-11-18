@@ -1,0 +1,19 @@
+{
+  "check": "2026-11-18-ive-had-it-tariff-refunds",
+  "contributor": "I've Had It",
+  "handle": "@Ivehaditpodcast",
+  "topic": "tariffs",
+  "checked": "2026-11-18",
+  "public": {
+    "held": 4,
+    "false": 0
+  },
+  "internal": {
+    "checkable": 7,
+    "held": 4,
+    "false": 0,
+    "open": 3,
+    "not_checkable": 3,
+    "skipped": 1
+  }
+}

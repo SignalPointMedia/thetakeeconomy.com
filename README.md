@@ -29,6 +29,8 @@ this project, while the architecture skeleton was built here):
 
 - [`CHARTER.md`](CHARTER.md): the Editorial Charter. These are the reader-facing promises every issue is checked against before it publishes.
 - [`ops/tte-webmaster/`](ops/tte-webmaster/SKILL.md): the webmaster skill (Fugue Voice I). It covers take intake, issue composition, verification, and site health.
+- [`ops/take-check/`](ops/take-check/SKILL.md): the Take check skill (PROPOSAL). It fact-checks a contributor's Take and produces the Penalty Box entries, the contributor's record, and the falsehood match search. Design: [`docs/take-management-spec.md`](docs/take-management-spec.md).
+- [`docs/source-work-map.md`](docs/source-work-map.md): one map of all source-related work (finding Takes, fetching, recording, grading evidence, screening outlets, voice), with the overlaps and the rulings still open.
 - Takes come in through the **Submit a take** issue form and are tracked in `takes/`; issue plans live in `issues/`.
 - [`docs/citation-template.md`](docs/citation-template.md): the headless citation template. One source record per clip renders JSON-LD, CSL-JSON, the box citation block, a claims seed, and a Planner research task (`scripts/tte_cite.py`). The `tte-check` workflow runs the Charter C-06 neutral-voice lint on every push and PR.
 

@@ -8,6 +8,8 @@ Revision 2 changes: the paying entity is never named anywhere on the site; the c
 
 Revision 3 changes: "entity pages" under Payouts are now **narrative pages**; story pages list **deliverers**, not entities; new four-page opening for every Payouts narrative issue (Section 6a).
 
+Related: a contributor's own Take, how it is fact-checked, and the Penalty Box are covered in `docs/take-management-spec.md` (PROPOSAL).
+
 ---
 
 ## 1. What a take is
