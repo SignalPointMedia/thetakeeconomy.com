@@ -2,13 +2,15 @@
 
 Concept spec for thetakeeconomy.com. Builds on the existing box-based magazine architecture, attention engine, and scroll-as-page-turn layer in `SignalPointMedia/thetakeeconomy`.
 
-Status: PROPOSAL, revision 3. Nothing here is built yet, except the citation template and neutral-voice lint ([citation-template.md](citation-template.md)).
+Status: PROPOSAL, revision 4 (2026-11-23). Nothing here is built yet, except the citation template and neutral-voice lint ([citation-template.md](citation-template.md)) and the Take check skill (`ops/take-check/`, PROPOSAL).
 
 Revision 2 changes: the paying entity is never named anywhere on the site; the claim we make is algorithmic amplification detection; canonical tags go from mirror pages to the current take (business decision); appointee lifetime-opinion skills added (Section 5a).
 
 Revision 3 changes: "entity pages" under Payouts are now **narrative pages**; story pages list **deliverers**, not entities; new four-page opening for every Payouts narrative issue (Section 6a).
 
-Related: a contributor's own Take, how it is fact-checked, and the Penalty Box are covered in `docs/take-management-spec.md` (PROPOSAL).
+Revision 4 changes: reconciled with the 2026-11-18 Penalty Box and Take check decisions in [`take-management-spec.md`](take-management-spec.md) and [`ops/take-check/`](../ops/take-check/SKILL.md). This revision records how the two Take types relate (Section 1a), where the Penalty Box goes in every layout this spec describes, how deliverers relate to Gate 1, and the C-06 conflicts in the recurring features. It also fixes a leftover from revision 3 in Section 3. Where the two specs still disagree, the point is listed in Section 10 and is not decided here.
+
+Related: a contributor's own Take, how it is fact-checked, and the Penalty Box are covered in `docs/take-management-spec.md` (PROPOSAL). How the source work fits together is in `docs/source-work-map.md`.
 
 ---
 
@@ -18,7 +20,16 @@ A take is a short claim built to move you toward one narrative point.
 
 Every take answers one question: **what does whoever paid for this want you to believe?** That belief is the take's **goal**, its narrative point.
 
-The site does not argue with takes. It does not insult the entity or the message. The problem is not that a take exists. The problem is a reader forgetting that a message someone paid to spread is marketing. Our standing advice to readers: always take that into account.
+The site does not argue with takes. It does not insult the entity or the message. The one exception is the Penalty Box ([`take-management-spec.md`](take-management-spec.md) Section 3): a statement that passes the test for demonstrably false is entered there. The entry shows only what was said and what the record shows, in wording that passes C-06, and the Take itself is never removed or edited. Half-truths get nothing from us. They are left to the Digital Town Square. Whether placement in the box is the only verdict the site gives is still open ([`source-work-map.md`](source-work-map.md) Section 5, ruling 4). The problem is not that a take exists. The problem is a reader forgetting that a message someone paid to spread is marketing. Our standing advice to readers: always take that into account.
+
+### 1a. Two Take types
+
+| Type | The question it answers | Spec | How it is checked |
+|---|---|---|---|
+| **Paid narrative** | What does whoever paid for this want you to believe? | This spec | The narrative is flagged by amplification detection (Section 2). The narrative as a whole gets no true-or-false verdict. |
+| **Contributor's Take** | What did an independent contributor say on their own channel? | [`take-management-spec.md`](take-management-spec.md) | Statement by statement with `ops/take-check/`. False goes to the Penalty Box, held-up goes to the contributor's record, and everything else goes to the Town Square. |
+
+**Proposed link:** a deliverer carrying a paid narrative (Section 2) is also saying something on a channel, so that delivery is a contributor's Take too. It can be checked the same way once Gate 1 covers that deliverer. Until then the deliverer has no record. How the two types relate is still open ([`take-management-spec.md`](take-management-spec.md) Section 10, item 7).
 
 ### Why some people get paid for their take
 
@@ -56,11 +67,24 @@ Naming who paid immediately injects bias, so the payer isn't named in take boxes
 
 Who paid isn't the point. The claim is about the take's narrative, and the deliverers are evidence of it.
 
+**Two signals that stay separate.** Amplification detection asks whether a narrative is being pushed by paying entities. The falsehood match search ([`take-management-spec.md`](take-management-spec.md) Section 5) asks whether a false statement is being repeated. A repeated falsehood does not show payment, and an amplified narrative is not shown to be false. Neither signal feeds the other, and neither page says or implies the other.
+
 Each take box carries an **Amplification signal** badge. Clicking it explains how detection works (the signals the algorithm uses and the threshold for inclusion) without identifying any payer. This keeps the "algorithm is a box" principle: the method is open even when the payer isn't.
 
 ### The guardrail on deliverers
 
 Deliverers are named, because their delivery is the example. Showing a named streamer or outlet in a "paid to carry this take" selector is a factual claim about that source. Include a source only when there's a record of payment, such as a sponsorship disclosure on the content, a public filing, or a paid-placement label. The record stays internal and isn't shown. Algorithmic amplification patterns are enough to flag the narrative, but not enough to label a specific named source as paid.
+
+### Deliverers and Gate 1
+
+Deliverers and covered contributors are picked by different rules:
+
+| | Picked by | Gets a record? |
+|---|---|---|
+| Deliverer (this spec) | A payment record on file | Only if they also pass Gate 1 |
+| Covered contributor ([`take-management-spec.md`](take-management-spec.md) Section 6) | Gate 1: audience size, within budget | Yes |
+
+A deliverer shown in the selector without Gate 1 coverage has had nothing checked. Its Penalty Box slot must say **"not checked"**, not "nothing false". Otherwise an empty box looks like a clean record, which is the problem the tariff example found ([`take-management-spec.md`](take-management-spec.md) Section 4).
 
 This is enforced in code. In a source record, `deliverer.paid_delivery: true` fails validation unless `internal.payment_record_ref` is set, and no rendered output ever contains the `internal` block. See the [citation template](citation-template.md).
 
@@ -93,7 +117,8 @@ Twitter is the most successful written-take format, but the research shows what 
 | Narrative goal line | "What you're being asked to believe:" one line | Your proposal; makes the persuasive intent explicit, which is what disclosure research says triggers critical reading |
 | Image | Only if it carries information | Magazine cover grammar |
 | Analytics strip | Weight, trend, mode split, ingestion time | Attention engine (Section 7) |
-| Story page | Half page of narrative, then the entities pushing it | Narrative improves recall |
+| Story page | Half page of narrative, then the deliverers carrying it | Narrative improves recall |
+| Penalty Box slot | Beside the still image before play, and again at the end of the Take. Reserved in every layout, even when empty. | [`take-management-spec.md`](take-management-spec.md) Section 3; Charter C-24, C-34 |
 | Total ingestion | Target under 7 minutes for the core read | Medium peak |
 
 ---
@@ -116,6 +141,7 @@ A historical take, so it can be checked against what actually happened.
 │                                                      │
 │  Weight ████████░░  ·  Trend ▲  ·  Read 4m / Watch 9m│
 │  Electeds: 3 recorded actions  ·  Appointees: 5 takes│
+│  Penalty Box: not checked                            │
 │                                                      │
 │  The payout: $16B+ in war contracts to a single      │
 │  contractor, FY2004–2006.                            │
@@ -127,6 +153,11 @@ Payout figure: in the [Center for Public Integrity's](https://publicintegrity.or
 
 The "contracts won after the take" framing is the stock/investment presentation you asked for: **take = the investment, contracts and policy outcomes = the return.**
 
+Two notes from the Take check rules:
+
+- **The H1 is a paraphrase used as a placeholder, not a sourced quote.** Quotation marks read as a quote, so before publishing, the H1 must be a quoted, attributed statement with its source (Charter C-01, C-03), or the quotation marks come off.
+- **The Penalty Box line reads "not checked"** because no Take check has been run on this narrative. Whether historical narratives get checked is open (Section 10).
+
 The current mirror take (your Iran example) needs its own sourcing before it ships. None of it has been researched or verified here.
 
 ---
@@ -135,8 +166,9 @@ The current mirror take (your Iran example) needs its own sourcing before it shi
 
 - **Format player pop-out.** Hyperlinks to appointee takes or elected actions open a player with a format selector (read / watch / listen / listen-while-reading). This matches the existing decision that presentation mode belongs to each box, not the whole site.
 - **Video option = deliverers.** A selection of mainstream media, paid streamers, podcasters, and any source we know was paid to carry the take. These are examples of the take being delivered, not a list of who paid.
+- **Click-to-load, with the Penalty Box first.** Every embed shows a still image until the reader presses play (Charter C-34). The Penalty Box sits beside that image and appears again when the Take ends ([`take-management-spec.md`](take-management-spec.md) Section 3).
 - **Mixed formats inside one take are expected.** One appointee may only exist on video and another only in text. The player groups by format available.
-- **Second-stage selection.** When a take has a lot of significant content, the player first asks "which voices?" before "which format?"
+- **Second-stage selection.** When a take has a lot of significant content, the player first asks "which voices?" before "which format?" Covered contributors in that list are ordered by their accuracy record first and engagement second, if that proposal is approved ([`take-management-spec.md`](take-management-spec.md) Section 7).
 - **"How much time you got?" filter.** Every content piece carries an expected ingestion time. The filter fills a time budget (5 / 15 / 30 / 60 min) with the highest-weight pieces in the reader's chosen formats.
 - **Hands-free prompt.** On audio-capable pieces: "Listen hands-free with Bluetooth audio on your favorite device."
 - **Save to playlist, cheapest path first.**
@@ -172,6 +204,9 @@ What it does: when a current take touches a topic, the skill suggests **evidenti
 - **Show change, don't charge it.** Position changes appear on a timeline without a "flip-flop" label, matching the no-insult rule.
 - **Link instead of rehosting.** Short excerpts plus a link to the timestamp, which keeps the copyright footprint small.
 - **No silent gaps.** The skill shows how complete its corpus is ("42 transcripts, 2009–2026"), so a missing period reads as missing, not as silence.
+- **One format for quotes.** Store each quote as a source record (`schemas/source-record.schema.json`), the same format the Take check is moving to ([`source-work-map.md`](source-work-map.md) Section 4). An appointee's past statement and a statement in a Take check are then the same object.
+- **The same transcript rules as the Take check.** Use official access for production, keep no voiceprints, and keep the transcript but not the raw audio ([`source-work-map.md`](source-work-map.md) Section 3).
+- **The record gives context, not a verdict.** The opinion skill suggests earlier statements. It does not run the Take check or feed the Penalty Box. Whether appointee takes get checked is open (Section 10).
 
 ---
 
@@ -182,6 +217,8 @@ What it does: when a current take touches a topic, the skill suggests **evidenti
 House · Senate · DOJ · FBI · CIA · FCC · FTC · **Payouts**
 
 A category page holds take boxes for every story that meets the inclusion criteria. Categories can have sub-category pages.
+
+**Not yet reconciled with Gate 1.** [`take-management-spec.md`](take-management-spec.md) Section 6 starts issue one with one subject (corruption) and four topics: the Executive, the Judiciary, the House, and the Senate. Proposed mapping: DOJ, FBI, CIA, FCC, and FTC become sub-categories under Executive, Judiciary is added, and Payouts stays its own category. The two specs also name things differently: "subject" and "topic" there, "category" here, and "Topic: the Magazine it belongs to, for example `tariffs`" in the Take check intake. Both are listed in Section 10.
 
 ### Payouts
 
@@ -194,6 +231,8 @@ A category page holds take boxes for every story that meets the inclusion criter
 
 The heaviest box from each category, shown as a magazine on a rack. Boxes rotate as weight shifts among stories in a category. Rotation happens **between page loads, not during a visit**, which is the existing layout-shift (Core Web Vitals) rule.
 
+Home placement is also the top prize for contributors ([`take-management-spec.md`](take-management-spec.md) Section 1). Box weight here comes from the attention engine, which measures engagement. If accuracy is ranked ahead of engagement (that spec's Section 7), a box that features a contributor shows the highest-standing covered contributor, not the most-engaged one. Whether box weight itself should also depend on accuracy is open.
+
 ### Page-turn flow
 
 1. **Home:** the box is the magazine cover.
@@ -201,7 +240,7 @@ The heaviest box from each category, shown as a magazine on a rack. Boxes rotate
 3. **First inner spread:**
    - **Left page:** the standing editorial, which briefly introduces the Take Economy concept every time. Plus "ad" boxes.
    - **Right page:** this week's take list. Five to seven stories paid to enthrall you, each listed by the take it asserts.
-4. **Story page:** half a page on the broad narrative, then the **deliverers** pushing it (outlets, streamers, podcasters known to be paid; never the payer). Hyperlinks open appointee takes and elected officials' related actions in the player.
+4. **Story page:** half a page on the broad narrative, then the **deliverers** pushing it (outlets, streamers, podcasters known to be paid; never the payer). Hyperlinks open appointee takes and elected officials' related actions in the player. The story page has a Penalty Box slot like every layout (C-24).
 5. **Payouts narrative path:** clicking a narrative on the Payouts take list (Iraq, for example) opens that narrative as its own issue, with the cover and then the page turn:
    - **Spread 1:** left, the period newspaper front page lined up with the mirror timeline; right, the narrative intro.
    - **Spread 2:** left, ads of the era; right, the page index.
@@ -221,6 +260,8 @@ Every Payouts narrative page (Iraq, for example) opens as its own issue. The two
 | 2 | **Ads of the era.** Funny ads from the same period | **Page index.** Contents for the rest of the issue, in the style of a vintage magazine contents page (reference: Road & Track, November 1954) |
 
 The standing Take Economy concept intro stays on the Payouts category spread, so readers see it before they open any narrative issue.
+
+The narrative issue has a Penalty Box slot like every layout (C-24). Until historical narratives are checked, it reads "not checked".
 
 #### Front page aligned to the mirror timeline
 
@@ -256,7 +297,7 @@ A masthead column on the left. On the right, grouped sections with page numbers,
 - **Features:** the narrative, the payout (ROI), the mirror (current take)
 - **The deliverers:** outlets, streamers, and podcasters who carried it
 - **The record:** appointee lifetime opinions and elected officials' related actions
-- **Departments:** Recommended Independent Media, Good Guy Award, Worst of the Worst
+- **Departments:** Recommended Independent Media, Good Guy Award, Worst of the Worst (the last two depend on the C-06 question in Section 8)
 
 The masthead column can hold the issue metadata: narrative dates, amplification weight, and estimated ingestion time for the whole issue.
 
@@ -271,6 +312,9 @@ Built on the existing attention engine, which uses first-party, aggregate, discl
 - **Mode split** (read / watch / listen)
 - **Expected ingestion time**
 - For "ad" boxes: impressions and click-throughs, reported to the featured channel as proof of the value we sent them
+- For covered contributors: held-up and false counts from the Take check. These come from checks, not from audience signals, so they can't be moved by engagement or bots ([`take-management-spec.md`](take-management-spec.md) Sections 4 and 8). Show the counts only until a rate is approved.
+
+Engagement on The Take Economy should count members only, once a rule for what counts as a real member is set ([`take-management-spec.md`](take-management-spec.md) Section 8).
 
 The algorithm box already planned as a control panel doubles as the public explanation of how these numbers are made.
 
@@ -282,7 +326,12 @@ Recurring features: **Recommended Independent Media**, **Good Guy Award**, **Wor
 
 Design caution, backed by evidence: people have learned to skip anything that looks like an ad, sits where ads usually go (the top banner or right rail), or sits next to real ads ([Nielsen Norman Group](https://www.nngroup.com/articles/banner-blindness-old-and-new-findings/)). If these boxes copy web ad conventions too closely, readers will scroll past the content we most want them to see.
 
-Recommendation: borrow the **print** magazine full-page-ad look, not the web banner look. Put them inline in the spread, never in a right rail. Add a small "Not an ad" mark, which also turns the gag into a hook.
+**C-06 conflict.** "Good Guy Award" and "Worst of the Worst" are verdicts in the site's own voice. "Worst of the Worst" also judges a person, and Penalty Box entries are written so they never characterize the contributor ([`take-management-spec.md`](take-management-spec.md) Section 3). Neither phrase is on the C-06 term list today, but both go against the rule behind it. Proposed:
+
+- **Good Guy Award:** keep it, but tie it to the record (for example, the covered contributor with the most held-up statements and none false this issue), so the award reports a result and is not an opinion.
+- **Worst of the Worst:** replace it with a feature about a statement, not a person, such as the most-repeated falsehood the match search found this issue. The name is to be decided.
+
+Recommendation on layout: borrow the **print** magazine full-page-ad look, not the web banner look. Put them inline in the spread, never in a right rail. Add a small "Not an ad" mark, which also turns the gag into a hook.
 
 ---
 
@@ -307,6 +356,8 @@ Check in Search Console's URL Inspection tool which URL Google actually chose as
 
 ## 10. Open decisions
 
+The five rulings in [`source-work-map.md`](source-work-map.md) Section 5 come first, because two of them (the evidence standard, and neutral voice against the Penalty Box) change both specs.
+
 1. Amplification detection: what signals and what threshold qualify a narrative as a paid-amplified take?
 2. Evidence standard for naming a deliverer in the paid selector (recommended: a payment record on file)
 3. Whether Rolling Stone is the inner-spread reference
@@ -316,3 +367,8 @@ Check in Search Console's URL Inspection tool which URL Google actually chose as
 7. Which local paper anchors the Iraq issue, and whether to typeset the front page or license it
 8. Real embedded ads or original parody ads for modern narratives
 9. Whether the definition of each narrative phase (Section 6a) is fixed or editable per narrative
+10. How the two Take types relate, including whether a deliverer's delivery is checked as a contributor's Take (Section 1a)
+11. How categories map to Gate 1's subject and topics, and one shared term for "category", "subject", and "topic" (Section 6)
+12. Whether historical Payouts narratives and appointee takes get Take checks
+13. Whether Home box weight depends on accuracy as well as engagement (Section 6)
+14. The C-06 fixes for the Good Guy Award and Worst of the Worst (Section 8)

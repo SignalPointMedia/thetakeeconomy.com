@@ -12,7 +12,7 @@ Revision 2 changes: Gate 1 is budget driven and decides who is covered (new Sect
 
 Motivate the Digital Fourth Estate to be accurate and honest. Contributors who are consistently accurate gain aura and visibility. Visibility is placement in the Magazine for a subject, such as Tariffs. Home Page placement is the top prize.
 
-This spec covers a **contributor's Take**: something an independent contributor said on their own channel. `docs/take-spec.md` defines a Take as a paid narrative. How the two relate as Take types is open (Section 10).
+This spec covers a **contributor's Take**: something an independent contributor said on their own channel. `docs/take-spec.md` defines a Take as a paid narrative. Both types, and a proposed link between them, are set out in `docs/take-spec.md` Section 1a. How the two relate is still open (Section 10).
 
 ## 2. What happens to a statement (Stated)
 
