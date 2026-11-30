@@ -2,13 +2,15 @@
 
 Concept spec for thetakeeconomy.com. Builds on the existing box-based magazine architecture, attention engine, and scroll-as-page-turn layer in `SignalPointMedia/thetakeeconomy`.
 
-Status: PROPOSAL, revision 4 (2026-11-23). Nothing here is built yet, except the citation template and neutral-voice lint ([citation-template.md](citation-template.md)) and the Take check skill (`ops/take-check/`, PROPOSAL).
+Status: PROPOSAL, revision 5 (2026-11-30). Nothing here is built yet, except the citation template and neutral-voice lint ([citation-template.md](citation-template.md)) and the Take check skill (`ops/take-check/`, PROPOSAL).
 
 Revision 2 changes: the paying entity is never named anywhere on the site; the claim we make is algorithmic amplification detection; canonical tags go from mirror pages to the current take (business decision); appointee lifetime-opinion skills added (Section 5a).
 
 Revision 3 changes: "entity pages" under Payouts are now **narrative pages**; story pages list **deliverers**, not entities; new four-page opening for every Payouts narrative issue (Section 6a).
 
 Revision 4 changes: reconciled with the 2026-11-18 Penalty Box and Take check decisions in [`take-management-spec.md`](take-management-spec.md) and [`ops/take-check/`](../ops/take-check/SKILL.md). This revision records how the two Take types relate (Section 1a), where the Penalty Box goes in every layout this spec describes, how deliverers relate to Gate 1, and the C-06 conflicts in the recurring features. It also fixes a leftover from revision 3 in Section 3. Where the two specs still disagree, the point is listed in Section 10 and is not decided here.
+
+Revision 5 changes: pointers only. The Have it your way box's per-medium targets, Town Square challenges, the nightly crossover, and the member ladder are specified in [`fact-check-aura-spec.md`](fact-check-aura-spec.md). A proposed amendment to "Two signals that stay separate" is flagged in Section 2 and listed in Section 10. No rule in this spec changes until Colin rules.
 
 Related: a contributor's own Take, how it is fact-checked, and the Penalty Box are covered in `docs/take-management-spec.md` (PROPOSAL). How the source work fits together is in `docs/source-work-map.md`.
 
@@ -68,6 +70,8 @@ Naming who paid immediately injects bias, so the payer isn't named in take boxes
 Who paid isn't the point. The claim is about the take's narrative, and the deliverers are evidence of it.
 
 **Two signals that stay separate.** Amplification detection asks whether a narrative is being pushed by paying entities. The falsehood match search ([`take-management-spec.md`](take-management-spec.md) Section 5) asks whether a false statement is being repeated. A repeated falsehood does not show payment, and an amplified narrative is not shown to be false. Neither signal feeds the other, and neither page says or implies the other.
+
+> **Proposed amendment, pending Colin's ruling (2026-11-30).** Colin asked for facts overturned in the Town Square to be "added to the clues used to track down paid narratives." Proposed wording: confirmed falsehood matches **feed investigation** (the investigator handoff and Case Builder clue suggestions) but **never the public Amplification signal**, and no page says or implies that a repeated falsehood shows payment. See [`fact-check-aura-spec.md`](fact-check-aura-spec.md) Section 5.
 
 Each take box carries an **Amplification signal** badge. Clicking it explains how detection works (the signals the algorithm uses and the threshold for inclusion) without identifying any payer. This keeps the "algorithm is a box" principle: the method is open even when the payer isn't.
 
@@ -169,9 +173,10 @@ The current mirror take (your Iran example) needs its own sourcing before it shi
 - **Click-to-load, with the Penalty Box first.** Every embed shows a still image until the reader presses play (Charter C-34). The Penalty Box sits beside that image and appears again when the Take ends ([`take-management-spec.md`](take-management-spec.md) Section 3).
 - **Mixed formats inside one take are expected.** One appointee may only exist on video and another only in text. The player groups by format available.
 - **Second-stage selection.** When a take has a lot of significant content, the player first asks "which voices?" before "which format?" Covered contributors in that list are ordered by their accuracy record first and engagement second, if that proposal is approved ([`take-management-spec.md`](take-management-spec.md) Section 7).
+- **Best edition per medium.** Each box offers a text, video, and audio edition built from the same claims, with length targets for each. Shorter editions drop claims but never reword them ([`fact-check-aura-spec.md`](fact-check-aura-spec.md) Section 3).
 - **"How much time you got?" filter.** Every content piece carries an expected ingestion time. The filter fills a time budget (5 / 15 / 30 / 60 min) with the highest-weight pieces in the reader's chosen formats.
 - **Hands-free prompt.** On audio-capable pieces: "Listen hands-free with Bluetooth audio on your favorite device."
-- **Save to playlist, cheapest path first.**
+- **Save to playlist, cheapest path first.** Open to every visitor. The on-site private playlist is a separate, earned member privilege ([`fact-check-aura-spec.md`](fact-check-aura-spec.md) Section 6).
   1. A personal RSS feed per reader. Any podcast app can subscribe, and it needs no account or app install. This covers audio and video enclosures.
   2. Platform deep links (add to a YouTube playlist, open in a podcast app).
   3. The Tauri planner app as a "take locker". This is worth doing only after 1 and 2 show demand. It's a separate product to build and maintain, and RSS gets most of the value without an install.
@@ -372,3 +377,5 @@ The five rulings in [`source-work-map.md`](source-work-map.md) Section 5 come fi
 12. Whether historical Payouts narratives and appointee takes get Take checks
 13. Whether Home box weight depends on accuracy as well as engagement (Section 6)
 14. The C-06 fixes for the Good Guy Award and Worst of the Worst (Section 8)
+15. Whether confirmed falsehood matches may feed investigation of paid narratives, but not the Amplification signal (Section 2; [`fact-check-aura-spec.md`](fact-check-aura-spec.md) Section 5)
+16. The per-medium edition targets for the Have it your way box ([`fact-check-aura-spec.md`](fact-check-aura-spec.md) Section 3)

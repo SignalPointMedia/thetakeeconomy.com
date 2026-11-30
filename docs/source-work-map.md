@@ -26,6 +26,8 @@ The feasibility audit is about the first meaning. The source-quality standards a
 | 5. Screen | Which outlets may appear on the site at all? | Nonpartisan Research Skill, designed September 2026. Gate 1. | Design only, nothing built. Two filters with different goals (Section 5). |
 | 6. Voice | How do we speak about what we found? | Charter C-06 neutral voice, pull request 2 (CANONICAL in the Charter). The Penalty Box, pull request 3 (proposal). | Both merged. They still pull against each other (Section 5). |
 
+Added 2026-11-30 (proposal): [`fact-check-aura-spec.md`](fact-check-aura-spec.md) puts reader challenges in stage 4 (a challenge requests a Take check and never decides a verdict itself) and an outlet record checker in stage 5 (documented court findings, settlements, corrections, and separately shown third-party ratings for outlets cited as counter-evidence). Both depend on ruling 1 below.
+
 Not on this line: the `source-quality-standards-expert` skill (four tiers; Solid, Directional, Weak, Inadmissible). The 2026-11-17 comparison found it is not needed for The Take Economy and stays useful for research wikis.
 
 ## 3. What the audit contributes

@@ -2,11 +2,13 @@
 
 Concept spec for thetakeeconomy.com.
 
-Status: PROPOSAL, revision 2, for later review. Spec and stubs only. Nothing is to be built from this document yet.
+Status: PROPOSAL, revision 3 (2026-11-30), for later review. Spec and stubs only. Nothing is to be built from this document yet.
 
 Revision 2: members connect only takes **already on the site**. They don't bring outside content in. This is the same model as the streamer Case Builder.
 
-Related: `docs/take-spec.md` (boxes, never-divulge rule, opinion skills), `docs/presenter-pages-spec.md` (presenter mode, Case Builder, CastManager firewall).
+Revision 3: **comments are about the narrative, not the take, so all comments live in one thread per narrative** (Colin, 2026-11-30). Box threads are gone. Associations now connect boxes across narratives (Section 3). Challenges, aura, and the member ladder are in `docs/fact-check-aura-spec.md`.
+
+Related: `docs/take-spec.md` (boxes, never-divulge rule, opinion skills), `docs/presenter-pages-spec.md` (presenter mode, Case Builder, CastManager firewall), `docs/fact-check-aura-spec.md` (challenges, aura, member ladder).
 
 ---
 
@@ -16,41 +18,50 @@ Today, comments live where the video lives. To comment on a YouTube take you go 
 
 **The idea: chat becomes member-centric.** The comment section is its own page, and members gather the conversation there. The takes are already on the site as boxes: the deliverers' YouTube videos, TikToks, podcasts, and articles that each take box carries. A member's page holds every comment they've made on any of them, whatever platform the take originally came from.
 
-Example: a member opens the MeidasTouch take box and comments from their member page. The thread shows their comments and other site members' comments, like YouTube comments but limited to our members. Then the member connects a box from a different take that's already on the site, for example the same narrative as delivered on TikTok, and the conversation now spans both.
+Example: a member opens the MeidasTouch take box and comments from their member page. The comment goes into **the narrative's thread**, alongside members' comments on every other delivery of that narrative, whether it came from YouTube, TikTok, or a podcast. Their comment is tagged to the MeidasTouch box, so anyone can filter to it, but the conversation is one.
 
 ## 2. Three building blocks
 
 | Block | What it is | Like |
 |---|---|---|
-| **Box thread** | Every take box has one comment thread shared by all members | YouTube comments, but members only |
-| **Member page** | Everything a member has said, across all threads, plus the threads and associations they follow | Your own message inbox |
-| **Association** | A member-created link between two or more boxes, with its own thread | A group chat |
+| **Narrative thread** | One comment thread per narrative, shared by all members. Every comment on any take in the narrative lives here. | YouTube comments for the whole story, not one video, members only |
+| **Member page** | Everything a member has said, across all narrative threads, plus the threads they follow | Your own message inbox |
+| **Association** | A member-created link between boxes in **different** narratives (Section 3) | Adding someone to a group chat |
+
+### How one thread per narrative works
+
+- **Tagged to a box.** A comment can be tagged to the box or claim it's about. A box page opens the narrative thread filtered to that box, with one click to see the whole thread.
+- **Challenges start from a comment or a claim** and are decided by a check (`docs/fact-check-aura-spec.md` Section 4).
+- **Deploying takes.** Rank 3 members can drop a take box from the site into the thread (`docs/fact-check-aura-spec.md` Section 6).
+- **Why one thread:** the narrative is what's being sold. Splitting comments by delivery would recreate the YouTube/TikTok split inside our own site.
 
 ## 3. Associations
 
-Any member can create an association: choose two or more boxes **already on the site** ("these takes are the same story") and start a thread about the connection. Everyone else can join and talk about it.
+Inside a narrative, there's nothing to associate: every take is already in the same thread. Associations are now how a member says **"this take in one narrative belongs with that take in another."**
 
-### Group chat behavior
+### Group chat behavior (Proposed)
 
-You compared this to adding someone to a group text: they suddenly see the whole history. Applied to boxes:
+You compared this to adding someone to a group text: they suddenly see the whole history. Applied to narratives:
 
-- **Adding a box brings it into the history.** When a box joins an association, the whole association thread shows on that box's page under an Associations tab. Anyone reading that box can see the full conversation.
-- **A visible system line marks the change.** "@colin added [TikTok take] · 3 days ago" appears in the timeline, just like "Colin added Sam to the conversation." Earlier comments are clearly from before that box was part of it, so no one's old comment looks like it was about something it wasn't.
-- **Box threads stay separate.** An association has its own thread. It doesn't merge the threads of the boxes inside it. Each box keeps its own conversation, and the association is the conversation *about the connection*.
+1. **Propose.** A member links a box in narrative A to a box in narrative B. A system line appears in both threads: "@colin linked [take] from [narrative B] · 3 days ago."
+2. **Discuss in place.** Members in both threads can react and comment on the link. There's no separate association thread, so all comments still live in a narrative thread.
+3. **Confirmed links join the threads.** If a checker confirms the two are the same narrative, or a mirror (take spec Section 6a), the threads join. Each side then sees the other's full history, and a system line marks the moment they joined, like "Colin added Sam to the conversation." Comments from before the join stay marked as made in their original narrative.
+4. **Unconfirmed links stay as clues.** A link that isn't confirmed stays visible as a member's proposal and can be clipped into a Case Builder case.
 
 ### Keeping associations from splintering
 
-- **Duplicate check.** When a member tries to create an association with the same set of boxes as an existing one, the site suggests joining that one instead.
-- **Who can add boxes.** The creator can add boxes. Recommended: members above a credibility-ladder threshold can also add boxes, and anyone else can propose a box for the creator to approve. This stops a group chat from being hijacked.
+- **Duplicate check.** A link that already exists can't be proposed again. The member is pointed to the existing one.
+- **Who can propose.** Recommended: members at or above a ladder rank. Anyone else can suggest one for a higher-rank member to pick up. This stops threads from being joined by brigading.
+- **Joining is a checker decision**, not a vote, because it changes what two narratives' readers see.
 
 ### Associations and cases are the same object
 
 A Case Builder case (presenter spec Section 5b) and an association are both "a set of boxes and their connections." The recommendation is one shared data model with two modes:
 
 - **Case mode:** arranged for presenting, with strings and a board layout
-- **Association mode:** arranged for discussing, with a thread
+- **Association mode:** a cross-narrative link, discussed in the narrative threads it touches
 
-A streamer's case can open an association ("Discuss this case"), and a popular association can be turned into a case by a streamer.
+A streamer can turn a set of associations into a case, and a case can propose associations between the narratives it draws on.
 
 ## 4. Only boxes already on the site
 
@@ -68,7 +79,7 @@ Associations connect existing boxes only, exactly like the streamer Case Builder
 | Default visibility | 7 days |
 | **Adds value** (thumbs up) | Keeps the comment visible. **Assumed:** each award extends visibility 7 days from that award, so comments still drawing value stay up and fade when they stop. |
 | No awards in 7 days | Auto-archived. Not deleted: still on the member's page and available through an "Archived" toggle on the thread. |
-| Points | Each award earns the commenter points toward the credibility ladder (defined elsewhere) |
+| Points | Each award earns the commenter member aura toward the member ladder (`docs/fact-check-aura-spec.md` Section 6) |
 | No downvote | Weak comments simply expire. There's no pile-on mechanic. |
 
 Result: the most valuable commentary stays in view, and the rest makes room without anyone having to bury it.
@@ -86,7 +97,7 @@ Points create an incentive to farm them, and streamer communities can award in b
 
 When a streamer presents a take or case, the members from that streamer's community who've commented on it can see their comment **highlighted while their favorite streamer is presenting**.
 
-- **Community lane.** In presenter mode, a lane shows comments on the presented boxes or association from the streamer's community. A member counts as part of a streamer's community if they joined through the streamer's link or follow them.
+- **Community lane.** In presenter mode, a lane shows comments from the presented narrative's thread, tagged to the boxes on screen, written by the streamer's community. A member counts as part of a streamer's community if they joined through the streamer's link or follow them.
 - **"On stream now."** The member's own page marks their comment live in real time, so they know it's on screen.
 - **Streamer controls:** lane on or off, position (it respects keep-out zones), and either automatic (top "Adds value" comments) or hand-picked spotlight.
 - **Safety:** nothing appears on stream unless it passes the content filter and either has an award or was picked by the streamer. The streamer can hide any comment instantly.
@@ -116,21 +127,25 @@ This is a real conflict between the core editorial principle and member freedom.
 ## 9. Stub schemas (for review)
 
 ```yaml
+narrative_thread:
+  id: string
+  narrative_id: string
+  joined_with: [narrative_thread_id]   # set when a checker confirms an association
+
 association:              # shares a model with case (mode: discuss)
   id: string
   mode: discuss | present
-  created_by: member_id
-  boxes:
-    - box_id: string
-      box_version: string
-      added_by: member_id
-      added_at: datetime   # rendered as a system line in the thread
-  thread_id: string
-  box_set_hash: string     # duplicate detection
+  proposed_by: member_id
+  from: {box_id: string, box_version: string, narrative_id: string}
+  to:   {box_id: string, box_version: string, narrative_id: string}
+  status: proposed | confirmed_same | confirmed_mirror | rejected
+  confirmed_by: checker | null
+  proposed_at: datetime    # rendered as a system line in both threads
 
 comment:
   id: string
-  thread_id: string        # box thread or association thread
+  thread_id: string        # always a narrative thread
+  tagged_box: string | null  # the box or claim the comment is about
   author: member_id
   body: string
   created_at: datetime
@@ -149,7 +164,7 @@ award:                     # "Adds value"
 
 1. Members and the never-divulge rule (Section 8)
 2. Award extension rule: rolling 7 days from each award (assumed), or a fixed extension per award
-3. Who can add boxes to an association (creator, threshold members, or anyone)
+3. Who can propose associations (rank threshold recommended) and whether checkers alone confirm joins (recommended)
 4. Whether threads are members-only (assumed) or publicly readable
-5. Credibility ladder: where it's defined, and how award points feed it
+5. How "Adds value" points feed member aura (`docs/fact-check-aura-spec.md` Section 6)
 6. Whether to ship associations attached to presented takes first (recommended) or sitewide
