@@ -115,3 +115,11 @@ p { max-width: 62ch; text-wrap: pretty; }
   .hero__cover, .btn { transition: none; }
 }
 @media (min-width: 1000px) { .roles { grid-template-columns: repeat(5, 1fr); } }
+
+/* Audio overview */
+.listen { margin-top: 1.75rem; max-width: 34rem; padding: 1rem 1.1rem 1.1rem; background: var(--paper-2); border-left: 4px solid var(--green); }
+.listen figcaption { display: grid; gap: .2rem; margin-bottom: .75rem; }
+.listen__title { font-family: var(--f-display); font-weight: 700; font-size: var(--text-base); color: var(--green); line-height: 1.25; }
+.listen audio { display: block; width: 100%; height: 44px; }
+.listen__note { display: block; margin-top: .6rem; font-size: var(--text-xs); color: var(--muted); }
+.listen + .actions { margin-top: 1.5rem; }
