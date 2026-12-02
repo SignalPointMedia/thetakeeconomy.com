@@ -1,0 +1,69 @@
+/* Workforce AI Trust page: additions on top of prospectus.css */
+.hero--solo { display: block; max-width: var(--max); }
+.hero--solo h1 { max-width: 18ch; }
+.hero--solo .lede { max-width: 60ch; }
+.crumb { font-size: var(--text-sm); margin-bottom: 1.25rem; }
+.crumb a { color: var(--sage-ink); font-weight: 600; text-underline-offset: 3px; }
+.kicker { font-family: var(--f-display); font-weight: 700; font-size: var(--text-lg); color: var(--sage-ink); margin-top: .9rem; }
+.kicker--sm { font-size: var(--text-base); margin-top: .5rem; }
+.prose { display: grid; gap: 1.1rem; color: var(--muted); }
+.pull { font-family: var(--f-display); font-weight: 700; font-size: var(--text-lg); line-height: 1.35; color: var(--green); border-left: 4px solid var(--sage); padding-left: 1.1rem; }
+.intro--ink { color: var(--on-green-muted); }
+.intro--ink strong { color: var(--on-green); }
+.note { font-size: var(--text-sm); color: var(--muted); margin-top: 1rem; }
+.note--ink { color: var(--on-green-muted); margin-bottom: 2.5rem; }
+.sub { font-size: var(--text-lg); margin: 3rem 0 .75rem; }
+.sub--ink { color: var(--on-green); margin-top: 0; }
+
+.stats { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.stat { background: var(--paper); padding: 1.5rem; display: grid; gap: .4rem; align-content: start; }
+.stat b { font-family: var(--f-display); font-weight: 800; font-size: var(--text-xl); color: var(--green); line-height: 1; letter-spacing: -0.02em; }
+.stat span { font-size: var(--text-sm); color: var(--muted); }
+.stat--lead { background: var(--green); }
+.stat--lead b { color: var(--on-green); font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.5rem); }
+.stat--lead span { color: var(--on-green-muted); }
+
+.cards--3 { grid-template-columns: repeat(3, 1fr); }
+.card--lead { background: var(--paper-2); }
+.card__who { font-style: italic; margin-bottom: .5rem; }
+
+.rulings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+.ruling { border: 1px solid rgba(241,237,228,.22); padding: 1.25rem 1.25rem 1.4rem; display: grid; gap: .6rem; align-content: start; }
+.ruling h3 { color: var(--on-green); font-size: var(--text-base); }
+.ruling p { color: var(--on-green-muted); font-size: var(--text-sm); }
+.tag { justify-self: start; font-family: var(--f-mono); font-size: var(--text-xs); letter-spacing: .1em; text-transform: uppercase; background: var(--sage); color: var(--ink); padding: .2rem .5rem; }
+.tag--alt { background: var(--paper); }
+.split--even { grid-template-columns: 1fr 1fr; }
+.ticks--ink li { color: var(--on-green-muted); }
+.ticks--ink strong { color: var(--on-green); }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--rule); }
+.table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); min-width: 560px; }
+.table th { text-align: left; font-family: var(--f-mono); font-size: var(--text-xs); letter-spacing: .1em; text-transform: uppercase; font-weight: 500; color: var(--on-green); background: var(--green); padding: .8rem 1rem; }
+.table td { padding: .85rem 1rem; border-top: 1px solid var(--rule); color: var(--muted); vertical-align: top; }
+.table tbody tr:nth-child(even) td { background: var(--paper-2); }
+.own { font-family: var(--f-mono); font-size: var(--text-xs); letter-spacing: .06em; text-transform: uppercase; padding: .15rem .45rem; white-space: nowrap; }
+.own--er { background: var(--paper-2); color: var(--ink); border: 1px solid var(--rule); }
+.own--ee { background: var(--green); color: var(--on-green); }
+
+.road { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.25rem; margin-top: 2rem; }
+.road li { border-top: 3px solid var(--green); padding-top: 1rem; }
+.road h3 { font-size: var(--text-base); margin-bottom: .35rem; }
+.road p { font-size: var(--text-sm); color: var(--muted); }
+
+@media (max-width: 1000px) { .road { grid-template-columns: repeat(2, 1fr); } .stats { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 820px) { .cards--3, .rulings, .split--even { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .road, .stats { grid-template-columns: 1fr; } }
+.split + .wrap > .cards { margin-top: 2.5rem; }
+@media (max-width: 600px) {
+  .table-wrap { overflow: visible; border: 0; }
+  .table { min-width: 0; }
+  .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .table, .table tbody, .table tr, .table td { display: block; }
+  .table tr { border: 1px solid var(--rule); margin-bottom: .75rem; background: var(--paper); }
+  .table tbody tr:nth-child(even) td { background: transparent; }
+  .table td { border-top: 0; padding: .45rem .9rem; }
+  .table td:first-child { padding-top: .9rem; color: var(--ink); font-weight: 600; }
+  .table td:last-child { padding-bottom: .9rem; }
+  .table td + td::before { content: attr(data-label) ": "; font-family: var(--f-mono); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--sage-ink); }
+}
