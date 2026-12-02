@@ -18,9 +18,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://thetakeeconomy.com/prospectus/og-card.jpg" />
 <link rel="icon" type="image/png" href="./aletheist-mark.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./fonts.css" />
 <link rel="stylesheet" href="./prospectus.css" />
 </head>
 <body>
@@ -32,7 +30,7 @@
       <img src="./aletheist-mark.png" alt="" width="616" height="283" />
       <span class="brand__name">Aletheist Party</span>
     </a>
-    <a class="top__cta" href="#join">Get involved</a>
+    <a class="top__cta" href="./join/">Get involved</a>
   </div>
 </header>
 
@@ -54,7 +52,8 @@
       </figure>
       <div class="actions">
         <a class="btn" href="../aletheist-capital-prospectus.pdf" download>Download the prospectus (PDF)</a>
-        <a class="btn btn--ghost" href="#join">Stay updated or join</a>
+        <a class="btn btn--ghost" href="./join/">Stay updated or join</a>
+        <button type="button" class="btn btn--ghost" data-share-open>Share</button>
       </div>
     </div>
     <a class="hero__cover" href="../aletheist-capital-prospectus.pdf" aria-label="Open the prospectus PDF">
@@ -125,10 +124,10 @@
     <div class="wrap join__inner">
       <span class="label">Grow with it</span>
       <h2 id="join-title">Want updates, or want in?</h2>
-      <p>Pick one. Each button opens a short, pre-written email to Colin Mattis. Add a line about where you are and how you'd like to help.</p>
+      <p>Sign up for updates or tell us how you&rsquo;d like to help. It takes a minute.</p>
       <div class="actions">
-        <a class="btn btn--light" href="mailto:cmattis@signalpointmedia.com?subject=Aletheist%20Initiative%20%E2%80%94%20keep%20me%20updated&amp;body=Hi%20Colin%2C%0A%0AI%E2%80%99d%20like%20to%20be%20updated%20as%20the%20Aletheist%20Initiative%20grows.%0A%0AName%3A%0ACity%20and%20state%3A%0A">Keep me updated</a>
-        <a class="btn btn--light-ghost" href="mailto:cmattis@signalpointmedia.com?subject=Aletheist%20Initiative%20%E2%80%94%20I%20want%20to%20join&amp;body=Hi%20Colin%2C%0A%0AI%E2%80%99d%20like%20to%20get%20involved%20with%20the%20Aletheist%20Initiative.%0A%0AName%3A%0ACity%20and%20state%3A%0AHow%20I%E2%80%99d%20like%20to%20help%20(engineering%2C%20research%2C%20creating%2C%20moderating%2C%20organizing%2C%20funding)%3A%0A">I want to join</a>
+        <a class="btn btn--light" href="./join/">Go to the sign-up page</a>
+        <button type="button" class="btn btn--light-ghost" data-share-open>Share this page</button>
       </div>
       <p class="join__li">Or connect with Colin on <a href="https://www.linkedin.com/in/colinmattis" rel="noopener">LinkedIn</a>.</p>
     </div>
@@ -141,5 +140,29 @@
     <span class="label">Truth &middot; Justice &middot; Liberty</span>
   </div>
 </footer>
+
+<dialog id="share-dialog" class="share" aria-labelledby="share-title">
+  <div class="share__inner">
+    <button type="button" class="share__x" data-share-close aria-label="Close">&times;</button>
+    <span class="label">Share</span>
+    <h2 id="share-title">Pass it on.</h2>
+    <div class="share__row">
+      <input class="share__url" type="text" readonly value="https://thetakeeconomy.com/prospectus/" data-share-url aria-label="Link to the prospectus page" />
+      <button type="button" class="btn" data-share-copy>Copy link</button>
+      <button type="button" class="btn btn--ghost" data-share-native hidden>More options</button>
+    </div>
+    <p class="share__status" data-share-status role="status" aria-live="polite"></p>
+    <div class="share__phone">
+      <img src="./share-qr.svg" alt="QR code that opens thetakeeconomy.com/prospectus" width="150" height="150" />
+      <div>
+        <h3>Send to your phone</h3>
+        <p>Point your phone&rsquo;s camera at the code to open this page there.</p>
+        <p class="share__alt"><a href="sms:?&amp;body=The%20Alethecratic%20Initiative%3A%20https%3A%2F%2Fthetakeeconomy.com%2Fprospectus%2F">Text the link</a> &middot; <a href="mailto:?subject=The%20Alethecratic%20Initiative%3A%20Capital%20Prospectus&amp;body=https%3A%2F%2Fthetakeeconomy.com%2Fprospectus%2F">Email the link</a></p>
+      </div>
+    </div>
+    <p class="share__privacy">We will not collect any information: no sign-in, no trackers, no cookies, and sharing sends nothing to us. (But we hope you will <a href="./join/">join us</a>.)</p>
+  </div>
+</dialog>
+<script src="./share.js"></script>
 </body>
 </html>
