@@ -67,3 +67,9 @@
   .table td:last-child { padding-bottom: .9rem; }
   .table td + td::before { content: attr(data-label) ": "; font-family: var(--f-mono); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .08em; color: var(--sage-ink); }
 }
+.fig { margin: 2rem 0 0; }
+.fig img { width: 100%; height: auto; border: 1px solid var(--rule); background: #fff; }
+.fig--narrow { max-width: 560px; margin-top: 2rem; }
+.fig--narrow img { border-color: rgba(241,237,228,.22); }
+.fig figcaption { margin-top: .75rem; }
+.fig + .sub { margin-top: 3rem; }
