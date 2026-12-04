@@ -4,78 +4,274 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Take Economy</title>
-<meta name="description" content="A rack of magazines. Each one takes one accountable group, sets down what it promised, and keeps the record beside it. A draft, labeled honestly.">
+<meta name="description" content="When the zone is flooded, nobody can hold one issue still long enough to judge it. The Take Economy filters the zone: one group, what it promised, and the record beside it. A draft, labeled honestly.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&amp;display=swap">
 <style>
-body{margin:0}
+body{margin:0;background:#14110F}
 a{color:#14110F}a:hover{color:#7A5A0E}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;text-transform:uppercase}
+.serif{font-family:'Newsreader',Georgia,serif}
+.shell{display:flex;height:100vh;background:#14110F;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#14110F}
+.cover{flex:1 1 0;min-width:0;height:100%;box-sizing:border-box;position:relative;color:#F6F1E7;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:28px 62px 28px 44px;background:#14110F url('art/home-cover-art.jpg') center / cover no-repeat}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 95% 62% at 0% 100%,rgba(20,17,15,.95) 0,rgba(20,17,15,.82) 42%,rgba(20,17,15,0) 78%),linear-gradient(to bottom,rgba(20,17,15,.8) 0,rgba(20,17,15,0) 17%)}
+.cover>*{position:relative}
+.cover a{color:#F6F1E7}.cover a:hover{color:#E2B552}
+.ticks{position:absolute!important;top:0;right:0;bottom:0;opacity:.6}
+.top{max-width:640px;display:flex;flex-direction:column;gap:18px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
+.nameplate{font-size:36px;letter-spacing:-.01em;font-weight:700;text-decoration:none;padding:6px 0}
+.navlink{font-size:11px;letter-spacing:.14em;text-decoration:none;color:#D9D2C4!important;padding:14px 0}
+.btn{height:44px;padding:0 20px;background:#E2B552;color:#14110F;border:0;font-size:12px;font-weight:500;letter-spacing:.16em;cursor:pointer}
+.kicker{font-size:11px;letter-spacing:.18em;color:#E2B552}
+.cover h1{margin:0;font-size:clamp(40px,4.2vw,64px);line-height:.95;font-weight:600;letter-spacing:-.02em}
+.cover h1 a{text-decoration:none}
+.foot{max-width:520px;display:flex;flex-direction:column;gap:12px}
+.foot p{margin:0;font-size:18px;line-height:1.34;max-width:420px}
+.src{font-size:10.5px;letter-spacing:.12em;color:#D9D2C4}
+.more{align-self:flex-start;margin-top:4px;font-size:12px;font-weight:500;letter-spacing:.14em;text-decoration:none;border:1px solid #F6F1E7;padding:13px 18px}
+.reader{flex:0 0 816px;min-width:0;height:100%;display:flex;flex-direction:column;background:#FFFFFF}
+.strip{flex:0 0 44px;box-sizing:border-box;display:flex;align-items:center;gap:14px;background:#F4EEDF;border-bottom:1.5px solid #14110F;font-size:10.5px;letter-spacing:.1em;white-space:nowrap;overflow:hidden}
+.strip .tag{align-self:stretch;display:flex;align-items:center;background:#E2B552;font-weight:500;padding:0 12px}
+.strip .sep{color:#7A5A0E}
+.strip .end{margin-left:auto;align-self:stretch;display:flex;align-items:center;padding:0 16px;background:#14110F;color:#F6F1E7;font-weight:500;text-decoration:none}
+.page{flex:1 1 auto;min-height:0;overflow-y:auto;box-sizing:border-box;padding:20px 24px 24px;display:flex;flex-direction:column;gap:14px}
+.label{font-size:11px;font-weight:500;letter-spacing:.18em;color:#7A5A0E}
+.cols{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:flex-start}
+.main{flex:2 1 400px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.side{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.main h2{margin:0;font-size:clamp(56px,11vw,92px);line-height:.9;font-weight:600;letter-spacing:-.03em}
+.deck{margin:0;font-style:italic;font-size:20px;line-height:1.3;color:#2B2621}
+.toc{margin-top:6px;display:flex;flex-direction:column;border-bottom:1.5px solid #14110F}
+.entry{padding:12px 0;border-top:1.5px solid #14110F;display:flex;flex-direction:column;gap:4px}
+.head{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 12px;align-items:start;color:#14110F;text-decoration:none}
+.num{font-size:54px;line-height:.9;font-weight:600;color:#7A5A0E}
+.ttl{display:flex;flex-direction:column;gap:3px}
+.ttl b{font-size:26px;line-height:1.1;font-weight:600}
+.ttl i{font-size:17px;line-height:1.3;color:#2B2621}
+.sub{margin-left:84px;display:flex;flex-direction:column;font-size:13.5px;line-height:1.4;color:#3F3A33}
+.row{display:flex;align-items:baseline;gap:6px;padding:6px 0;color:#3F3A33;text-decoration:none}
+.row .dots{flex:1 1 auto;min-width:12px;border-bottom:1px dotted #5B554C}
+.row>span:first-child{min-width:0}
+.row .st{white-space:nowrap;flex:none;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#14110F}
+.row .st.dev{color:#5B554C;font-weight:400}
+.box{box-sizing:border-box;border:1.5px solid #14110F;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.box.tint{background:#F4EEDF}
+.box .chip{align-self:flex-start;background:#14110F;color:#F6F1E7;font-size:10.5px;font-weight:500;letter-spacing:.16em;padding:3px 8px}
+.box p{margin:0;font-size:15px;line-height:1.45}
+.box .k{font-size:10px;letter-spacing:.16em;color:#5B554C}
+.box .v{font-weight:600;font-size:14.5px;line-height:1.3;margin-bottom:4px}
+.rail{flex:0 1 400px;min-width:0;height:100%;box-sizing:border-box;overflow-y:auto;background:#F4EEDF;border-left:1.5px solid #14110F;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;color:#14110F}
+.rail .ph{border:1.5px dashed #7A5A0E;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.rail .ph span{align-self:flex-start;background:#E2B552;font-size:10.5px;font-weight:500;letter-spacing:.16em;padding:3px 8px}
+.rail p{margin:0;font-size:13.5px;line-height:1.45}
+.rail h3{margin:0;font-size:24px;line-height:1.1;font-weight:600}
+.card{border:1.5px solid #14110F;background:#FFFFFF;padding:12px 14px 8px;display:flex;flex-direction:column;gap:6px}
+.card .k{font-size:10px;font-weight:500;letter-spacing:.16em;color:#5B554C}
+.log{border-top:1px solid #D9D2C4;padding:7px 0 8px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 10px;font-size:13px;line-height:1.4}
+.log .d{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10.5px;font-weight:500;letter-spacing:.06em;color:#7A5A0E}
+.railfoot{margin-top:auto;border-top:1px solid #14110F;padding-top:10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:10px;letter-spacing:.12em;color:#5B554C}
+
+.dyn{max-width:560px;display:flex;flex-direction:column;gap:10px}
+.feat{display:none;align-self:flex-start;background:#E2B552;color:#14110F!important;text-decoration:none;padding:9px 12px;flex-direction:column;gap:2px}
+.feat .k{font-size:10px;font-weight:500;letter-spacing:.16em}
+.feat .t{font-size:18px;line-height:1.2;font-weight:600}
+.dates{display:none;border-top:1px solid rgba(246,241,231,.35);padding-top:10px;flex-direction:column;gap:8px}
+.dates .k{font-size:10px;letter-spacing:.18em;color:#D9D2C4}
+.dates .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.dates .grid>*{text-decoration:none;display:flex;flex-direction:column;gap:2px}
+.dates .d{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#E2B552}
+.dates .l{font-size:16px;line-height:1.15;font-weight:600}
+.bottom{display:flex;flex-direction:column;gap:16px}
+@media (max-height:820px) and (min-width:1240px){.cover h1{font-size:46px}}
+@media (max-width:1559px){.rail{display:none}}
+@media (max-width:1239px){
+.shell{flex-direction:column;height:auto}
+.cover{flex:none;height:auto;min-height:92vh}
+.reader{flex:none;height:auto}
+.page{overflow:visible}
+.rail{display:flex;flex:none;height:auto}
+}
+@media (max-width:719px){.cover{padding:22px 34px 24px 22px}.sub{margin-left:0}}
 </style>
 </head>
 <body>
-<div style="min-height: 100vh; box-sizing: border-box; background: #F4EEDF; color: #14110F; font-family: 'IBM Plex Sans', system-ui, sans-serif; display: flex; flex-direction: column">
+<div class="shell">
 
-<header style="background: #14110F; color: #F6F1E7; padding: 16px 44px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 24px">
-<div style="font-family: 'Newsreader', Georgia, serif; font-size: 23px; font-weight: 700">The Take Economy</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px">
-<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #B9B2A6">Free to join · no ads</span>
-<button type="button" style="height: 44px; padding: 0 24px; background: #E2B552; color: #14110F; border: 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Join (free)</button>
+<aside class="cover">
+<div class="ticks" aria-hidden="true" style="width:9px;background-image:repeating-linear-gradient(to bottom,#E2B552 0,#E2B552 1px,transparent 1px,transparent 14px)"></div>
+<div class="ticks" aria-hidden="true" style="width:18px;background-image:repeating-linear-gradient(to bottom,#E2B552 0,#E2B552 1px,transparent 1px,transparent 70px)"></div>
+
+<div class="top">
+<div class="bar">
+<a class="nameplate serif" href="index.html">The Take Economy</a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px">
+<a class="navlink mono" href="about-us.html">About us</a>
+<button type="button" class="btn mono">Join (free)</button>
 </div>
-</header>
-
-<div style="padding: 40px 44px 22px; display: flex; flex-direction: column; gap: 12px; max-width: 980px">
-<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #7A5A0E">The rack</div>
-<h1 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 64px; line-height: 0.98; font-weight: 600; letter-spacing: -0.02em">One issue, held still.</h1>
-<p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 21px; line-height: 1.38; color: #2B2621">So much is said so fast that nobody can judge any of it. Each magazine here takes one group, sets down what it promised, and keeps the record beside it.</p>
+</div>
 </div>
 
-<div style="padding: 0 44px; display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch">
+<div class="bottom">
+<div class="foot">
+<div class="kicker mono">The take this site answers</div>
+<h1 class="serif"><a href="about-us.html">&ldquo;Flood the zone with shit.&rdquo;</a></h1>
+<div class="src mono">Steve Bannon to Michael Lewis, 2018 · <a href="https://www.bloomberg.com/view/articles/2018-02-09/has-anyone-seen-the-president">Source: Bloomberg</a></div>
+<a class="src mono" style="color:#F6F1E7" href="about-us.html">How this site came to be &rarr;</a>
+</div>
+<div class="dyn">
+<a class="feat" id="cover-feat" href="#"><span class="k mono">Featured take</span><span class="t serif" id="cover-feat-title"></span><span class="k mono" id="cover-feat-source"></span></a>
+<div class="dates" id="cover-dates"><span class="k mono">Dates to watch · <span id="cover-updated"></span></span><div class="grid" id="cover-dates-grid"></div></div>
+</div>
+</div>
+</aside>
 
-<a href="after-the-wave.html" style="flex: 1 1 250px; max-width: 320px; aspect-ratio: 8.5 / 11; box-sizing: border-box; background: #14110F; color: #F6F1E7; text-decoration: none; padding: 22px 30px 22px 22px; display: flex; flex-direction: column; gap: 12px; position: relative">
-<span aria-hidden="true" style="position: absolute; top: 0; right: 0; bottom: 0; width: 9px; background-image: repeating-linear-gradient(to bottom, #E2B552 0, #E2B552 1px, transparent 1px, transparent 14px); opacity: 0.6"></span>
-<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #E2B552">Magazine 01 · Democratic Party</span>
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 46px; line-height: 0.95; font-weight: 600; letter-spacing: -0.02em">After the wave</span>
-<span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3">Are the party's leaders doing what they told voters they would?</span>
-<span style="margin-top: auto; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #B9B2A6">Open · 4 tests · 0 takes yet</span>
-<span style="background: #E2B552; color: #14110F; padding: 13px 14px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Open the magazine</span>
+<main class="reader">
+<div class="strip mono">
+<span class="tag">New on this site</span>
+<span>Home page rebuilt 3 Dec</span>
+<span class="sep" aria-hidden="true">/</span>
+<span>Magazine 02 in the works</span>
+<span class="sep" aria-hidden="true">/</span>
+<span>Draft</span>
+<a class="end" href="about-us.html">About us</a>
+</div>
+
+<div class="page">
+<div class="label mono">Contents</div>
+<div class="cols">
+
+<div class="main">
+<h2 class="serif">Contents</h2>
+<p class="deck serif">Not everything here is in a magazine.</p>
+
+<nav class="toc" aria-label="Contents">
+
+<div class="entry">
+<a class="head" href="about-us.html">
+<span class="num serif">1</span>
+<span class="ttl serif"><b>The take this site answers</b><i>What is being done to the news?</i></span>
 </a>
-
-<div style="flex: 1 1 250px; max-width: 320px; aspect-ratio: 8.5 / 11; box-sizing: border-box; background: #E9E4DA; border: 1px solid #B9B2A6; padding: 22px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #5B554C">
-<span>Under development</span>
-</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-size: 34px; line-height: 1; font-weight: 600; letter-spacing: -0.01em">Republican Party</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #5B554C">[Question to come]</div>
-<div style="margin-top: auto"></div>
-<button type="button" style="height: 44px; background: transparent; color: #14110F; border: 1px solid #14110F; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer">Vote to open this next</button>
+<div class="sub">Bannon said the Democrats did not matter. The real opposition, he said, was the media, and this was how to deal with them. Read the strategy, watch one video that explains it, and see how this site came to be.</div>
 </div>
 
-<div style="flex: 1 1 250px; max-width: 320px; aspect-ratio: 8.5 / 11; box-sizing: border-box; background: #E9E4DA; border: 1px solid #B9B2A6; padding: 22px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #5B554C">
-<span>Under development</span>
+<div class="entry">
+<a class="head" href="after-the-wave.html">
+<span class="num serif">2</span>
+<span class="ttl serif"><b>The magazines</b><i>One group, what it promised, and the record.</i></span>
+</a>
+<div class="sub">
+<a class="row" href="after-the-wave.html"><span>After the wave: the Democratic Party's leaders in Congress</span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a>
+<span class="row"><span>AI &amp; Data Centers</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
+<span class="row"><span>Aletheist Party</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
+<span class="row"><span>Republican Party</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
+<span class="row"><span>The Senate</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
+<span class="row"><span>Department of Justice</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
 </div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-size: 34px; line-height: 1; font-weight: 600; letter-spacing: -0.01em">The Senate</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #5B554C">[Question to come]</div>
-<div style="margin-top: auto"></div>
-<button type="button" style="height: 44px; background: transparent; color: #14110F; border: 1px solid #14110F; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer">Vote to open this next</button>
-</div>
-
-<div style="flex: 1 1 250px; max-width: 320px; aspect-ratio: 8.5 / 11; box-sizing: border-box; background: #E9E4DA; border: 1px solid #B9B2A6; padding: 22px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #5B554C">
-<span>Under development</span>
-</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-size: 34px; line-height: 1; font-weight: 600; letter-spacing: -0.01em">Department of Justice</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #5B554C">[Question to come]</div>
-<div style="margin-top: auto"></div>
-<button type="button" style="height: 44px; background: transparent; color: #14110F; border: 1px solid #14110F; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer">Vote to open this next</button>
 </div>
 
+<div class="entry">
+<div class="head">
+<span class="num serif">3</span>
+<span class="ttl serif"><b>The fact record</b><i>What do we know, and since when?</i></span>
+</div>
+<div class="sub"><span class="row"><span>Facts kept as they are found, each with its source and its date</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
 </div>
 
-<div style="margin: 0 44px; padding: 14px 0 30px; border-top: 4px solid #E2B552; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B554C">
-<span>Members vote on which magazine opens next</span>
-<span>Draft: the covers under development are placeholders</span>
+<div class="entry">
+<div class="head">
+<span class="num serif">4</span>
+<span class="ttl serif"><b>Who's who</b><i>What is the job, and who is the boss?</i></span>
+</div>
+<div class="sub"><span class="row"><span>Pages for roles, people, parties, government bodies and streamers</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
+</div>
+
+<div class="entry">
+<div class="head">
+<span class="num serif">5</span>
+<span class="ttl serif"><b>The talk</b><i>What do we make of it?</i></span>
+</div>
+<div class="sub"><span class="row"><span>Members talk it through, kindly and with sources. Free to join.</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
+</div>
+
+<div class="entry">
+<a class="head" href="about-us.html#transparency">
+<span class="num serif">6</span>
+<span class="ttl serif"><b>How this site is made</b><i>Who is behind it, and how do you check us?</i></span>
+</a>
+<div class="sub">Who publishes this site, what it is built to support, and how it shows its work.</div>
+</div>
+
+</nav>
+</div>
+
+<div class="side">
+<div class="box tint">
+<span class="chip mono">What this site does about it</span>
+<p>When the zone is flooded, nobody can hold one issue still long enough to judge it.</p>
+<p><strong>The Take Economy filters the zone.</strong> Each magazine takes one group, sets down what it promised, and keeps the record beside it.</p>
+</div>
+<div class="box">
+<span class="chip mono">This site</span>
+<span class="k mono">Status</span><span class="v">Draft, labeled honestly</span>
+<span class="k mono">Magazines</span><span class="v">1 open, 5 under development</span>
+<span class="k mono">Cost</span><span class="v">Free to join. No ads.</span>
+<span class="k mono">Facts as of</span><span class="v">3 December 2026</span>
+</div>
 </div>
 
 </div>
+</div>
+</main>
+
+<aside class="rail" aria-label="The workbench">
+<div class="ph">
+<span class="mono">Placeholder · The AI column</span>
+<p>This space is held for AI companions. A member will connect their own assistant here, under the Aletheist Party Transparency Doctrine, to read this site with them and check its work.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:4px">
+<span class="label mono" style="font-size:10.5px">The workbench</span>
+<h3 class="serif">This site shows its work</h3>
+</div>
+<div class="card" style="padding-bottom:12px">
+<span class="k mono">Where we left off</span>
+<p>The home page was rebuilt as a magazine on 3 December. One magazine is open. Five are under development.</p>
+</div>
+<div class="card">
+<span class="k mono">What has been done</span>
+<div class="log"><span class="d">2 DEC</span><span>The first magazine's yardstick drafted.</span></div>
+<div class="log"><span class="d">3 DEC</span><span>The site replaced by the magazine, labeled as a draft.</span></div>
+<div class="log"><span class="d">3 DEC</span><span>The first magazine's yardstick approved by the editor.</span></div>
+</div>
+<div class="card">
+<span class="k mono">What is next</span>
+<div class="log"><span class="d">NEXT</span><span>Magazine 02, AI &amp; Data Centers.</span></div>
+<div class="log"><span class="d">NEXT</span><span>The fact record.</span></div>
+</div>
+<div class="railfoot mono"><span>Every page keeps this log</span><span>Facts as of 3 Dec 2026</span></div>
+</aside>
+
+</div>
+<script src="cover-data.js"></script>
+<script>
+(function(){
+var c=window.COVER||{};
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
+if(c.featuredTake&&c.featuredTake.href&&c.featuredTake.title){
+var f=document.getElementById('cover-feat');f.href=c.featuredTake.href;
+document.getElementById('cover-feat-title').textContent=c.featuredTake.title;
+document.getElementById('cover-feat-source').textContent=c.featuredTake.source||'';
+f.style.display='flex';
+}
+if(c.dates&&c.dates.length){
+var g=document.getElementById('cover-dates-grid');
+c.dates.slice(0,3).forEach(function(d){
+var a=el(d.href?'a':'div');if(d.href)a.href=d.href;
+a.appendChild(el('span','d',d.date));a.appendChild(el('span','l serif',d.label));g.appendChild(a);
+});
+document.getElementById('cover-updated').textContent=c.updated?('Updated '+c.updated):'';
+document.getElementById('cover-dates').style.display='flex';
+}
+})();
+</script>
 </body>
 </html>

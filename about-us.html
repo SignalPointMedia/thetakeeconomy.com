@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us · The Take Economy</title>
+<meta name="description" content="Who publishes The Take Economy, the take it exists to answer, how it shows its work, and the party it is built to support. A draft, labeled honestly.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&amp;display=swap">
+<style>
+body{margin:0;background:#14110F}
+a{color:#14110F}a:hover{color:#7A5A0E}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;text-transform:uppercase}
+.serif{font-family:'Newsreader',Georgia,serif}
+.shell{display:flex;height:100vh;background:#14110F;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#14110F}
+.cover{flex:1 1 0;min-width:0;height:100%;box-sizing:border-box;position:relative;color:#F6F1E7;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:28px 62px 28px 44px;background:#14110F url('art/home-cover-art.jpg') center / cover no-repeat}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 95% 62% at 0% 100%,rgba(20,17,15,.95) 0,rgba(20,17,15,.82) 42%,rgba(20,17,15,0) 78%),linear-gradient(to bottom,rgba(20,17,15,.8) 0,rgba(20,17,15,0) 17%)}
+.cover>*{position:relative}
+.cover a{color:#F6F1E7}.cover a:hover{color:#E2B552}
+.ticks{position:absolute!important;top:0;right:0;bottom:0;opacity:.6}
+.top{max-width:640px;display:flex;flex-direction:column;gap:18px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
+.nameplate{font-size:36px;letter-spacing:-.01em;font-weight:700;text-decoration:none;padding:6px 0}
+.navlink{font-size:11px;letter-spacing:.14em;text-decoration:none;color:#D9D2C4!important;padding:14px 0}
+.btn{height:44px;padding:0 20px;background:#E2B552;color:#14110F;border:0;font-size:12px;font-weight:500;letter-spacing:.16em;cursor:pointer}
+.kicker{font-size:11px;letter-spacing:.18em;color:#E2B552}
+.cover h1{margin:0;font-size:clamp(40px,4.2vw,64px);line-height:.95;font-weight:600;letter-spacing:-.02em}
+.cover h1 a{text-decoration:none}
+.foot{max-width:520px;display:flex;flex-direction:column;gap:12px}
+.foot p{margin:0;font-size:18px;line-height:1.34;max-width:420px}
+.src{font-size:10.5px;letter-spacing:.12em;color:#D9D2C4}
+.more{align-self:flex-start;margin-top:4px;font-size:12px;font-weight:500;letter-spacing:.14em;text-decoration:none;border:1px solid #F6F1E7;padding:13px 18px}
+.reader{flex:0 0 816px;min-width:0;height:100%;display:flex;flex-direction:column;background:#FFFFFF}
+.strip{flex:0 0 44px;box-sizing:border-box;display:flex;align-items:center;gap:14px;background:#F4EEDF;border-bottom:1.5px solid #14110F;font-size:10.5px;letter-spacing:.1em;white-space:nowrap;overflow:hidden}
+.strip .tag{align-self:stretch;display:flex;align-items:center;background:#E2B552;font-weight:500;padding:0 12px}
+.strip .sep{color:#7A5A0E}
+.strip .end{margin-left:auto;align-self:stretch;display:flex;align-items:center;padding:0 16px;background:#14110F;color:#F6F1E7;font-weight:500;text-decoration:none}
+.page{flex:1 1 auto;min-height:0;overflow-y:auto;box-sizing:border-box;padding:20px 24px 24px;display:flex;flex-direction:column;gap:14px}
+.label{font-size:11px;font-weight:500;letter-spacing:.18em;color:#7A5A0E}
+.cols{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:flex-start}
+.main{flex:2 1 400px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.side{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.main h2{margin:0;font-size:clamp(56px,11vw,92px);line-height:.9;font-weight:600;letter-spacing:-.03em}
+.deck{margin:0;font-style:italic;font-size:20px;line-height:1.3;color:#2B2621}
+.toc{margin-top:6px;display:flex;flex-direction:column;border-bottom:1.5px solid #14110F}
+.entry{padding:12px 0;border-top:1.5px solid #14110F;display:flex;flex-direction:column;gap:4px}
+.head{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 12px;align-items:start;color:#14110F;text-decoration:none}
+.num{font-size:54px;line-height:.9;font-weight:600;color:#7A5A0E}
+.ttl{display:flex;flex-direction:column;gap:3px}
+.ttl b{font-size:26px;line-height:1.1;font-weight:600}
+.ttl i{font-size:17px;line-height:1.3;color:#2B2621}
+.sub{margin-left:84px;display:flex;flex-direction:column;font-size:13.5px;line-height:1.4;color:#3F3A33}
+.row{display:flex;align-items:baseline;gap:6px;padding:6px 0;color:#3F3A33;text-decoration:none}
+.row .dots{flex:1 1 auto;min-width:12px;border-bottom:1px dotted #5B554C}
+.row>span:first-child{min-width:0}
+.row .st{white-space:nowrap;flex:none;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#14110F}
+.row .st.dev{color:#5B554C;font-weight:400}
+.box{box-sizing:border-box;border:1.5px solid #14110F;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.box.tint{background:#F4EEDF}
+.box .chip{align-self:flex-start;background:#14110F;color:#F6F1E7;font-size:10.5px;font-weight:500;letter-spacing:.16em;padding:3px 8px}
+.box p{margin:0;font-size:15px;line-height:1.45}
+.box .k{font-size:10px;letter-spacing:.16em;color:#5B554C}
+.box .v{font-weight:600;font-size:14.5px;line-height:1.3;margin-bottom:4px}
+.rail{flex:0 1 400px;min-width:0;height:100%;box-sizing:border-box;overflow-y:auto;background:#F4EEDF;border-left:1.5px solid #14110F;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;color:#14110F}
+.rail .ph{border:1.5px dashed #7A5A0E;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.rail .ph span{align-self:flex-start;background:#E2B552;font-size:10.5px;font-weight:500;letter-spacing:.16em;padding:3px 8px}
+.rail p{margin:0;font-size:13.5px;line-height:1.45}
+.rail h3{margin:0;font-size:24px;line-height:1.1;font-weight:600}
+.card{border:1.5px solid #14110F;background:#FFFFFF;padding:12px 14px 8px;display:flex;flex-direction:column;gap:6px}
+.card .k{font-size:10px;font-weight:500;letter-spacing:.16em;color:#5B554C}
+.log{border-top:1px solid #D9D2C4;padding:7px 0 8px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 10px;font-size:13px;line-height:1.4}
+.log .d{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10.5px;font-weight:500;letter-spacing:.06em;color:#7A5A0E}
+.railfoot{margin-top:auto;border-top:1px solid #14110F;padding-top:10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:10px;letter-spacing:.12em;color:#5B554C}
+@media (max-width:1559px){.rail{display:none}}
+@media (max-width:1239px){
+.shell{flex-direction:column;height:auto}
+.cover{flex:none;height:auto;min-height:92vh}
+.reader{flex:none;height:auto}
+.page{overflow:visible}
+.rail{display:flex;flex:none;height:auto}
+}
+@media (max-width:719px){.cover{padding:22px 34px 24px 22px}.sub{margin-left:0}}
+
+.prose{max-width:640px;display:flex;flex-direction:column;gap:14px}
+.prose h2{margin:18px 0 0;font-family:'Newsreader',Georgia,serif;font-size:40px;line-height:1;font-weight:600;letter-spacing:-.02em}
+.prose h2:first-child{margin-top:0}
+.prose p{margin:0;font-size:16.5px;line-height:1.55;color:#2B2621}
+.prose .lead{font-family:'Newsreader',Georgia,serif;font-size:22px;line-height:1.36;color:#14110F}
+.prose ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:16.5px;line-height:1.5;color:#2B2621}
+.todo{border:1.5px dashed #7A5A0E;background:#F4EEDF;padding:12px 14px;font-size:14.5px;line-height:1.45}
+.todo b{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#7A5A0E;display:block;margin-bottom:4px}
+.rule{border:0;border-top:1.5px solid #14110F;margin:14px 0 0}
+.video{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:flex-start;border:1.5px solid #14110F;padding:14px}
+.video iframe{flex:0 0 auto;width:270px;height:480px;border:0;background:#14110F}
+.video .cap{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px;font-size:14.5px;line-height:1.45}
+.video .cap b{font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:1.2;font-weight:600}
+.plat{margin:0;border-left:4px solid #E2B552;background:#F4EEDF;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.plat p{font-size:15.5px}
+</style>
+</head>
+<body>
+<div class="shell">
+
+<aside class="cover">
+<div class="ticks" aria-hidden="true" style="width:9px;background-image:repeating-linear-gradient(to bottom,#E2B552 0,#E2B552 1px,transparent 1px,transparent 14px)"></div>
+<div class="ticks" aria-hidden="true" style="width:18px;background-image:repeating-linear-gradient(to bottom,#E2B552 0,#E2B552 1px,transparent 1px,transparent 70px)"></div>
+
+<div class="top">
+<div class="bar">
+<a class="nameplate serif" href="index.html">The Take Economy</a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px">
+<a class="navlink mono" href="index.html">Contents</a>
+<button type="button" class="btn mono">Join (free)</button>
+</div>
+</div>
+</div>
+
+<div class="foot">
+<div class="kicker mono">About us</div>
+<h1 class="serif">How this came to be</h1>
+<p class="serif">Who publishes this site, what it is built to support, and how you can check our work.</p>
+<a class="more mono" href="index.html">Back to the contents</a>
+</div>
+</aside>
+
+<main class="reader">
+<div class="strip mono">
+<span class="tag">About us</span>
+<span>Draft</span>
+<span class="sep" aria-hidden="true">/</span>
+<span>Written 3 Dec 2026</span>
+<a class="end" href="index.html">Contents</a>
+</div>
+
+<div class="page">
+<div class="label mono">About us</div>
+<div class="prose">
+
+<h2 id="the-take">The take this site answers</h2>
+<p class="lead">In 2018 Steve Bannon told the writer Michael Lewis how to deal with the press: &ldquo;flood the zone with shit.&rdquo;</p>
+<p>The idea is simple. If so much is said so fast that nobody can check any of it, then nothing can be judged, and nobody can be held to what they promised. Bannon said the Democrats did not matter. The real opposition, he said, was the media.</p>
+<p>That strategy is the take this site exists to answer. We do not answer it with a louder opinion. We answer it by holding one issue still.</p>
+<p style="font-size:13px">Source: <a href="https://www.bloomberg.com/view/articles/2018-02-09/has-anyone-seen-the-president">Michael Lewis, &ldquo;Has Anyone Seen the President?&rdquo;, Bloomberg, 9 February 2018</a>.</p>
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/M15hFLbTPCo" title="Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<div class="cap">
+<span class="label mono">One take on the strategy</span>
+<b>Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works</b>
+<span>From <a href="https://www.youtube.com/@zeteo">Zeteo</a>, on YouTube.</span>
+<span>This video is itself a take. It is one channel's explanation of the strategy, shown here in YouTube's own player. The words in it are the channel's, not ours.</span>
+</div>
+</div>
+
+<hr class="rule">
+<h2 id="story">How this came to be</h2>
+<p>The Take Economy began with one worry: that voters can no longer tell which position or which candidate is on their side, because the story changes faster than anyone can follow it.</p>
+<p>A &ldquo;take&rdquo; is the use of media to present a story about an issue. Some takes are organic. Some are campaigns, paid for by people who stay out of sight. This site does not assume a paid take is false, and it never makes accusations. Its purpose is to find the stories that leave voters confused about where their own interests lie.</p>
+<p>The answer we settled on is accountability. To judge whether a group kept its word, you first have to write down what it promised. So each magazine takes one group, sets down what it promised in its own words, and keeps the record of what it did beside that.</p>
+<p>The person who started this site has political views, as everyone does. That is the reason the yardstick in every magazine is the group's own promises and the public record, and not our opinion of them.</p>
+<p><strong>The founder's own account:</strong> coming soon.</p>
+
+<hr class="rule">
+<h2 id="transparency">How we show our work</h2>
+<p>We ask every group we cover to be measured against what it said. We hold ourselves to the same test. These are our transparency goals.</p>
+<ul>
+<li><strong>Every fact has a source and a date.</strong> You can follow each one back to where it came from.</li>
+<li><strong>A fact is never quietly changed.</strong> A correction is added as a new, dated entry, and the old one stays visible.</li>
+<li><strong>Drafts are labeled as drafts.</strong> If a page is not finished or not approved, it says so.</li>
+<li><strong>What we could not confirm, we say we could not confirm.</strong> &ldquo;None found&rdquo; is written with the date we looked.</li>
+<li><strong>We say when AI did the work.</strong> Much of this site is researched and drafted with an AI assistant. A person approves every page before it goes live.</li>
+<li><strong>We name our own conflicts.</strong> The AI assistant used on this site is Claude, made by Anthropic. Anthropic is one of the companies our second magazine measures.</li>
+<li><strong>Every page keeps a log.</strong> Where we left off, what has been done, and what is next.</li>
+</ul>
+<p>These goals are our part of the Aletheist Party Transparency Doctrine. That is the party's name for all the rules, now and in the future, that an elected official it endorses must follow to keep the endorsement and the resources that come with it.</p>
+<p>&ldquo;Show Your Work&rdquo; is one piece of the doctrine. In plain words: an official may cast a vote that looks bad, as long as they publish their reasons for everyone to check.</p>
+<blockquote class="plat">
+<span class="label mono">One piece of the doctrine · From the Aletheist Party Platform, section 3.1</span>
+<p><strong>The &ldquo;Show Your Work&rdquo; Doctrine:</strong> Acknowledging that complex governance requires compromise, the platform does not treat legislative scoring as a binary evaluation. Representatives are permitted to cast ostensibly &ldquo;bad votes&rdquo; on procedural bills or legislative trade-offs without losing official standing, provided they publish documentation showing their factual rationale, economic models, and strategic justifications for public review.</p>
+</blockquote>
+<p>The same section of the platform describes a public ledger that records every vote an official takes, who funds their campaigns, and the effort they put into keeping their campaign promises. Our magazines are built the same way: what was promised, and the record beside it.</p>
+
+<hr class="rule">
+<h2 id="party">Who we are built to support</h2>
+<p class="lead">The Take Economy is published by SignalPoint Media Group of Phoenixville, Pennsylvania. It is built to support the Aletheist Party.</p>
+<p>The party wants its members to have an unbiased source they can use to engage with politics. This site is meant to be that source.</p>
+<p>You should weigh that. A site connected to a political party is asking for your trust, and it has to earn it. That is why the rules above exist, and why they apply to us first.</p>
+<p>It costs nothing to join. There are no ads and no sponsors.</p>
+<p><strong>The Aletheist Party gets a magazine of its own.</strong> It will be measured against its own promises, with the record beside them, like every other group on this site.</p>
+
+</div>
+</div>
+</main>
+
+</div>
+</body>
+</html>
