@@ -95,12 +95,18 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 .video .cap b{font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:1.2;font-weight:600}
 .plat{margin:0;border-left:4px solid #E2B552;background:#F4EEDF;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
 .plat p{font-size:15.5px}
+.cover.about{background-image:url('art/about-cover-art.jpg');background-size:auto 100%;background-position:center;justify-content:flex-start;gap:10px}
+.cover.about .btn{display:none}
+.cover.about .top{gap:0}
+.cover.about::before{background:linear-gradient(to bottom,rgba(20,17,15,.85) 0,rgba(20,17,15,.4) 16%,rgba(20,17,15,0) 22%)}
+.cover.about h1{font-size:clamp(36px,3.4vw,52px)}
+.cover.about .foot p{font-size:16px;max-width:300px}
 </style>
 </head>
 <body>
 <div class="shell">
 
-<aside class="cover">
+<aside class="cover about">
 <div class="ticks" aria-hidden="true" style="width:9px;background-image:repeating-linear-gradient(to bottom,#E2B552 0,#E2B552 1px,transparent 1px,transparent 14px)"></div>
 <div class="ticks" aria-hidden="true" style="width:18px;background-image:repeating-linear-gradient(to bottom,#E2B552 0,#E2B552 1px,transparent 1px,transparent 70px)"></div>
 
@@ -117,8 +123,6 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <div class="foot">
 <div class="kicker mono">About us</div>
 <h1 class="serif">How this came to be</h1>
-<p class="serif">Who publishes this site, what it is built to support, and how you can check our work.</p>
-<a class="more mono" href="index.html">Back to the contents</a>
 </div>
 </aside>
 
@@ -181,11 +185,12 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 
 <hr class="rule">
 <h2 id="party">Who we are built to support</h2>
-<p class="lead">The Take Economy is published by SignalPoint Media Group of Phoenixville, Pennsylvania. It is built to support the Aletheist Party.</p>
-<p>The party wants its members to have an unbiased source they can use to engage with politics. This site is meant to be that source.</p>
+<p class="lead">The Take Economy is intended to support the Aletheist Party, which is launching soon. SignalPoint Media Group of Phoenixville, Pennsylvania, will publish it until it has enough motion to sustain itself.</p>
+<p>Given the current media environment, our elected representatives likely do not know the extent to which they are manipulated by paid takes. Establishing a &ldquo;non-party&rdquo; third party founded on radical transparency requires real-time media filtration that is available 24/7/365 and formatted for easy consumption and amplification.</p>
+<p>The Aletheist Party wants its members to have an unbiased source they can use to engage with politics. This site is meant to be that source.</p>
 <p>You should weigh that. A site connected to a political party is asking for your trust, and it has to earn it. That is why the rules above exist, and why they apply to us first.</p>
 <p>It costs nothing to join. There are no ads and no sponsors.</p>
-<p><strong>The Aletheist Party gets a magazine of its own.</strong> It will be measured against its own promises, with the record beside them, like every other group on this site.</p>
+<p><strong>The Aletheist Party gets its own magazine.</strong> We will measure it against its own promises, with the record beside it, like every other group on this site.</p>
 
 </div>
 </div>
