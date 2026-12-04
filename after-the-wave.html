@@ -9,6 +9,12 @@
 <style>
 body{margin:0}
 a{color:#14110F}a:hover{color:#7A5A0E}
+.cover{flex:1 1 0;min-width:0;height:100%;box-sizing:border-box;position:relative;color:#F6F1E7;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:26px 62px 26px 44px;background:#14110F url('art/after-the-wave-art.jpg') center / auto 100% no-repeat}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,17,15,.72) 0,rgba(20,17,15,.3) 20%,rgba(20,17,15,0) 30%,rgba(20,17,15,0) 66%,rgba(20,17,15,.8) 84%,rgba(20,17,15,.93) 100%)}
+.cover>*{position:relative}
+.cv-top{max-width:62%;display:flex;flex-direction:column;gap:6px}
+.cv-top h1{font-size:clamp(44px,3.8vw,74px)}
+.cv-bottom{display:flex;flex-direction:column;gap:12px}
 .cover a{color:#F6F1E7}.cover a:hover{color:#E2B552}
 .pages{scroll-behavior:smooth}
 @media (max-width:1559px){
@@ -16,69 +22,46 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 }
 @media (max-width:1239px){
 .shell{flex-direction:column!important;height:auto!important}
-.cover{flex:none!important;height:auto!important}
+.cover{flex:none!important;height:auto!important;min-height:92vh}
 .reader{flex:none!important;height:auto!important}
 .pages{overflow:visible!important}
 .rail{display:flex!important;flex:none!important;height:auto!important}
 }
 @media (max-width:719px){
-.cover h1{font-size:56px!important}
+.cover{padding:22px 34px 22px 22px}
 }
 </style>
 </head>
 <body>
 <div class="shell" style="display: flex; height: 100vh; background: #14110F; font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #14110F">
 
-<aside class="cover" style="flex: 1 1 0; min-width: 0; height: 100%; box-sizing: border-box; padding: 32px 62px 28px 44px; display: flex; flex-direction: column; gap: 22px; color: #F6F1E7; position: relative">
+<aside class="cover">
 <div aria-hidden="true" style="position: absolute; top: 0; right: 0; bottom: 0; width: 9px; background-image: repeating-linear-gradient(to bottom, #E2B552 0, #E2B552 1px, transparent 1px, transparent 14px); opacity: 0.6"></div>
 <div aria-hidden="true" style="position: absolute; top: 0; right: 0; bottom: 0; width: 18px; background-image: repeating-linear-gradient(to bottom, #E2B552 0, #E2B552 1px, transparent 1px, transparent 70px); opacity: 0.6"></div>
 <a href="#p-promises" style="position: absolute; right: 0; top: 50%; transform: translateY(-50%); writing-mode: vertical-rl; background: #E2B552; color: #14110F; text-decoration: none; padding: 20px 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase">The yardstick</a>
 
-<div style="max-width: 640px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px">
-<a href="index.html" style="font-family: 'Newsreader', Georgia, serif; font-size: 23px; font-weight: 700; text-decoration: none; padding: 10px 0">The Take Economy</a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px">
-<a href="index.html" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; color: #B9B2A6; padding: 14px 0">All magazines</a>
-<button type="button" style="height: 44px; padding: 0 20px; background: #E2B552; color: #14110F; border: 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Join (free)</button>
+<div class="cv-top">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px">
+<a href="index.html" style="font-family: 'Newsreader', Georgia, serif; font-size: 30px; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; padding: 6px 0">The Take Economy</a>
+<a href="index.html" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; color: #D9D2C4; padding: 14px 0">Contents</a>
 </div>
+<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #E2B552; margin-top: 6px">Magazine 01 · Democratic Party</div>
+<h1 style="margin: 0; font-family: 'Newsreader', Georgia, serif; line-height: 0.92; font-weight: 600; letter-spacing: -0.02em">After the wave</h1>
 </div>
 
-<div style="flex: 1 1 auto; min-height: 0; max-width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 16px">
-<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #E2B552">Magazine 01 · Democratic Party</div>
-<h1 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 88px; line-height: 0.92; font-weight: 600; letter-spacing: -0.02em">After the wave</h1>
-<p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 26px; line-height: 1.22">Are the party's leaders doing what they told voters they would?</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<div class="cv-bottom">
+<p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 22px; line-height: 1.22; max-width: 460px">Are the party's leaders doing what they told voters they would?</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px">
 <span style="background: #E2B552; color: #14110F; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 10px">Draft · not yet open</span>
-<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.06em; color: #B9B2A6">4 tests · 15 promises · 0 takes yet</span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.06em; color: #D9D2C4">4 tests · 15 promises · 0 takes yet</span>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px">
-<button type="button" style="height: 44px; padding: 0 24px; background: transparent; color: #F6F1E7; border: 1px solid #F6F1E7; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Follow</button>
-<button type="button" style="height: 44px; padding: 0 24px; background: transparent; color: #F6F1E7; border: 1px solid #5B554C; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Share</button>
+<div style="max-width: 640px; border-top: 1px solid rgba(246,241,231,.35); padding-top: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #D9D2C4">The dates this magazine turns on</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">11 DEC 2026</div><div style="font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.15; font-weight: 600">Funding deadline</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">3 JAN 2027</div><div style="font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.15; font-weight: 600">New Congress opens</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">12 APR 2027</div><div style="font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.15; font-weight: 600">First 100 days end</div></div>
 </div>
-</div>
-
-<div style="max-width: 640px; border-top: 1px solid #3A342C; padding-top: 14px; display: flex; flex-direction: column; gap: 10px">
-<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #B9B2A6">The dates this magazine turns on</div>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 3px">
-<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">11 DEC 2026</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-size: 18px; line-height: 1.15; font-weight: 600">Funding deadline</div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 3px">
-<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">3 JAN 2027</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-size: 18px; line-height: 1.15; font-weight: 600">New Congress opens</div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 3px">
-<div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">12 APR 2027</div>
-<div style="font-family: 'Newsreader', Georgia, serif; font-size: 18px; line-height: 1.15; font-weight: 600">First 100 days end</div>
-</div>
-</div>
-</div>
-
-<div style="max-width: 640px; display: flex; flex-direction: column; gap: 6px">
-<label for="cover-post" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #B9B2A6">Say something about this page</label>
-<div style="display: flex; gap: 8px">
-<input id="cover-post" type="text" placeholder="Join (free) to post" style="flex: 1 1 auto; min-width: 0; height: 44px; box-sizing: border-box; padding: 0 14px; background: #1F1B17; border: 1px solid #5B554C; color: #F6F1E7; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px">
-<button type="button" style="height: 44px; padding: 0 20px; background: #E2B552; color: #14110F; border: 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer">Post</button>
 </div>
 </div>
 </aside>
