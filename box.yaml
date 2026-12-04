@@ -1,0 +1,72 @@
+box: thetakeeconomy
+title: The Take Economy
+designation: The Take Economy magazine repository
+kind: product
+status: draft
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: null
+purpose: >-
+  The repository of The Take Economy, a magazine site where every piece of
+  content fits into a box. It holds the working static front end (run locally;
+  the live site is served from the thetakeeconomy.com repository), the
+  skills for each magazine box type, the editorial operations (take intake,
+  issue planning, fact checks), the citation tool, the design specs and the
+  superseded prototype.
+summary: Front end, magazine box types and editorial operations.
+instructions: README.md
+contains:
+  boxes:
+    - /boxes/front-end
+    - /skills
+    - /ops
+    - /takes
+    - /issues
+    - /boxes/citation
+    - /docs
+    - /prototype
+  files:
+    - key: root-label
+      path: box.yaml
+      purpose: The label of the repository root.
+    - key: root-readme
+      path: README.md
+      purpose: The front door that explains the repository.
+    - key: architecture
+      path: ARCHITECTURE.md
+      purpose: The consolidated architecture spec (v1.1, 2026-09-27 by its own header), the source of truth for the product design.
+    - key: charter
+      path: CHARTER.md
+      purpose: The Editorial Charter, the reader-facing promises every issue is checked against (CANONICAL since 2026-11-04).
+    - key: gitignore
+      path: .gitignore
+      purpose: The files git leaves out of the repository.
+    - key: atlas
+      path: atlas
+      purpose: The generated map and index of the repository; holds only generated output.
+depends_on: []
+decisions:
+  - date: 2026-11-04
+    summary: Editorial Charter approved with rulings O-1 to O-3; amended 2026-11-10 with C-06 (neutral voice).
+    path: CHARTER.md
+  - date: 2026-09-27
+    summary: Architecture decisions log (flipbook as scroll layer, editor-only AI, CLS rule, embed box types).
+    path: ARCHITECTURE.md
+  - date: 2026-12-03
+    summary: >-
+      Atlas started with eight top-level boxes; the word "box" keeps the
+      rulebook's meaning and the skills box is titled Magazine box types.
+unknowns:
+  - The attention engine (engine/) and the build pipeline (pipeline/) named in ARCHITECTURE.md section 8 are not built.
+  - ARCHITECTURE.md section 8 still calls the repository signal-archive.
+related_repos:
+  - name: SignalPointMedia/thetakeeconomy.com
+    purpose: >-
+      The live site at thetakeeconomy.com (GitHub Pages from main): since
+      2026-12-03 the home page is a magazine cover with a table of contents,
+      plus the magazine rack, Magazine 01 and About us. CHARTER.md names it as
+      the source of the reader promises.
+  - name: SignalPointMedia/signal-archive
+    purpose: The earlier working repository; its front end was merged here on 2026-08-27.
+  - name: SignalPointMedia/thetake
+    purpose: Meant to be the wiki; holds only the unmodified Nextra docs template.

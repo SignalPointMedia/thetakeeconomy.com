@@ -1,0 +1,34 @@
+box: skills
+title: Magazine Box Types
+kind: collection
+status: draft
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: thetakeeconomy
+purpose: >-
+  The skills that define each magazine box type (a content block on an issue
+  page, not an atlas box). The compose-time router matches content to a box
+  type by each skill's description, and the skill holds that type's layout
+  grammar.
+summary: Feature story, dossier, interview and field note skills.
+status_note: skeletons; layout grammar mostly TODO
+instructions: README.md
+contains:
+  boxes: []
+  skills:
+    - name: feature-story
+      path: skills/feature-story
+    - name: dossier
+      path: skills/dossier
+    - name: interview
+      path: skills/interview
+    - name: field-note
+      path: skills/field-note
+  files:
+    - key: reference-image-pointer-format
+      path: docs/reference-image-pointer-format.md
+      purpose: How box skills address and resolve reference images (DRAFT).
+depends_on: []
+unknowns:
+  - Media and system box types named in ARCHITECTURE.md section 2.3 (image, video, audio, gallery, embeds, ad, pull-quote, meta, algorithm, authoring) have no skill folder.
+  - The front end does not yet compile boxes from these skills.

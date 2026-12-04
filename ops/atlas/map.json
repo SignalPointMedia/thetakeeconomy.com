@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "The Take Economy magazine repository: Operations",
+    "subtitle": "Generated from the box.yaml labels by skills-internal/cs-structure-atlas/scripts/box_maps.py. Do not edit; change a label and run the tool.",
+    "quality_profile": "standard"
+  },
+  "layout": {
+    "mode": "grid",
+    "origin": [
+      40,
+      40
+    ],
+    "cols": 2,
+    "gapX": 190,
+    "gapY": 70,
+    "cellW": 220,
+    "cellH": 72
+  },
+  "components": [
+    {
+      "id": "tte-webmaster",
+      "type": "messagebus",
+      "label": "Webmaster",
+      "sublabel": "Take intake, issue composition, verification and site health.",
+      "tag": "CANONICAL",
+      "sources": [
+        {
+          "path": "tte-webmaster/SKILL.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "tte-webmaster/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": "take-check",
+      "type": "messagebus",
+      "label": "Take Check",
+      "sublabel": "Fact-check one contributor's Take.",
+      "tag": "DRAFT · PROPOSAL",
+      "sources": [
+        {
+          "path": "take-check/SKILL.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "take-check/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 0,
+      "col": 1
+    }
+  ],
+  "connections": []
+}

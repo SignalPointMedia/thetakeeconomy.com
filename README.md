@@ -76,6 +76,13 @@ docs/                                     Supporting specs (reference-image poin
 prototype/                                Superseded single-file HTML bundles
 ```
 
+## Structure atlas
+
+[`atlas/ATLAS.md`](atlas/ATLAS.md) is the front door to this repository's
+structure: every part of the repo as a labelled box (`box.yaml`), with
+generated maps. An atlas box is a part of the repository, not a magazine box;
+the magazine's box types are the Magazine Box Types box (`skills/`).
+
 See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the full spec,
 [`skills/README.md`](skills/README.md) for the box-skill model, and
 [`docs/reference-image-pointer-format.md`](docs/reference-image-pointer-format.md)
