@@ -20,6 +20,12 @@
 <link rel="icon" type="image/png" href="./aletheist-mark.png" />
 <link rel="stylesheet" href="./fonts.css" />
 <link rel="stylesheet" href="./prospectus.css" />
+<style>
+.topnav { display: flex; flex-wrap: wrap; gap: .5rem; margin-left: auto; margin-right: .75rem; }
+.topnav a { font-family: var(--f-mono); font-size: var(--text-xs); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; color: var(--green); border: 1.5px solid var(--green); padding: .5rem .8rem; border-radius: 2px; white-space: nowrap; }
+.topnav a:hover, .topnav a[aria-current="page"] { background: var(--green); color: var(--on-green); }
+@media (max-width: 760px) { .top__row { flex-wrap: wrap; } .topnav { order: 3; width: 100%; margin: 0; } }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,6 +36,11 @@
       <img src="./aletheist-mark.png" alt="" width="616" height="283" />
       <span class="brand__name">Aletheist Party</span>
     </a>
+    <nav class="topnav" aria-label="Site">
+      <a href="../">Home</a>
+      <a href="./" aria-current="page">Prospectus</a>
+      <a href="../aletheist-party/">For members</a>
+    </nav>
     <a class="top__cta" href="./join/">Get involved</a>
   </div>
 </header>
