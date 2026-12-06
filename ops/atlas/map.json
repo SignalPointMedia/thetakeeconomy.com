@@ -12,7 +12,7 @@
       40,
       40
     ],
-    "cols": 2,
+    "cols": 3,
     "gapX": 190,
     "gapY": 70,
     "cellW": 220,
@@ -56,6 +56,25 @@
       ],
       "row": 0,
       "col": 1
+    },
+    {
+      "id": "content-engine",
+      "type": "messagebus",
+      "label": "Content Engine",
+      "sublabel": "Context stage and YouTube packaging for a Take.",
+      "tag": "DRAFT · first version; YouTube only",
+      "sources": [
+        {
+          "path": "content-engine/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "content-engine/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 0,
+      "col": 2
     }
   ],
   "connections": []

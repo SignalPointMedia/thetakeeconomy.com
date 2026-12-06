@@ -1,0 +1,20 @@
+box: content-engine
+title: Content Engine
+kind: process
+status: draft
+version: "1.0.0"
+reviewed: 2026-12-06
+parent: ops
+purpose: >-
+  Turns one Take or story into related context, checked against the original
+  quotes and balanced across sides, then packages short YouTube pieces that
+  link back to the magazine, and ends every run at a list for Colin's approval.
+summary: Context stage and YouTube packaging for a Take.
+status_note: first version; YouTube only
+instructions: README.md
+contains:
+  boxes: []
+depends_on: []
+unknowns:
+  - The Sorter, the Tracer and the Receptacle are not built; they are done by hand until their skills exist.
+  - Platforms other than YouTube are off until Colin turns them on.

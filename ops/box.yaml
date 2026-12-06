@@ -15,5 +15,6 @@ contains:
   boxes:
     - tte-webmaster
     - take-check
+    - content-engine
 depends_on: []
 unknowns: []

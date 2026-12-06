@@ -18,6 +18,8 @@ This page lists every box of this repository once, as a tree, so you can see the
       - [README](../ops/tte-webmaster/SKILL.md) · [label](../ops/tte-webmaster/box.yaml) · 0 decisions
     - **Take Check** (draft): Fact-checks a contributor's Take: splits a video or audio segment into statements, tests each fact against the record, and produces Penalty Box entries, the contributor's record and the falsehood match search.
       - [README](../ops/take-check/SKILL.md) · [label](../ops/take-check/box.yaml) · 0 decisions
+    - **Content Engine** (draft): Turns one Take or story into related context, checked against the original quotes and balanced across sides, then packages short YouTube pieces that link back to the magazine, and ends every run at a list for Colin's approval.
+      - [README](../ops/content-engine/README.md) · [label](../ops/content-engine/box.yaml) · 0 decisions
   - **Takes** (planned): One folder per take, holding its claims ledger and source records, plus the Submit a take issue form that brings takes in. The GitHub issue holds the conversation; this folder holds what builders and the Verifier work from.
     - [README](../takes/README.md) · [label](../takes/box.yaml) · 0 decisions
     - Files: take-issue-forms
