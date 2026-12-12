@@ -1,0 +1,28 @@
+box: tte-webmaster
+title: Webmaster
+kind: process
+status: canonical
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: ops
+purpose: >-
+  The webmaster and Orchestrator (Fugue Voice I): triages takes from GitHub
+  issues, plans issues, assigns builder and verifier agents, enforces the
+  Editorial Charter and runs site checks.
+summary: Take intake, issue composition, verification and site health.
+instructions: SKILL.md
+contains:
+  boxes: []
+depends_on:
+  - takes
+  - issues
+  - citation
+  - skills
+  - front-end
+edge_labels:
+  takes: writes claims ledgers
+  issues: writes issue plans
+  citation: runs the C-06 check
+  skills: reads layout grammar
+  front-end: runs site checks
+unknowns: []

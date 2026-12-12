@@ -1,0 +1,139 @@
+# Real check, run 2026-11-18. No statement was found false, so the Penalty Box
+# output for this Take is empty.
+check: 2026-11-18-ive-had-it-tariff-refunds
+topic: tariffs
+source:
+  url: https://www.youtube.com/watch?v=zhaIU63x_Jg
+  platform: youtube
+  contributor: "I've Had It"
+  handle: "@Ivehaditpodcast"
+  published: 2026-11-18
+  segment: {start: "14:42", end: "18:41"}
+transcript:
+  kind: auto-captions
+  file: transcript.md
+take_summary: >
+  The Supreme Court struck down Trump's tariffs, companies had already passed the tariff cost to
+  shoppers, and the refunds are going to the companies. Some of those companies are spending the
+  refund on bonuses instead of paying shoppers back.
+checked: 2026-11-18
+checked_by: Perplexity (session with Colin Mattis)
+
+statements:
+  - id: S1
+    time: "14:59"
+    quote: "the tariffs were inherently, in my opinion, unconstitutional because it was taxation without representation"
+    kind: opinion
+    verdict: not-checkable
+    note: Labeled by the host as opinion.
+
+  - id: S2
+    time: "15:13"
+    quote: "the corporations didn't absorb the tariffs, they passed the tariff on to the consumer"
+    kind: fact
+    verdict: open
+    open_reason: overstated
+    record: >
+      Researchers agree shoppers paid part of the cost and disagree on how much. Estimates run from
+      about 26 percent to full dollar-for-dollar pass-through.
+    sources:
+      - url: https://www.newyorkfed.org/research/staff_reports/sr1201.html
+        supports: "about 26 percent of the tariff increase passes through to consumer prices"
+      - url: https://www.hbs.edu/ris/Publication%20Files/TrackingTariffs_Cavallo_Llamas_Vazquez-2026_35c9fd9f-0643-4402-8365-6e8469599dcf.pdf
+        supports: "we estimate that consumers bore about 45 percent of the tariff burden"
+      - url: https://www.federalreserve.gov/econres/notes/feds-notes/detecting-tariff-effects-on-consumer-prices-in-real-time-part-II-20260408.html
+        supports: "consistent with full dollar-for-dollar tariff pass-through into relative consumer prices seven months after a tariff change"
+
+  - id: S3
+    time: "15:29"
+    quote: "This is one of the key markers that have driven up inflation"
+    kind: fact
+    verdict: held
+    record: Federal Reserve Board researchers estimate the 2025 tariffs raised core consumer prices by 0.8 percent through February 2026.
+    sources:
+      - url: https://www.federalreserve.gov/econres/notes/feds-notes/detecting-tariff-effects-on-consumer-prices-in-real-time-part-II-20260408.html
+        supports: "boosting core PCE prices as a whole by 0.8 percent"
+
+  - id: S4
+    time: "15:29"
+    quote: "So now the American taxpayer has to refund the tariffs"
+    kind: fact
+    verdict: held
+    record: The federal government is refunding roughly $170 billion. Only the direct payers, the importers of record, can apply.
+    sources:
+      - url: https://www.propublica.org/article/trump-tariff-refunds-corporate-bonuses
+        supports: "the roughly $170 billion in refunds ... only the direct payers of the tariffs — called the “importers of record” — are eligible to apply"
+
+  - id: S5
+    time: "15:53"
+    quote: "Stanley Black & Decker is getting at least 298 million in tariff refunds. The parent firm of TJ Maxx received 331 million. Both companies and others are using the money for corporate bonuses instead of repaying shoppers"
+    kind: fact
+    verdict: held
+    record: The hosts read ProPublica's published summary. The wording matches.
+    sources:
+      - url: https://www.propublica.org/article/trump-tariff-refunds-corporate-bonuses
+        supports: "Stanley Black & Decker is getting at least $298 million in tariff refunds. The parent firm of TJ Maxx received $331 million. Both companies, and others, are using the money for corporate bonuses instead of repaying shoppers."
+
+  - id: S6
+    time: "16:38"
+    quote: "have ripped off their customers twice"
+    kind: fact
+    verdict: open
+    open_reason: beyond-disclosure
+    record: >
+      Said of the people at the top of company boards. TJX set aside $112 million of its $331 million
+      for bonuses for "eligible Associates globally" and declined to say how much goes to top managers.
+      Stanley Black & Decker has not said how much of its refund goes to bonuses.
+    sources:
+      - url: https://www.propublica.org/article/trump-tariff-refunds-corporate-bonuses
+        supports: "The company declined to answer questions from ProPublica about how far down the chain of command the bonuses would go"
+
+  - id: S7
+    time: "17:24"
+    quote: "So the taxpayer pays twice"
+    kind: opinion
+    verdict: not-checkable
+    note: An interpretation. A lawsuit against Stanley Black & Decker makes a similar argument as an allegation.
+
+  - id: S8
+    time: "18:01"
+    quote: "Lutnick's two sons run that company and they went and bought these refunds at 20 or 30 cents on the dollar"
+    kind: fact
+    verdict: open
+    open_reason: disputed
+    record: >
+      Wired reported in 2025 on a Cantor Fitzgerald letter offering 20 to 30 percent for refund rights
+      and saying one trade of about $10 million had gone through. Cantor says it never executed any
+      such transaction. The Wired article was read secondhand, through Newsweek and Fortune.
+    sources:
+      - url: https://www.newsweek.com/howard-lutnick-sons-may-make-money-supreme-court-ruling-tariffs-11558345
+        supports: "We’ve already put a trade through representing about ~$10 million of IEEPA Rights"
+      - url: http://www.fortune.com/2026/03/07/winners-supreme-court-tariff-ruling-hedge-funds-creating-100-billion-secondary-market-refunds-brandon-howard-lutnick/
+        supports: "certain Cantor salespeople explored brokering tariff trades, but Cantor never executed any transactions"
+
+  - id: S9
+    time: "17:36"
+    quote: "rights to these refunds knowing the Supreme Court was going to overturn the tariffs"
+    kind: speculation
+    verdict: not-checkable
+    note: A claim about what people knew in advance. The host marks it with "I think".
+
+  - id: S10
+    time: "18:08"
+    quote: "the Supreme Court overturns the tariffs"
+    kind: fact
+    verdict: held
+    record: The Court held that the emergency-powers law (IEEPA) does not authorize the President to impose tariffs. Tariffs under other laws stayed in place.
+    sources:
+      - url: https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf
+        type: primary
+        supports: "Held: IEEPA does not authorize the President to impose tariffs."
+      - url: https://www.congress.gov/crs-product/LSB11398
+        supports: "the Court held that IEEPA does not give the President authority to impose tariffs"
+
+  - id: S11
+    time: "17:48"
+    quote: "that company has been in the news lately because of their association with Lenik and Nvidia"
+    kind: fact
+    verdict: skipped
+    note: A passing reference outside the tariff Take.

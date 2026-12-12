@@ -1,0 +1,21 @@
+box: take-check
+title: Take Check
+kind: process
+status: draft
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: ops
+purpose: >-
+  Fact-checks a contributor's Take: splits a video or audio segment into
+  statements, tests each fact against the record, and produces Penalty Box
+  entries, the contributor's record and the falsehood match search.
+summary: Fact-check one contributor's Take.
+status_note: PROPOSAL
+instructions: SKILL.md
+contains:
+  boxes: []
+depends_on:
+  - docs
+edge_labels:
+  docs: design in take-management-spec
+unknowns: []

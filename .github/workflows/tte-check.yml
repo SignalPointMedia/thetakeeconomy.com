@@ -1,0 +1,21 @@
+name: tte-check
+
+# Charter C-06 (neutral voice) and source-record validation.
+# Runs on every push and pull request. Required status check on main once branch protection is set.
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jsonschema
+      - name: Unit tests
+        run: python -m unittest discover tests
+      - name: Validate source records and lint for neutral voice
+        run: python scripts/tte_cite.py check

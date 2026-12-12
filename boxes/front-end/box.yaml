@@ -1,0 +1,64 @@
+box: front-end
+title: Front End
+kind: module
+status: draft
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: thetakeeconomy
+purpose: >-
+  The working static front end of the box-based magazine: the catalog page,
+  the single-issue flipbook reader and the Box Builder authoring tool, with
+  their styles, scripts, sample data and cover art. No build step; run locally
+  as static files. It is not deployed: the live site at thetakeeconomy.com is
+  served from the thetakeeconomy.com repository.
+summary: Catalog, issue reader and Box Builder pages; run locally, not deployed.
+status_note: issue reader is deprecated as a destination
+instructions: README.md
+contains:
+  boxes: []
+  files:
+    - key: catalog-page
+      path: index.html
+      purpose: The catalog page, a gallery of boxes sized by weight.
+    - key: issue-page
+      path: issue.html
+      purpose: The single-issue flipbook reader page; deprecated as a destination (ARCHITECTURE.md section 3).
+    - key: builder-page
+      path: builder.html
+      purpose: The Box Builder, the editor-only AI authoring concept tool.
+    - key: app-js
+      path: app.js
+      purpose: Theme toggle, mobile navigation and gallery reflow.
+    - key: reader-js
+      path: reader.js
+      purpose: The flipbook reader and deep-zoom modal.
+    - key: builder-js
+      path: builder.js
+      purpose: The Box Builder logic.
+    - key: data-js
+      path: data.js
+      purpose: Sample catalog, issue and builder reference data.
+    - key: base-css
+      path: base.css
+      purpose: Design tokens and base typography.
+    - key: style-css
+      path: style.css
+      purpose: The box-weight grid and page styles.
+    - key: reader-css
+      path: reader.css
+      purpose: Styles of the flipbook reader.
+    - key: builder-css
+      path: builder.css
+      purpose: Styles of the Box Builder.
+    - key: assets
+      path: assets
+      purpose: Generated cover art and spread scans.
+depends_on: []
+decisions:
+  - date: 2026-08-15
+    summary: The flipbook was built as a destination page; the spec moves it to a scroll layer, refactor pending.
+    path: ARCHITECTURE.md
+unknowns:
+  - How this front end relates to the live site in the thetakeeconomy.com repository, which has its own home page, rack and Magazine 01 (2026-12-03), is not decided.
+  - The pages still hardcode content-box layouts in app.js and style.css instead of compiling boxes from the magazine box type skills.
+  - The flipbook reader has not yet been folded into a scroll-driven page-turn layer (ARCHITECTURE.md section 3).

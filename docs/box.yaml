@@ -1,0 +1,19 @@
+box: docs
+title: Proposed Specs
+kind: collection
+status: draft
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: thetakeeconomy
+purpose: >-
+  Design specs for work not yet built: takes and take management, fact checks
+  and aura, member chat, presenter pages, and the map of source-related work.
+  Each is a PROPOSAL waiting on Colin's rulings.
+summary: Proposals for takes, fact checks, member chat and presenter pages.
+status_note: all PROPOSAL; nothing built
+instructions: README.md
+contains:
+  boxes: []
+depends_on: []
+unknowns:
+  - Every item under "Needs Colin's ruling" in these specs is open unless the spec marks it otherwise.

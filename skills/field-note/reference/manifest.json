@@ -1,0 +1,14 @@
+{
+  "box_type": "field-note",
+  "skill_version": "0.1.0",
+  "images": [
+    {
+      "ref_key": "note-default",
+      "file": "reference/images/note-default.jpg",
+      "purpose": "Placeholder default image slot",
+      "ratio": "4:5",
+      "alt_text": "PLACEHOLDER - replace before use",
+      "status": "placeholder"
+    }
+  ]
+}

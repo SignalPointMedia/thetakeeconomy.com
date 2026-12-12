@@ -1,0 +1,28 @@
+{
+  "version": "0.1",
+  "description": "Terms that put a verdict or a side into The Take Economy's own voice (Charter C-06). Read by scripts/tte_cite.py lint. Patterns are case-insensitive regular expressions matched on word boundaries. Add terms by PR; Colin approves.",
+  "terms": [
+    { "pattern": "alleg(e|es|ed|edly|ation|ations)", "why": "Signals doubt about the source before any check is done.", "use_instead": "said, stated, reported, described" },
+    { "pattern": "purport(s|ed|edly)?", "why": "Signals doubt.", "use_instead": "said, described" },
+    { "pattern": "so-called", "why": "Sneers at the term it qualifies.", "use_instead": "drop it, or quote the term" },
+    { "pattern": "claim(s|ed)? (that|to)", "why": "As a reporting verb, 'claims that' implies the speaker is wrong. The noun 'claim' (ledger entry) is fine.", "use_instead": "said that, stated that" },
+    { "pattern": "insist(s|ed)?", "why": "Implies the speaker is resisting the facts.", "use_instead": "said" },
+    { "pattern": "admit(s|ted)?", "why": "Implies a confession of wrongdoing.", "use_instead": "said, acknowledged only if the source uses that word in a quote" },
+    { "pattern": "conced(e|es|ed)", "why": "Implies a loss in an argument.", "use_instead": "said" },
+    { "pattern": "(slam|slams|slammed|blast|blasts|blasted|destroy|destroys|destroyed|eviscerat\\w*|torch\\w*|rip(s|ped)? into)", "why": "Combat verbs make a take sound like a win.", "use_instead": "criticized, disagreed with, responded to" },
+    { "pattern": "debunk(s|ed)?", "why": "A verdict. C-04 requires showing a dispute, not ruling on it in our voice.", "use_instead": "state what each source says (C-04)" },
+    { "pattern": "baseless", "why": "A verdict.", "use_instead": "state what evidence exists or is missing" },
+    { "pattern": "(lie|lies|lied|liar|lying)", "why": "Asserts intent to deceive, which we cannot verify.", "use_instead": "said; then show the record that conflicts" },
+    { "pattern": "hoax", "why": "A verdict.", "use_instead": "state what the sources show" },
+    { "pattern": "fake news", "why": "A partisan label.", "use_instead": "name the specific inaccuracy, with sources" },
+    { "pattern": "conspiracy theor(y|ies|ist|ists)", "why": "A dismissal label.", "use_instead": "describe the assertion and its evidence" },
+    { "pattern": "propaganda", "why": "A verdict on intent. The site's framing is 'paid to tell you', which needs no label.", "use_instead": "paid take, amplified narrative" },
+    { "pattern": "(spin|spun)", "why": "A verdict on intent.", "use_instead": "framing, the take asserted" },
+    { "pattern": "smear(s|ed)?", "why": "A verdict.", "use_instead": "criticism, accusation in a quote" },
+    { "pattern": "(shill|shills|mouthpiece|puppet|stooge)", "why": "An insult. The spec says never insult the entity or the deliverer.", "use_instead": "deliverer" },
+    { "pattern": "(far-right|far-left|radical left|radical right|extremist|extremists)", "why": "A side label that triggers the reader's bias before the take is heard.", "use_instead": "describe the position itself" },
+    { "pattern": "(regime)", "why": "Loaded synonym for government.", "use_instead": "government, administration" },
+    { "pattern": "(bombshell|explosive|shocking|stunning|breaking)", "why": "Hype words borrowed from the deliverer's packaging.", "use_instead": "drop it" },
+    { "pattern": "(of course|obviously)", "why": "Tells the reader what to conclude.", "use_instead": "drop it" }
+  ]
+}

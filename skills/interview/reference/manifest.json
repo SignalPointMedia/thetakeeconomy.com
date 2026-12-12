@@ -1,0 +1,14 @@
+{
+  "box_type": "interview",
+  "skill_version": "0.1.0",
+  "images": [
+    {
+      "ref_key": "headshot-default",
+      "file": "reference/images/headshot-default.jpg",
+      "purpose": "Default subject headshot crop",
+      "ratio": "1:1",
+      "alt_text": "PLACEHOLDER - replace before use",
+      "status": "placeholder"
+    }
+  ]
+}

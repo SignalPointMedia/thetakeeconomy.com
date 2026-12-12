@@ -1,0 +1,54 @@
+{
+  "record_version": "0.1",
+  "id": "example-channel-ethics-segment",
+  "take": { "issue": 1, "narrative_id": "example-narrative", "phase": "amplification" },
+  "csl": {
+    "type": "motion_picture",
+    "title": "BREAKING: Official Faces Ethics Complaint!!!",
+    "author": [{ "literal": "Example Channel" }],
+    "container-title": "Example Channel",
+    "publisher": "YouTube",
+    "medium": "Online video",
+    "URL": "https://www.youtube.com/watch?v=EXAMPLE0000",
+    "issued": { "date-parts": [[2026, 3, 4]] },
+    "accessed": { "date-parts": [[2026, 11, 10]] }
+  },
+  "deliverer": { "name": "Example Channel", "kind": "channel", "paid_delivery": false },
+  "appearance": {
+    "format": "video",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EXAMPLE0000",
+    "embed_url": "https://www.youtube-nocookie.com/embed/EXAMPLE0000",
+    "aspect_ratio": "16:9",
+    "duration_seconds": 742,
+    "ingestion_seconds": 107,
+    "clips": [
+      { "id": "C1", "start": 37, "end": 72, "label": "Segment on the state ethics complaint" },
+      { "id": "C2", "start": 436, "end": 507, "label": "Segment on the consulting contract" }
+    ]
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "clip": "C1",
+      "verbatim": "This is a bombshell: she's been charged with ethics violations.",
+      "restated": "The channel said a state ethics office filed a complaint against the official.",
+      "keywords": ["ethics complaint", "state ethics office"],
+      "research_questions": [
+        "Does the state ethics office's public docket list a complaint against the official, and on what date?",
+        "What does the complaint document say it covers?"
+      ]
+    },
+    {
+      "id": "A2",
+      "clip": "C2",
+      "restated": "The channel said the official signed a $50M consulting contract while in office.",
+      "keywords": ["consulting contract", "$50M"],
+      "research_questions": [
+        "Is the contract in a public procurement record? Who signed it, when, and for what amount?"
+      ]
+    }
+  ],
+  "keywords": ["ethics", "contract", "example"],
+  "internal": { "notes": "Example record. Not a real source." }
+}
