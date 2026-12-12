@@ -1,5 +1,65 @@
-# thetakeeconomy.com — landing page
+# The Take Economy
 
-Pre-launch landing page for The Take Economy, a box-based digital magazine from SignalPoint Media Group. Static HTML/CSS/JS, served by GitHub Pages with the custom domain in `CNAME`.
+## What this repository is
 
-The magazine itself (architecture spec, prototype front end, box skills) lives in the private `SignalPointMedia/thetakeeconomy` repo.
+This is the website at thetakeeconomy.com and the workshop behind it, in one place.
+The two were merged on 2026-12-12. The workshop came from the `thetakeeconomy`
+repository, and its history is now part of this one. The site is plain HTML, CSS
+and JavaScript, served by GitHub Pages from the `main` branch. The domain is set
+in `CNAME`.
+
+## What is live
+
+- `index.html`: the landing page.
+- `about-us.html`: who publishes The Take Economy and how it shows its work.
+- `after-the-wave.html`: Magazine 01, "After the wave", a draft.
+- `aletheist-party/`: the Aletheist Party page about the Transparency Pledge.
+- `prospectus/`: the Alethecratic Initiative capital prospectus.
+- `prospectus/join/`: the sign-up page.
+- `prospectus/workforce-ai-trust/`: the Workforce AI Trust draft charter.
+
+## The workshop
+
+GitHub Pages publishes this whole repository, so treat every file here as public.
+
+- `CHARTER.md`: the promises each issue is checked against before it ships.
+- `ARCHITECTURE.md`: the design document for the magazine. Read its status note first.
+- `docs/`: specifications, mostly proposals for work not yet built.
+- `ops/`: how the magazine is run (webmaster, take check, content engine).
+- `skills/`: one folder for each box type (feature story, dossier, interview, field note).
+- `takes/`: the claims ledger and source records for each take.
+- `issues/`: one folder for each magazine issue.
+- `boxes/`: labels that group related files (citation tool and front end).
+- `schemas/`, `scripts/`, `tests/`: the source record format, the citation and wording check, and its tests.
+- `atlas/`: a generated map of the repository.
+
+## What was retired
+
+The first front end, a flipbook, was removed:
+
+- `issue.html`, `reader.css`, `reader.js`: the flipbook reader.
+- `builder.html`, `builder.css`, `builder.js`: the box builder.
+- `data.js`, `base.css`: shared sample data and styles.
+- `assets/covers/`, `assets/scans/`: cover art and page scans.
+- `prototype/`: early prototypes.
+
+The old gallery page (the workshop's own `index.html`, `style.css` and `app.js`)
+was also replaced by the live files.
+
+Why: the magazine turns pages by scrolling, and each page fits the screen.
+`after-the-wave.html` is built that way.
+
+Where to find the old files: in the merged git history.
+
+## Running locally
+
+```
+python3 -m http.server 3000
+```
+
+Then open `http://localhost:3000`.
+
+## Known stale
+
+- `ARCHITECTURE.md` describes the retired front end, except section 3.
+- The maps in `atlas/` name retired files.

@@ -1,3 +1,5 @@
+> **Status note, 2026-12-12.** The front end this document describes (the `index.html` gallery and the `issue.html` flipbook) was retired when the workshop was merged into `thetakeeconomy.com`. The live pages (`index.html`, `after-the-wave.html`, `about-us.html`) are the current front end. Section 3 stands: scroll turns the page, and `after-the-wave.html` builds it that way. The rest of this document is a proposal awaiting rewrite.
+
 # Signal Archive — Consolidated Architecture
 
 **Status:** v1.1 — consolidated spec
