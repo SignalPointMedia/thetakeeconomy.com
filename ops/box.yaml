@@ -1,0 +1,20 @@
+box: ops
+title: Operations
+kind: collection
+status: draft
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: thetakeeconomy
+purpose: >-
+  How the magazine is run: the webmaster process that takes in takes, plans and
+  verifies issues and keeps the site healthy, and the Take check process that
+  fact-checks a contributor's Take.
+summary: Webmaster and Take check processes.
+instructions: README.md
+contains:
+  boxes:
+    - tte-webmaster
+    - take-check
+    - content-engine
+depends_on: []
+unknowns: []

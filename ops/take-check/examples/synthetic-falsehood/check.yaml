@@ -1,0 +1,52 @@
+# MADE-UP FIXTURE. The contributor, the video, and every match below are invented to
+# exercise the falsehood path of the script. The two court sources are real.
+check: 0000-00-00-synthetic-upheld
+topic: tariffs
+source:
+  url: https://example.com/watch?v=synthetic
+  platform: youtube
+  contributor: "Example Channel (made up)"
+  handle: "@example"
+  published: 2026-11-01
+  segment: {start: "00:00", end: "00:22"}
+transcript:
+  kind: human
+  file: transcript.md
+take_summary: >
+  The Supreme Court upheld the tariffs, so no refunds are owed, and that is the right outcome.
+checked: 2026-11-18
+checked_by: first-checker
+
+statements:
+  - id: S1
+    time: "00:08"
+    quote: "In February the Supreme Court upheld the tariffs"
+    kind: fact
+    verdict: false
+    false_statement: "The Supreme Court upheld the tariffs."
+    record: The Court ruled the other way. It held that the emergency-powers law (IEEPA) does not authorize the President to impose tariffs.
+    audio_confirmed: true
+    second_check: second-checker
+    sources:
+      - url: https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf
+        type: primary
+        supports: "Held: IEEPA does not authorize the President to impose tariffs."
+      - url: https://www.congress.gov/crs-product/LSB11398
+        type: secondary
+        supports: "the Court held that IEEPA does not give the President authority to impose tariffs"
+    match_search:
+      run: 2026-11-18
+      queries:
+        - Supreme Court upheld the tariffs
+        - Supreme Court sided with Trump on tariffs no refunds
+    matches:
+      - {url: "https://example.com/a", who: "Made-Up Outlet A", platform: youtube, date: 2026-10-20, quote: "the Supreme Court upheld the tariffs", wording: same, confirmed: true}
+      - {url: "https://example.com/b", who: "Made-Up Outlet B", platform: tiktok, date: 2026-10-24, quote: "the Supreme Court upheld the tariffs", wording: same, confirmed: true}
+      - {url: "https://example.com/c", who: "Made-Up Outlet C", platform: podcast, date: 2026-10-29, quote: "the justices signed off on the tariffs", wording: different-words, confirmed: true}
+      - {url: "https://example.com/d", who: "Made-Up Outlet D", platform: x, date: 2026-10-30, quote: "the Supreme Court upheld the tariffs", wording: same, confirmed: false}
+
+  - id: S2
+    time: "00:15"
+    quote: "I think that's the right call for the country"
+    kind: opinion
+    verdict: not-checkable

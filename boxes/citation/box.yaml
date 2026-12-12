@@ -1,0 +1,45 @@
+box: citation
+title: Citation Tool
+kind: module
+status: draft
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: thetakeeconomy
+purpose: >-
+  The headless citation template and the neutral-voice lint. One source record
+  per clip renders the citation outputs, and the lint enforces Charter C-06 on
+  every push and pull request.
+summary: Source records, citation outputs and the C-06 neutral-voice lint.
+status_note: spec is a PROPOSAL; the lint runs on every push
+instructions: README.md
+contains:
+  boxes: []
+  files:
+    - key: tte-cite
+      path: scripts/tte_cite.py
+      purpose: Renders citation outputs from a source record and runs the neutral-voice check.
+    - key: source-record-schema
+      path: schemas/source-record.schema.json
+      purpose: The JSON schema of a source record.
+    - key: example-source
+      path: examples/sources
+      purpose: An example source record for one channel clip.
+    - key: tte-cite-test
+      path: tests/test_tte_cite.py
+      purpose: Tests of tte_cite.py.
+    - key: citation-spec
+      path: docs/citation-template.md
+      purpose: The spec of the headless citation template.
+    - key: tte-check-workflow
+      path: .github/workflows/tte-check.yml
+      purpose: The GitHub workflow that runs the C-06 lint on every push and pull request.
+    - key: neutral-terms
+      path: ops/tte-webmaster/references/neutral-terms.json
+      purpose: The list of verdict terms the lint rejects; sits in the webmaster's folder, read by tte_cite.py.
+depends_on: []
+decisions:
+  - date: 2026-11-10
+    summary: Charter amendment C-06 (neutral voice), enforced by tte_cite.py and the tte-check workflow.
+    path: CHARTER.md
+unknowns:
+  - neutral-terms.json is claimed here because tte_cite.py reads it, but it sits in the webmaster's folder; whether to move it is not decided.

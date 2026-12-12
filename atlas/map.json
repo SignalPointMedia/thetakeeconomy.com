@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "The Take Economy magazine repository: The Take Economy",
+    "subtitle": "Generated from the box.yaml labels by skills-internal/cs-structure-atlas/scripts/box_maps.py. Do not edit; change a label and run the tool.",
+    "quality_profile": "standard"
+  },
+  "layout": {
+    "mode": "grid",
+    "origin": [
+      40,
+      40
+    ],
+    "cols": 2,
+    "gapX": 190,
+    "gapY": 70,
+    "cellW": 220,
+    "cellH": 72
+  },
+  "components": [
+    {
+      "id": "front-end",
+      "type": "backend",
+      "label": "Front End",
+      "sublabel": "Catalog, issue reader and Box Builder pages; run locally, not deployed.",
+      "tag": "DRAFT · issue reader is deprecated as a destination",
+      "sources": [
+        {
+          "path": "boxes/front-end/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "boxes/front-end/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 0,
+      "col": 1
+    },
+    {
+      "id": "skills",
+      "type": "database",
+      "label": "Magazine Box Types",
+      "sublabel": "Feature story, dossier, interview and field note skills.",
+      "tag": "DRAFT · skeletons; layout grammar mostly TODO",
+      "sources": [
+        {
+          "path": "skills/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "skills/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 1,
+      "col": 1
+    },
+    {
+      "id": "ops",
+      "type": "database",
+      "label": "Operations",
+      "sublabel": "Webmaster and Take check processes.",
+      "tag": "DRAFT",
+      "sources": [
+        {
+          "path": "ops/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "ops/box.yaml",
+          "label": "label"
+        },
+        {
+          "path": "ops/atlas/map.json",
+          "label": "map"
+        }
+      ],
+      "row": 2,
+      "col": 0
+    },
+    {
+      "id": "takes",
+      "type": "database",
+      "label": "Takes",
+      "sublabel": "Claims ledgers and the take intake form.",
+      "tag": "PLANNED · no takes yet",
+      "sources": [
+        {
+          "path": "takes/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "takes/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 3,
+      "col": 1
+    },
+    {
+      "id": "issues",
+      "type": "database",
+      "label": "Magazine Issues",
+      "sublabel": "Issue plans and corrections.",
+      "tag": "PLANNED · no issues yet",
+      "sources": [
+        {
+          "path": "issues/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "issues/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 4,
+      "col": 1
+    },
+    {
+      "id": "citation",
+      "type": "backend",
+      "label": "Citation Tool",
+      "sublabel": "Source records, citation outputs and the C-06 neutral-voice lint.",
+      "tag": "DRAFT · spec is a PROPOSAL; the lint runs on every push",
+      "sources": [
+        {
+          "path": "boxes/citation/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "boxes/citation/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 5,
+      "col": 1
+    },
+    {
+      "id": "docs",
+      "type": "database",
+      "label": "Proposed Specs",
+      "sublabel": "Proposals for takes, fact checks, member chat and presenter pages.",
+      "tag": "DRAFT · all PROPOSAL; nothing built",
+      "sources": [
+        {
+          "path": "docs/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "docs/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 6,
+      "col": 1
+    },
+    {
+      "id": "prototype",
+      "type": "database",
+      "label": "Prototype",
+      "sublabel": "Superseded single-file bundles, kept for reference.",
+      "tag": "DEPRECATED",
+      "sources": [
+        {
+          "path": "prototype/README.md",
+          "label": "explains the box"
+        },
+        {
+          "path": "prototype/box.yaml",
+          "label": "label"
+        }
+      ],
+      "row": 7,
+      "col": 0
+    }
+  ],
+  "connections": [
+    {
+      "id": "tte-webmaster-to-takes",
+      "from": "ops",
+      "to": "takes",
+      "label": "Webmaster to Takes: writes claims ledgers",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          265,
+          354
+        ],
+        [
+          265,
+          496
+        ]
+      ],
+      "labelAt": [
+        170,
+        414
+      ]
+    },
+    {
+      "id": "tte-webmaster-to-issues",
+      "from": "ops",
+      "to": "issues",
+      "label": "Webmaster to Magazine Issues: writes issue plans",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          281,
+          354
+        ],
+        [
+          281,
+          638
+        ]
+      ],
+      "labelAt": [
+        169,
+        512
+      ]
+    },
+    {
+      "id": "tte-webmaster-to-citation",
+      "from": "ops",
+      "to": "citation",
+      "label": "Webmaster to Citation Tool: runs the C-06 check",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          297,
+          354
+        ],
+        [
+          297,
+          780
+        ]
+      ],
+      "labelAt": [
+        220,
+        654
+      ]
+    },
+    {
+      "id": "tte-webmaster-to-skills",
+      "from": "ops",
+      "to": "skills",
+      "label": "Webmaster to Magazine Box Types: reads layout grammar",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          313,
+          354
+        ],
+        [
+          313,
+          212
+        ]
+      ],
+      "labelAt": [
+        189,
+        272
+      ]
+    },
+    {
+      "id": "tte-webmaster-to-front-end",
+      "from": "ops",
+      "to": "front-end",
+      "label": "Webmaster to Front End: runs site checks",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          329,
+          354
+        ],
+        [
+          329,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "take-check-to-docs",
+      "from": "ops",
+      "to": "docs",
+      "label": "Take Check to Proposed Specs: design in take-management-spec",
+      "fromSide": "right",
+      "toSide": "left",
+      "via": [
+        [
+          345,
+          354
+        ],
+        [
+          345,
+          922
+        ]
+      ],
+      "labelAt": [
+        345,
+        818
+      ]
+    }
+  ]
+}

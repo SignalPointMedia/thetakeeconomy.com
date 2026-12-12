@@ -1,0 +1,39 @@
+check:                # <date>-<contributor>-<slug>, same as the folder name. Used in links; never change it later.
+topic:                # the Magazine, for example: tariffs
+source:
+  url:
+  platform:           # youtube | tiktok | podcast | x | other
+  contributor: ""
+  handle: ""
+  published:          # YYYY-MM-DD
+  segment: {start: "00:00", end: "00:00"}
+transcript:
+  kind:               # auto-captions | publisher-captions | human
+  file: transcript.md
+take_summary: >
+
+checked:              # YYYY-MM-DD
+checked_by:
+
+statements:
+  - id: S1
+    time: "00:00"     # caption line where the quote starts
+    quote: ""         # the contributor's exact words, as they appear in transcript.md
+    kind:             # fact | opinion | speculation
+    verdict:          # held | false | open | not-checkable | skipped
+    open_reason:      # only for open: overstated | disputed | beyond-disclosure | unresolved
+    record: ""        # what the evidence shows. Required for held, false, open.
+    note: ""          # optional, for not-checkable and skipped
+    sources:
+      - url:
+        type:         # primary | secondary. A false verdict needs at least one primary.
+        supports: ""  # the exact words in the source that support `record`
+    # The rest is only for a false verdict. See references/falsehoods.md.
+    false_statement: ""
+    audio_confirmed:
+    second_check:
+    match_search:
+      run:
+      queries: []
+    matches:
+      - {url: , who: "", platform: , date: , quote: "", wording: , confirmed: }

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "0000-00-00-synthetic-upheld-s1",
+    "contributor": "Example Channel (made up)",
+    "time": "00:08",
+    "jump_url": null,
+    "statement": "The Supreme Court upheld the tariffs.",
+    "record": "The Court ruled the other way. It held that the emergency-powers law (IEEPA) does not authorize the President to impose tariffs.",
+    "sources": [
+      "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf",
+      "https://www.congress.gov/crs-product/LSB11398"
+    ],
+    "result": "falsehoods/0000-00-00-synthetic-upheld-s1/",
+    "also_said_by": 3,
+    "pattern": true
+  }
+]

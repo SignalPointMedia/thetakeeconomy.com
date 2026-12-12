@@ -1,0 +1,22 @@
+box: takes
+title: Takes
+kind: collection
+status: planned
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: thetakeeconomy
+purpose: >-
+  One folder per take, holding its claims ledger and source records, plus the
+  Submit a take issue form that brings takes in. The GitHub issue holds the
+  conversation; this folder holds what builders and the Verifier work from.
+summary: Claims ledgers and the take intake form.
+status_note: no takes yet
+instructions: README.md
+contains:
+  boxes: []
+  files:
+    - key: take-issue-forms
+      path: .github/ISSUE_TEMPLATE
+      purpose: The Submit a take issue form and its config.
+depends_on: []
+unknowns: []

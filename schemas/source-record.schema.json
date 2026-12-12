@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thetakeeconomy.com/schemas/source-record.schema.json",
+  "title": "TTE source record",
+  "description": "Headless citation template. One record per source appearance (a YouTube clip, a podcast episode, an article). Every output (Schema.org JSON-LD, CSL-JSON, box citation block, claims.yaml seed, Planner WORKING-README) is rendered from this record by scripts/tte_cite.py. The `internal` block is never rendered into any public output.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_version", "id", "take", "csl", "appearance", "assertions"],
+  "properties": {
+    "record_version": { "const": "0.1" },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Stable slug. Also used as the CSL item id."
+    },
+    "take": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["issue"],
+      "properties": {
+        "issue": { "type": "integer", "minimum": 1, "description": "GitHub issue number of the take (matches takes/<n>-<slug>/)." },
+        "narrative_id": { "type": "string", "description": "Narrative this source delivers, e.g. iran-2026. Optional until the narrative is defined." },
+        "mirror_of": { "type": "string", "description": "Historical narrative this one mirrors, e.g. iraq-2003." },
+        "phase": { "enum": ["claim", "amplification", "official-action", "outcome", "payout"] }
+      }
+    },
+    "csl": {
+      "description": "CSL-JSON item (Citation Style Language 1.0.2). Kept CSL-compatible so Zotero, Pandoc, and citeproc can consume it as-is. Our renderer fills `id` from the record id.",
+      "type": "object",
+      "required": ["type", "title", "URL"],
+      "properties": {
+        "type": { "enum": ["motion_picture", "broadcast", "webpage", "post", "post-weblog", "article-newspaper", "article-magazine", "interview", "speech", "hearing", "report", "song"] },
+        "title": { "type": "string", "minLength": 1 },
+        "author": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "family": { "type": "string" },
+              "given": { "type": "string" },
+              "literal": { "type": "string" }
+            },
+            "anyOf": [{ "required": ["literal"] }, { "required": ["family"] }]
+          }
+        },
+        "container-title": { "type": "string", "description": "Channel, show, or publication name." },
+        "publisher": { "type": "string", "description": "Platform, e.g. YouTube." },
+        "medium": { "type": "string" },
+        "URL": { "type": "string", "format": "uri" },
+        "issued": { "$ref": "#/$defs/cslDate" },
+        "accessed": { "$ref": "#/$defs/cslDate" },
+        "dimensions": { "type": "string", "description": "Running time, e.g. 12:34." },
+        "note": { "type": "string" }
+      }
+    },
+    "deliverer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "kind"],
+      "description": "Who delivered the take on air or in print. Named publicly. The payer is never recorded here (spec: never-divulge rule).",
+      "properties": {
+        "name": { "type": "string" },
+        "kind": { "enum": ["channel", "individual-creator", "news-outlet", "podcast", "appointee", "elected", "other"] },
+        "paid_delivery": {
+          "type": "boolean",
+          "default": false,
+          "description": "True only when internal.payment_record_ref is set. Enforced by tte_cite.py validate."
+        }
+      }
+    },
+    "appearance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "url"],
+      "properties": {
+        "format": { "enum": ["video", "audio", "text"] },
+        "platform": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "embed_url": { "type": "string", "format": "uri", "description": "Click-to-load embed (Charter C-34). For YouTube, a youtube-nocookie.com URL." },
+        "aspect_ratio": { "enum": ["16:9", "9:16", "1:1", "4:3"] },
+        "duration_seconds": { "type": "integer", "minimum": 0 },
+        "ingestion_seconds": { "type": "integer", "minimum": 0, "description": "Expected time to take in the cited portion. Feeds the 'how much time you got' filter." },
+        "thumbnail_url": { "type": "string", "format": "uri" },
+        "clips": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "start", "label"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^C[0-9]+$" },
+              "start": { "type": "integer", "minimum": 0, "description": "Seconds from the start (Schema.org Clip.startOffset)." },
+              "end": { "type": "integer", "minimum": 0 },
+              "label": { "type": "string", "description": "Neutral description of the segment. Linted." }
+            }
+          }
+        }
+      }
+    },
+    "assertions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "restated"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^A[0-9]+$" },
+          "clip": { "type": "string", "pattern": "^C[0-9]+$" },
+          "verbatim": { "type": "string", "description": "The source's own words, exactly as said. Exempt from the neutral-voice lint because it is attributed quotation." },
+          "restated": { "type": "string", "minLength": 1, "description": "Our neutral restatement: what the source said, with no verdict. Linted (Charter C-06)." },
+          "keywords": { "type": "array", "items": { "type": "string" } },
+          "research_questions": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "What has to be checked for this assertion to be used as fact. Feeds the Planner task. Linted."
+          }
+        }
+      }
+    },
+    "keywords": { "type": "array", "items": { "type": "string" }, "description": "Exported keywords for the whole source." },
+    "amplification_signal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method_version"],
+      "properties": {
+        "score": { "type": "number", "minimum": 0, "maximum": 1 },
+        "method_version": { "type": "string" }
+      }
+    },
+    "neutral_overrides": {
+      "type": "array",
+      "description": "Deliberate, reviewed exceptions to the neutral-voice lint. Each one is reported by the Verifier.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "term", "reason", "approved_by"],
+        "properties": {
+          "field": { "type": "string", "description": "JSON path of the field, e.g. assertions[0].restated" },
+          "term": { "type": "string" },
+          "reason": { "type": "string", "minLength": 10 },
+          "approved_by": { "const": "Colin Mattis" }
+        }
+      }
+    },
+    "internal": {
+      "type": "object",
+      "description": "Never rendered. Stripped from every output.",
+      "properties": {
+        "payment_record_ref": { "type": "string", "description": "Pointer to the evidence that this deliverer was paid. Required before deliverer.paid_delivery may be true." },
+        "notes": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "cslDate": {
+      "type": "object",
+      "properties": {
+        "date-parts": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "prefixItems": [
+              { "type": "integer", "minimum": 1000, "maximum": 9999 },
+              { "type": "integer", "minimum": 1, "maximum": 12 },
+              { "type": "integer", "minimum": 1, "maximum": 31 }
+            ]
+          },
+          "description": "[[year, month, day]]. Year comes first and is four digits, so [[3, 4]] fails."
+        },
+        "literal": { "type": "string" },
+        "raw": { "type": "string" }
+      }
+    }
+  }
+}

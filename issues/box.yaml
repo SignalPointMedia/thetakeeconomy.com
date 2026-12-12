@@ -1,0 +1,17 @@
+box: issues
+title: Magazine Issues
+kind: collection
+status: planned
+version: "0.1.0"
+reviewed: 2026-12-03
+parent: thetakeeconomy
+purpose: >-
+  One folder per magazine issue, holding the webmaster's plan and, after
+  publication, its corrections log.
+summary: Issue plans and corrections.
+status_note: no issues yet
+instructions: README.md
+contains:
+  boxes: []
+depends_on: []
+unknowns: []

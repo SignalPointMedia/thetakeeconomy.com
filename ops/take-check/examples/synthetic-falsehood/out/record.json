@@ -1,0 +1,19 @@
+{
+  "check": "0000-00-00-synthetic-upheld",
+  "contributor": "Example Channel (made up)",
+  "handle": "@example",
+  "topic": "tariffs",
+  "checked": "2026-11-18",
+  "public": {
+    "held": 0,
+    "false": 1
+  },
+  "internal": {
+    "checkable": 1,
+    "held": 0,
+    "false": 1,
+    "open": 0,
+    "not_checkable": 1,
+    "skipped": 0
+  }
+}
