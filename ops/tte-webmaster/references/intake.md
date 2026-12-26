@@ -50,6 +50,38 @@ claims:
 
 Use status `verified` only when a fact-check role has opened the source and confirmed it supports the exact claim text.
 
+## Search and prompt fields
+
+Every claim carries both fields, inside its own entry in `claims.yaml`.
+
+```yaml
+    repro_search:
+      exact_queries:         # every search run for this claim, as typed, in order
+        - '"exact phrase" name'
+      search_scope: ""       # where it was searched, and the date
+      included_sources: []   # the same URLs as this claim's sources
+      excluded_noise: ""     # what was dropped, and why
+      verified_date: null    # set by the fact-check role, never by the builder
+    challenge_prompt: |
+      Text a reader can copy into any AI to check the claim.
+```
+
+**`repro_search`**
+1. It lists every search that was run, including any that found nothing.
+2. `included_sources` matches the claim's `sources` exactly.
+3. A source found some other way, such as a link Colin supplied, is named in `search_scope`.
+
+**`challenge_prompt`**
+1. It gives the claim word for word, as in `text`.
+2. It gives every search in `exact_queries`.
+3. It ends with the site's own status for the claim, and asks the reader's AI whether its evidence supports that. The status comes last, so the AI looks before it compares. The fact-check role fills it in when it sets `status`.
+4. It asks for evidence for the claim, evidence against it, and links with dates.
+5. It names what is unsettled, without saying which answer the site expects.
+
+**When a claim changes,** both fields are rebuilt in the same commit.
+
+**A check fails if** a search, a source or the claim's wording differs between the fields, or the status in the prompt differs from the claim's `status`.
+
 ## On confirmation
 
 When Colin comments `confirm` or adds `take:confirmed`:
