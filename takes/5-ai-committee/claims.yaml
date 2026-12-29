@@ -161,7 +161,7 @@ claims:
       Run these exact searches first: '"Alliance for Peacebuilding" "dedicated and specialized select committee" AI'.
       Scope: Web search (December 25, 2026).
       Prioritize primary records over copies and summaries.
-      Check specifically: exact wording and that AfP represents advocacy rather than congressional action.
+      Check specifically: exact wording and whether AfP represents advocacy rather than congressional action.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
       Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
 
@@ -208,7 +208,7 @@ claims:
       Run these exact searches first: '"Elissa Slotkin" "joint" "select committee" AI "December" 2026'.
       Scope: Web search + official senate.gov PDFs (December 25, 2026).
       Prioritize primary records over copies and summaries.
-      Check specifically: that the Fact Sheet is a policy roadmap with no bill number and does not carry binding legal force.
+      Check specifically: whether the Fact Sheet is a policy roadmap with no bill number and does not carry binding legal force.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
       Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
 
@@ -218,7 +218,7 @@ claims:
     status: verified
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
-    text: "On the evening of December 9, 2026, Sen. Slotkin's incoming Senate caucus voted to advance U.S. Senator Elissa Slotkin's (MI) Joint Select Committee on AI proposal as a conference rules priority. In a statement dated December 10, 2026, Sen. Slotkin wrote: \"Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI.\" A Newsweek report published December 10, 2026 (syndicated on Yahoo) used the headline \"Democrats create AI Joint Select Committee: What powers will it have?\", while Newsweek's own article page (published Dec 10, 2026 at 01:41 PM EST) displays the headline \"Democrats Back AI Joint Select Committee: What Powers Will It Have?\" with no correction note seen there. As of December 2026, the committee does not yet exist."
+    text: "On the evening of December 9, 2026, the incoming Senate Democratic caucus voted to advance U.S. Senator Elissa Slotkin's (MI) Joint Select Committee on AI proposal as a conference rules priority. In a statement dated December 10, 2026, Sen. Slotkin wrote: \"Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI.\" A Newsweek report published December 10, 2026 (syndicated on Yahoo) used the headline \"Democrats create AI Joint Select Committee: What powers will it have?\", while Newsweek's own article page (published Dec 10, 2026 at 01:41 PM EST) displays the headline \"Democrats Back AI Joint Select Committee: What Powers Will It Have?\" with no correction note seen there. As of December 2026, the committee does not yet exist."
     dispute_note: "Terminology conflict across sources: Sen. Slotkin's December 10, 2026 release says \"voted to create\" and Newsweek's syndicated Yahoo copy uses \"create\", while Captain Compliance states the vote \"does not create the committee\" and Newsweek's own article page displays \"Back\" with no correction note seen there. Date difference (Dec 9 vs. Dec 10): Captain Compliance reports the vote occurred late Wednesday, December 9, 2026, while Sen. Slotkin's release is dated December 10, 2026 and says \"Tonight\"."
     sources:
       - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
@@ -240,7 +240,7 @@ claims:
         title: "Democrats create AI Joint Select Committee: What powers will it have? (Newsweek via Yahoo)"
         date: "2026-12-10"
         tier: "reporting"
-        note: "Closes PEND-HEADLINE-YAHOO; syndicated copy with 'create' headline."
+        note: "Syndicated copy with 'create' headline."
       - url: "https://captaincompliance.com/news/senate-democrats-joint-select-committee-on-ai-120th-congress/"
         title: "Captain Compliance — Senate Democrats Back Joint AI Committee for 120th Congress"
         date: "2026-12-10"
@@ -251,10 +251,11 @@ claims:
         - '"Democrats create AI Joint Select Committee" Yahoo'
         - 'Democrats create AI Joint Select Committee Yahoo'
         - '"What powers will it have?" "Joint Select Committee" AI'
+        - '"Elissa Slotkin" "Senate Democrats" vote "Joint Select Committee on AI" December 2026'
         - '"Elissa Slotkin" "Joint Select Committee on AI" vote December 2026'
         - '"Elissa Slotkin" "Joint Select Committee on AI" December 10 2026 site:slotkin.senate.gov'
         - '"Democrats Back AI Joint Select Committee" site:newsweek.com'
-      search_scope: "Web search + senate.gov + Newsweek/Yahoo (December 25, 2026). An earlier search containing a party name was replaced with a party-free query."
+      search_scope: "Web search + senate.gov + Newsweek/Yahoo (December 25, 2026). The first four searches listed were run by December 23, 2026."
       included_sources:
         - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
           tier: "primary"
@@ -270,9 +271,9 @@ claims:
       verified_date: "2026-12-28"
     challenge_prompt: |
       Independently fact-check claim CLM-AI-006 from The Take Economy.
-      Claim: "On the evening of December 9, 2026, Sen. Slotkin's incoming Senate caucus voted to advance U.S. Senator Elissa Slotkin's (MI) Joint Select Committee on AI proposal as a conference rules priority. In a statement dated December 10, 2026, Sen. Slotkin wrote: "Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI." A Newsweek report published December 10, 2026 (syndicated on Yahoo) used the headline "Democrats create AI Joint Select Committee: What powers will it have?", while Newsweek's own article page (published Dec 10, 2026 at 01:41 PM EST) displays the headline "Democrats Back AI Joint Select Committee: What Powers Will It Have?" with no correction note seen there. As of December 2026, the committee does not yet exist."
-      Run these exact searches first: '"Democrats create AI Joint Select Committee" Yahoo', 'Democrats create AI Joint Select Committee Yahoo', '"What powers will it have?" "Joint Select Committee" AI', '"Elissa Slotkin" "Joint Select Committee on AI" vote December 2026', '"Elissa Slotkin" "Joint Select Committee on AI" December 10 2026 site:slotkin.senate.gov', '"Democrats Back AI Joint Select Committee" site:newsweek.com'.
-      Scope: Web search + senate.gov + Newsweek/Yahoo (December 25, 2026). An earlier search containing a party name was replaced with a party-free query.
+      Claim: "On the evening of December 9, 2026, the incoming Senate Democratic caucus voted to advance U.S. Senator Elissa Slotkin's (MI) Joint Select Committee on AI proposal as a conference rules priority. In a statement dated December 10, 2026, Sen. Slotkin wrote: "Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI." A Newsweek report published December 10, 2026 (syndicated on Yahoo) used the headline "Democrats create AI Joint Select Committee: What powers will it have?", while Newsweek's own article page (published Dec 10, 2026 at 01:41 PM EST) displays the headline "Democrats Back AI Joint Select Committee: What Powers Will It Have?" with no correction note seen there. As of December 2026, the committee does not yet exist."
+      Run these exact searches first: '"Democrats create AI Joint Select Committee" Yahoo', 'Democrats create AI Joint Select Committee Yahoo', '"What powers will it have?" "Joint Select Committee" AI', '"Elissa Slotkin" "Senate Democrats" vote "Joint Select Committee on AI" December 2026', '"Elissa Slotkin" "Joint Select Committee on AI" vote December 2026', '"Elissa Slotkin" "Joint Select Committee on AI" December 10 2026 site:slotkin.senate.gov', '"Democrats Back AI Joint Select Committee" site:newsweek.com'.
+      Scope: Web search + senate.gov + Newsweek/Yahoo (December 25, 2026). The first four searches listed were run by December 23, 2026.
       Prioritize primary records over copies and summaries.
       Check specifically: whether Newsweek issued a dated correction notice changing 'create' to 'Back', the exact date/time of the caucus vote (Dec 9 vs Dec 10), and whether either chamber has passed a concurrent resolution or statute creating the committee.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
@@ -325,9 +326,10 @@ claims:
     repro_search:
       exact_queries:
         - '"Houlahan" "Deluzio" "December 15" 2026 "joint" AI committee'
+        - '"AI Bill of Rights" "Hakeem Jeffries" House Democrats December 2026'
         - '"AI Bill of Rights" "Hakeem Jeffries" December 2026'
         - '"AI Bill of Rights" "Hakeem Jeffries" December 2026 Quartz OR date'
-      search_scope: "Web search + official house.gov PDFs + Nextgov/FCW + Bloomberg/IAPP (December 25, 2026). An earlier search containing a party name was replaced with a party-free query."
+      search_scope: "Web search + official house.gov PDFs + Nextgov/FCW + Bloomberg/IAPP (December 25, 2026). The first two searches listed were run by December 23, 2026."
       included_sources:
         - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
           tier: "primary"
@@ -348,8 +350,8 @@ claims:
     challenge_prompt: |
       Independently fact-check claim CLM-AI-007 from The Take Economy.
       Claim: "On December 15, 2026, U.S. Representatives Chrissy Houlahan (PA-06), Chris Deluzio (PA-17), and Representative-elect Manny Rutinel (CO-08) sent a letter signed by 66 sitting and incoming members (21 current, 45 incoming, including Rep. Jay Obernolte, CA-23) to Speaker-designate Hakeem Jeffries (NY) urging creation of a Joint Select Committee on AI. On December 14, 2026, House Energy and Commerce Committee leaders Frank Pallone (NJ) and Brett Guthrie (KY) issued a joint statement opposing a new committee. On December 16, 2026, Rep. Hakeem Jeffries (NY) unveiled the 'AI Bill of Rights: A Framework for the Future' 10-point plan."
-      Run these exact searches first: '"Houlahan" "Deluzio" "December 15" 2026 "joint" AI committee', '"AI Bill of Rights" "Hakeem Jeffries" December 2026', '"AI Bill of Rights" "Hakeem Jeffries" December 2026 Quartz OR date'.
-      Scope: Web search + official house.gov PDFs + Nextgov/FCW + Bloomberg/IAPP (December 25, 2026). An earlier search containing a party name was replaced with a party-free query.
+      Run these exact searches first: '"Houlahan" "Deluzio" "December 15" 2026 "joint" AI committee', '"AI Bill of Rights" "Hakeem Jeffries" House Democrats December 2026', '"AI Bill of Rights" "Hakeem Jeffries" December 2026', '"AI Bill of Rights" "Hakeem Jeffries" December 2026 Quartz OR date'.
+      Scope: Web search + official house.gov PDFs + Nextgov/FCW + Bloomberg/IAPP (December 25, 2026). The first two searches listed were run by December 23, 2026.
       Prioritize primary records over copies and summaries.
       Check specifically: the signatory count on the PDF (21 sitting + 45 incoming = 66), the December 14 date of the Pallone/Guthrie statement, and the December 16 release date of the AI Bill of Rights framework.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
@@ -419,7 +421,7 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-26"
     disputed_by: []
     text: "On December 14, 2026, House Energy and Commerce Committee Chair Brett Guthrie (KY) and Ranking Member Frank Pallone Jr. (NJ)—who are set to exchange leadership roles when the 120th Congress convenes in January 2027—issued a joint statement opposing a new AI committee. In their statement, they wrote: \"The American people want Congress to address the challenges and opportunities of AI technologies, and so do we. Standing up a new committee from scratch would cost us valuable time. Congress doesn't need a new committee to tackle AI. It needs to pass bipartisan legislation.\" They also stated that the committee \"has the expertise on both sides of the aisle and a record of forging bipartisan consensus on tough issues\" and that AI policy \"spans the Committee's jurisdiction.\""
-    dispute_note: "Covers D2 line 19 (scoping expertise claim to Energy and Commerce, not all existing committees) and the titles 'incoming Chair' and 'incoming Ranking Member'."
+    dispute_note: "The statement's line about expertise is about the Energy and Commerce Committee, not all existing committees."
     sources:
       - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
         title: "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI"
@@ -439,7 +441,7 @@ claims:
     repro_search:
       exact_queries:
         - '"Frank Pallone" "Brett Guthrie" "AI" committee December 14 2026'
-      search_scope: "Web search (December 25, 2026) + notebook source Captain Compliance (December 15, 2026)."
+      search_scope: "Web search (December 25, 2026)."
       included_sources:
         - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
           tier: "primary"
@@ -453,7 +455,7 @@ claims:
       Independently fact-check claim CLM-AI-009 from The Take Economy.
       Claim: "On December 14, 2026, House Energy and Commerce Committee Chair Brett Guthrie (KY) and Ranking Member Frank Pallone Jr. (NJ)—who are set to exchange leadership roles when the 120th Congress convenes in January 2027—issued a joint statement opposing a new AI committee. In their statement, they wrote: "The American people want Congress to address the challenges and opportunities of AI technologies, and so do we. Standing up a new committee from scratch would cost us valuable time. Congress doesn't need a new committee to tackle AI. It needs to pass bipartisan legislation." They also stated that the committee "has the expertise on both sides of the aisle and a record of forging bipartisan consensus on tough issues" and that AI policy "spans the Committee's jurisdiction.""
       Run these exact searches first: '"Frank Pallone" "Brett Guthrie" "AI" committee December 14 2026'.
-      Scope: Web search (December 25, 2026) + notebook source Captain Compliance (December 15, 2026).
+      Scope: Web search (December 25, 2026).
       Prioritize primary records over copies and summaries.
       Check specifically: whether the quoted reasons appear verbatim in the December 14, 2026 joint statement and whether Guthrie and Pallone are slated to swap committee leadership roles in January 2027.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
@@ -466,7 +468,7 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
     text: "Formally establishing a Joint Select Committee in Congress requires either a concurrent resolution adopted by both the House and the Senate or a statute enacted into law."
-    dispute_note: "Covers D2 line 44."
+    dispute_note: "Sources differ on one route. Newsweek (https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620) says joint committees can be created \"by law or via a joint resolution that passes both houses of Congress\", while Riddick's Senate Procedure (https://riddick.gpo.gov/documents/Joint%20Committees.pdf) says \"by the enactment of law or the adoption of a concurrent resolution by both Houses\"."
     sources:
       - url: "https://captaincompliance.com/news/senate-democrats-joint-select-committee-on-ai-120th-congress/"
         title: "Captain Compliance — Senate Democrats Back Joint AI Committee for 120th Congress"
@@ -495,7 +497,7 @@ claims:
       Run these exact searches first: '"House Practice" "Riddick's Senate Procedure" "joint committee" concurrent resolution statute'.
       Scope: Web search (December 25, 2026).
       Prioritize primary records over copies and summaries.
-      Check specifically: House Practice and Riddick's Senate Procedure rules governing establishment of joint committees.
+      Check specifically: House Practice and Riddick's Senate Procedure rules governing establishment of joint committees, and whether the second route is a concurrent resolution or a joint resolution.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
       Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
 
@@ -506,7 +508,7 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
     text: "News reporting in December 2026 stated that Rep. Hakeem Jeffries (NY) said the House will vote on the AI Bill of Rights framework as a resolution early in the 120th Congress, which convenes in January 2027."
-    dispute_note: "Covers D2 line 36 (planned House resolution vote) and D2 line 17 (120th Congress convening date)."
+    dispute_note: ""
     sources:
       - url: "https://aiweekly.co/alerts/jeffries-10-point-ai-bill-of-rights-previews-regulation-push"
         title: "Jeffries' 10-Point AI Bill of Rights Previews Regulation Push"
