@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "houlahan-release-2026-12-15",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Houlahan, Deluzio, Rutinel Urge Creation of AI Select Committee",
+    "author": [
+      {
+        "literal": "Office of U.S. Representative Chrissy Houlahan"
+      }
+    ],
+    "publisher": "house.gov",
+    "URL": "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Representative Chrissy Houlahan (PA-06)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "house.gov",
+    "url": "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Official press release dated December 15, 2026 accompanying the letter to Speaker-designate Hakeem Jeffries (NY)."
+    }
+  ]
+}

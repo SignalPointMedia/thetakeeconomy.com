@@ -1,0 +1,54 @@
+{
+  "record_version": "0.1",
+  "id": "gallego-letter-2026-09-09",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "report",
+    "title": "9-9-2026 AI Select Committee Letter",
+    "author": [
+      {
+        "family": "Gallego",
+        "given": "Ruben"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          9
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senator Ruben Gallego (AZ)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "On September 9, 2026, U.S. Senator Ruben Gallego (AZ) sent a letter to Senate leaders John Thune (SD) and Chuck Schumer (NY) requesting a bipartisan Senate Select Committee on AI with subpoena power."
+    }
+  ]
+}

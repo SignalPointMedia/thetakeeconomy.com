@@ -1,0 +1,54 @@
+{
+  "record_version": "0.1",
+  "id": "energycommerce-guthrie-pallone-2026-12-14",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI",
+    "author": [
+      {
+        "literal": "Office of the U.S. House Committee on Energy and Commerce"
+      }
+    ],
+    "publisher": "house.gov",
+    "URL": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. House Committee on Energy and Commerce",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "house.gov",
+    "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The American people want Congress to address the challenges and opportunities of AI technologies, and so do we. Standing up a new committee from scratch would cost us valuable time. Congress doesn't need a new committee to tackle AI. It needs to pass bipartisan legislation.",
+      "restated": "On December 14, 2026, U.S. Representative Brett Guthrie (KY) and U.S. Representative Frank Pallone Jr. (NJ) issued a joint statement opposing a new AI committee, stating it would cost valuable time and that Congress needs to pass bipartisan legislation."
+    }
+  ]
+}

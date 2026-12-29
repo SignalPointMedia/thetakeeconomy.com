@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "houlahan-bluesky-2026-12-21",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "post",
+    "title": "Rep. Chrissy Houlahan Bluesky post on AI safety and a dedicated committee on AI",
+    "author": [
+      {
+        "family": "Houlahan",
+        "given": "Chrissy"
+      }
+    ],
+    "publisher": "Bluesky",
+    "URL": "https://bsky.app/profile/houlahan.house.gov/post/3n57icoy3im24",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Representative Chrissy Houlahan (PA-06)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Bluesky",
+    "url": "https://bsky.app/profile/houlahan.house.gov/post/3n57icoy3im24"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The American public expects Congress to take swift and decisive action in dealing with AI safety. We need a dedicated committee on AI that will fully explore the risks of this technology, weighed against any potential benefits, while developing real safeguards for the American people.",
+      "restated": "On December 21, 2026, U.S. Representative Chrissy Houlahan (PA-06) posted on Bluesky calling for a dedicated committee on AI."
+    }
+  ]
+}

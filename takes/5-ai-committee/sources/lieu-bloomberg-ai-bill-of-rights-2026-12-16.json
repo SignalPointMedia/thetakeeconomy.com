@@ -1,0 +1,49 @@
+{
+  "record_version": "0.1",
+  "id": "lieu-bloomberg-ai-bill-of-rights-2026-12-16",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Jeffries Unveils AI 'Bill of Rights' to Guide Democratic Goals",
+    "container-title": "Bloomberg News (reposted on lieu.house.gov)",
+    "publisher": "house.gov",
+    "URL": "https://lieu.house.gov/media-center/in-the-news/jeffries-unveils-ai-bill-rights-guide-democratic-goals",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Bloomberg News (reposted by U.S. Representative Ted Lieu, CA)",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "house.gov",
+    "url": "https://lieu.house.gov/media-center/in-the-news/jeffries-unveils-ai-bill-rights-guide-democratic-goals"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "News report stating U.S. Representative Hakeem Jeffries (NY) unveiled the AI Bill of Rights framework on December 16, 2026."
+    }
+  ]
+}

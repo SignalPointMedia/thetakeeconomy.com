@@ -1,0 +1,54 @@
+{
+  "record_version": "0.1",
+  "id": "slotkin-letter-2026-12-02",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "report",
+    "title": "Dear Colleague Letter & Proposed Rules Change (Joint Select Committee on AI)",
+    "author": [
+      {
+        "family": "Slotkin",
+        "given": "Elissa"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senator Elissa Slotkin (MI)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "On December 2, 2026, U.S. Senator Elissa Slotkin (MI) circulated a Dear Colleague letter proposing a conference rules amendment (Rule X, paragraph 12) for an 18-member Joint Select Committee on AI, pointing to the 1946 Joint Committee on Atomic Energy as an example."
+    }
+  ]
+}

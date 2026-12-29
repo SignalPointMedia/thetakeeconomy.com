@@ -1,0 +1,35 @@
+{
+  "record_version": "0.1",
+  "id": "oneclickpolitics-hr2385",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "H.R. 2385 Status Tracker",
+    "publisher": "One Click Politics",
+    "URL": "https://www.oneclickpolitics.com/bills/120528-hr-2385",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "note": "Bill date: December 15, 2026 (page shows no publication date)."
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "One Click Politics",
+    "url": "https://www.oneclickpolitics.com/bills/120528-hr-2385"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Bill tracker showing H.R. 2385 (CREATE AI Act) passed the House and was received in the Senate on December 15, 2026."
+    }
+  ]
+}

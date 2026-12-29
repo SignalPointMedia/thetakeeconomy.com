@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "yahoo-newsweek-create-2026-12-10",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Democrats create AI Joint Select Committee: What powers will it have?",
+    "author": [
+      {
+        "family": "Edwards",
+        "given": "Joe"
+      }
+    ],
+    "container-title": "Newsweek",
+    "publisher": "Yahoo News",
+    "URL": "https://www.yahoo.com/news/politics/articles/democrats-create-ai-joint-select-184105212.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Newsweek (via Yahoo News)",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/democrats-create-ai-joint-select-184105212.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "A Newsweek report syndicated on Yahoo News on December 10, 2026 used the headline 'Democrats create AI Joint Select Committee: What powers will it have?'."
+    }
+  ]
+}

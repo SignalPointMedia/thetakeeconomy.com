@@ -1,0 +1,48 @@
+{
+  "record_version": "0.1",
+  "id": "aiweekly-ai-bill-of-rights-2026-12-21",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Jeffries' 10-Point AI Bill of Rights Previews Regulation Push",
+    "publisher": "AI Weekly",
+    "URL": "https://aiweekly.co/alerts/jeffries-10-point-ai-bill-of-rights-previews-regulation-push",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "AI Weekly",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "aiweekly.co",
+    "url": "https://aiweekly.co/alerts/jeffries-10-point-ai-bill-of-rights-previews-regulation-push"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "News alert dated December 21, 2026 stating that Rep. Hakeem Jeffries (NY) said the House will vote on the 10-point AI Bill of Rights framework as a resolution early in the 120th Congress."
+    }
+  ]
+}

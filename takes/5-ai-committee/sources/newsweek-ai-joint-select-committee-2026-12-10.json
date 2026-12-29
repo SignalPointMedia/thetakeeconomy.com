@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "newsweek-ai-joint-select-committee-2026-12-10",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "article-magazine",
+    "title": "Democrats Back AI Joint Select Committee: What Powers Will It Have?",
+    "author": [
+      {
+        "family": "Edwards",
+        "given": "Joe"
+      }
+    ],
+    "container-title": "Newsweek",
+    "publisher": "Newsweek",
+    "URL": "https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "note": "Published Dec 10, 2026 at 01:41 PM EST; no correction note seen on article page."
+  },
+  "deliverer": {
+    "name": "Newsweek",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "newsweek.com",
+    "url": "https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Newsweek article page published December 10, 2026 at 01:41 PM EST displays the headline 'Democrats Back AI Joint Select Committee: What Powers Will It Have?' with no correction note seen."
+    }
+  ]
+}

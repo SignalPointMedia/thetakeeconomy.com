@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "afp-release-2026-11-19",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "As AI-Related Risks Grow, AfP Calls on the U.S. Congress to Act Quickly",
+    "author": [
+      {
+        "literal": "Alliance for Peacebuilding"
+      }
+    ],
+    "publisher": "Alliance for Peacebuilding",
+    "URL": "https://www.allianceforpeacebuilding.org/afp-publications/afp-ai-congress-risks111926",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          19
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "note": "Page displays 'Last updated November 24, 2026'."
+  },
+  "deliverer": {
+    "name": "Alliance for Peacebuilding",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "allianceforpeacebuilding.org",
+    "url": "https://www.allianceforpeacebuilding.org/afp-publications/afp-ai-congress-risks111926"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Establishes a dedicated and specialized select committee that centralizes current fragmented AI oversight spread across overlapping committees",
+      "restated": "The Alliance for Peacebuilding called on Congress on November 19, 2026 to establish a dedicated and specialized select committee on AI and an AI Commission."
+    }
+  ]
+}

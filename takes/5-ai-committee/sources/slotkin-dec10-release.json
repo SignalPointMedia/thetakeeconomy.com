@@ -1,0 +1,54 @@
+{
+  "record_version": "0.1",
+  "id": "slotkin-dec10-release",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Slotkin Statement on the Advancement of her Joint Select Committee on AI",
+    "author": [
+      {
+        "literal": "Office of U.S. Senator Elissa Slotkin"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senator Elissa Slotkin (MI)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI.",
+      "restated": "On December 10, 2026, U.S. Senator Elissa Slotkin (MI) issued a press release stating the incoming caucus voted to create a Joint Select Committee on AI."
+    }
+  ]
+}

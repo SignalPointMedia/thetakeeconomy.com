@@ -1,0 +1,62 @@
+{
+  "record_version": "0.1",
+  "id": "houlahan-letter-2026-12-15",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "report",
+    "title": "Joint Select Committee on AI Letter",
+    "author": [
+      {
+        "family": "Houlahan",
+        "given": "Chrissy"
+      },
+      {
+        "family": "Deluzio",
+        "given": "Chris"
+      },
+      {
+        "family": "Rutinel",
+        "given": "Manny"
+      }
+    ],
+    "publisher": "house.gov",
+    "URL": "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Representative Chrissy Houlahan (PA-06)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "house.gov",
+    "url": "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Letter dated December 15, 2026 signed by 66 sitting and incoming House members urging Speaker-designate Hakeem Jeffries (NY) to support creation of a Joint Select Committee on AI."
+    }
+  ]
+}

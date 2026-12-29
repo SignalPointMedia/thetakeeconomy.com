@@ -1,0 +1,48 @@
+{
+  "record_version": "0.1",
+  "id": "hooperlundy-ai-agenda-2026-12-18",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "article-magazine",
+    "title": "Congress Begins Outlining AI Legislative Agenda as Debate Emerges Over Committee Jurisdiction",
+    "publisher": "Hooper Lundy & Bookman",
+    "URL": "https://hooperlundy.com/congress-begins-outlining-ai-legislative-agenda-as-debate-emerges-over-committee-jurisdiction/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Hooper Lundy & Bookman",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "hooperlundy.com",
+    "url": "https://hooperlundy.com/congress-begins-outlining-ai-legislative-agenda-as-debate-emerges-over-committee-jurisdiction/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Analysis dated December 18, 2026 stating that U.S. Representatives Brett Guthrie (KY) and Frank Pallone Jr. (NJ) will exchange House Energy and Commerce Committee leadership roles in January 2027, and that House members of the incoming majority plan to vote on the AI Bill of Rights resolution early in 2027."
+    }
+  ]
+}

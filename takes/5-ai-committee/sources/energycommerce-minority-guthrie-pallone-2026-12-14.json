@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "energycommerce-minority-guthrie-pallone-2026-12-14",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI (minority committee press release)",
+    "author": [
+      {
+        "literal": "U.S. House Committee on Energy and Commerce (minority office)"
+      }
+    ],
+    "publisher": "house.gov",
+    "URL": "https://democrats-energycommerce.house.gov/media/press-releases/guthrie-pallone-energy-and-commerce-ready-act-ai",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Representative Frank Pallone Jr. (NJ) and U.S. Representative Brett Guthrie (KY)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "house.gov",
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/guthrie-pallone-energy-and-commerce-ready-act-ai"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Corroborates the December 14, 2026 joint statement by U.S. Representatives Brett Guthrie (KY) and Frank Pallone Jr. (NJ) opposing creation of a new AI committee."
+    }
+  ]
+}
