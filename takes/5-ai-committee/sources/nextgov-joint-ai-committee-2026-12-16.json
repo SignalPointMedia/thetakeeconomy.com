@@ -1,0 +1,49 @@
+{
+  "record_version": "0.1",
+  "id": "nextgov-joint-ai-committee-2026-12-16",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "House lawmakers call for creation of a joint AI committee",
+    "container-title": "Nextgov/FCW",
+    "publisher": "Government Executive Media Group",
+    "URL": "https://www.nextgov.com/artificial-intelligence/2026/12/house-lawmakers-call-creation-joint-ai-committee/417832/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Nextgov/FCW",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "nextgov.com",
+    "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-lawmakers-call-creation-joint-ai-committee/417832/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Nextgov/FCW reported on December 16, 2026 on the 66-member letter to Speaker-designate Hakeem Jeffries (NY) and the joint statement opposing a new committee."
+    }
+  ]
+}

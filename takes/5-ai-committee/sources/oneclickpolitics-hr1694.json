@@ -1,0 +1,35 @@
+{
+  "record_version": "0.1",
+  "id": "oneclickpolitics-hr1694",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "H.R. 1694 Status Tracker",
+    "publisher": "One Click Politics",
+    "URL": "https://www.oneclickpolitics.com/bills/117970-hr-1694",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "note": "Bill date: February 27, 2025 (page shows no publication date)."
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "One Click Politics",
+    "url": "https://www.oneclickpolitics.com/bills/117970-hr-1694"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Bill tracker showing H.R. 1694 (AI Accountability Act) was introduced February 27, 2025 and referred to committee."
+    }
+  ]
+}

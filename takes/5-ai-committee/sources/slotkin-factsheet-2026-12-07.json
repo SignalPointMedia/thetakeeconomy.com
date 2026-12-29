@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "slotkin-factsheet-2026-12-07",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "report",
+    "title": "AI Plan Fact Sheet",
+    "author": [
+      {
+        "literal": "Office of U.S. Senator Elissa Slotkin"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senator Elissa Slotkin (MI)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "On December 7, 2026, U.S. Senator Elissa Slotkin (MI) released an AI Plan Fact Sheet outlining her proposal for a Joint Select Committee on AI."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "crookedmedia-what-a-day-2026-12-16",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "post-weblog",
+    "title": "What A Day: It's Getting Bot in Here",
+    "author": [
+      {
+        "family": "Berg",
+        "given": "Matt"
+      }
+    ],
+    "container-title": "What A Day",
+    "publisher": "Crooked Media",
+    "URL": "https://crookedmedia.substack.com/p/what-a-day-its-getting-bot-in-here-80e",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Crooked Media / What A Day",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Substack",
+    "url": "https://crookedmedia.substack.com/p/what-a-day-its-getting-bot-in-here-80e"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The idea that the [select committee] is not even worth exploring … is sort of stunning to me,",
+      "restated": "The newsletter quotes U.S. Representative Chrissy Houlahan (PA-06) regarding a proposed select committee on AI."
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+take: 5
+restatement_frozen: true
+claims:
+  - id: CLM-AI-001
+    topic_key: "citation/houlahan-ai-committee-quotes"
+    type: "disputed_classification"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-28"
+    disputed_by: []
+    text: "In Crooked Media's What A Day newsletter dated December 16, 2026 ('It's Getting Bot in Here'), Rep. Chrissy Houlahan (PA-06) was quoted as saying \"The idea that the [select committee] is not even worth exploring … is sort of stunning to me,\" while a quote graphic carried by Rep. Houlahan's December 21, 2026 Bluesky and Facebook posts substitutes \"an AI Committee\" for \"[select committee]\" and omits the ellipsis. On December 21, 2026, Rep. Houlahan published a Bluesky post stating \"The American public expects Congress to take swift and decisive action in dealing with AI safety. We need a dedicated committee on AI that will fully explore the risks of this technology, weighed against any potential benefits, while developing real safeguards for the American people.\" An official Facebook post published Monday, December 21, 2026 at 4:30 PM Eastern carries the same wording."
+    dispute_note: "Chronology corrected from prior draft: the December 16, 2026 newsletter preceded the December 21, 2026 Bluesky and Facebook posts. The quote graphic attached to those December 21, 2026 posts differs slightly from the newsletter text ('an AI Committee' vs. '[select committee]', ellipsis omitted)."
+    sources:
+      - url: "https://crookedmedia.substack.com/p/what-a-day-its-getting-bot-in-here-80e"
+        title: "What A Day: 'It's Getting Bot in Here' (Crooked Media)"
+        date: "2026-12-16"
+        tier: "reporting"
+        note: "Original newsletter text containing the verbatim quote; replaces Reddit mirror."
+      - url: "https://bsky.app/profile/houlahan.house.gov/post/3n57icoy3im24"
+        title: "Rep. Chrissy Houlahan Bluesky post (Dec 21, 2026)"
+        date: "2026-12-21"
+        tier: "primary"
+        note: "Direct post URL (not profile) showing the quote on AI safety and a dedicated committee on AI."
+      - url: "https://www.facebook.com/RepChrissyHoulahan/posts/pfbid0WoVGPmDHsmWGsKUWFqzvGBdXd8JaVVPSV3MafZeynT4w5XTSXBo896KYYaXohXNql"
+        title: "Rep. Chrissy Houlahan Official Facebook Post"
+        date: "2026-12-21"
+        tier: "primary"
+        note: "Official Facebook post page shows Monday, December 21, 2026 at 4:30 PM Eastern, carrying the same wording as the Bluesky post and the quote graphic."
+    repro_search:
+      exact_queries:
+        - '"Chrissy Houlahan" "AI safety" "dedicated committee on AI"'
+        - '"Chrissy Houlahan" "not even worth exploring" "AI Committee"'
+        - '"It''s Getting Bot in Here" "Chrissy Houlahan" "not even worth exploring"'
+      search_scope: "Web search + Facebook permalink supplied by Colin Mattis in THE-TAKE.md (December 25, 2026)."
+      included_sources:
+        - url: "https://crookedmedia.substack.com/p/what-a-day-its-getting-bot-in-here-80e"
+          tier: "reporting"
+        - url: "https://bsky.app/profile/houlahan.house.gov/post/3n57icoy3im24"
+          tier: "primary"
+        - url: "https://www.facebook.com/RepChrissyHoulahan/posts/pfbid0WoVGPmDHsmWGsKUWFqzvGBdXd8JaVVPSV3MafZeynT4w5XTSXBo896KYYaXohXNql"
+          tier: "primary"
+      excluded_noise: "Dropped Reddit mirror (reddit.com/r/FriendsofthePod) in favor of original Crooked Media newsletter; dropped Bluesky profile URL in favor of direct post permalink."
+      verified_date: "2026-12-28"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-001 from The Take Economy.
+      Claim: "In Crooked Media's What A Day newsletter dated December 16, 2026 ('It's Getting Bot in Here'), Rep. Chrissy Houlahan (PA-06) was quoted as saying "The idea that the [select committee] is not even worth exploring … is sort of stunning to me," while a quote graphic carried by Rep. Houlahan's December 21, 2026 Bluesky and Facebook posts substitutes "an AI Committee" for "[select committee]" and omits the ellipsis. On December 21, 2026, Rep. Houlahan published a Bluesky post stating "The American public expects Congress to take swift and decisive action in dealing with AI safety. We need a dedicated committee on AI that will fully explore the risks of this technology, weighed against any potential benefits, while developing real safeguards for the American people." An official Facebook post published Monday, December 21, 2026 at 4:30 PM Eastern carries the same wording."
+      Run these exact searches first: '"Chrissy Houlahan" "AI safety" "dedicated committee on AI"', '"Chrissy Houlahan" "not even worth exploring" "AI Committee"', '"It's Getting Bot in Here" "Chrissy Houlahan" "not even worth exploring"'.
+      Scope: Web search + Facebook permalink supplied by Colin Mattis in THE-TAKE.md (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact wording difference between the graphic and the newsletter.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-002
+    topic_key: "citation/congress-hr4223-ai-commission-2023"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-26"
+    disputed_by: []
+    text: "U.S. Representatives Ted Lieu (CA), Ken Buck (CO), and Anna Eshoo (CA) introduced the National AI Commission Act (H.R. 4223) in the 118th Congress to establish a 20-member AI commission; the bill was introduced on June 20, 2023, covered in news reports on June 21, 2023, and died in committee."
+    dispute_note: "News reports appeared June 21, 2023; bill record shows formal introduction and referral on June 20, 2023."
+    sources:
+      - url: "https://lieu.house.gov/media-center/in-the-news/bipartisan-house-members-propose-ai-commission"
+        title: "Bipartisan House members propose AI commission (The Hill reprint on lieu.house.gov)"
+        date: "2023-06-21"
+        tier: "reporting"
+        note: "News report describing the 20-member commission proposal (reclassified from primary to reporting)."
+      - url: "https://www.oneclickpolitics.com/bills/1359790-hr-4223"
+        title: "One Click Politics — H.R. 4223 Bill Record (118th Congress)"
+        date: ""
+        tier: "analysis"
+        note: "Bill status tracker confirming June 20, 2023 introduction and death in committee. Page shows no publication date."
+    repro_search:
+      exact_queries:
+        - '"Ted Lieu" "Anna Eshoo" "Ken Buck" "June 21, 2023" AI commission'
+        - '"H.R. 4223" "National AI Commission Act" 118th Congress status'
+      search_scope: "Web search + congressional bill trackers (December 25, 2026)."
+      included_sources:
+        - url: "https://lieu.house.gov/media-center/in-the-news/bipartisan-house-members-propose-ai-commission"
+          tier: "reporting"
+        - url: "https://www.oneclickpolitics.com/bills/1359790-hr-4223"
+          tier: "analysis"
+      excluded_noise: "Dropped syndicated radio pickups and unrelated corporate or library AI committee pages."
+      verified_date: "2026-12-26"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-002 from The Take Economy.
+      Claim: "U.S. Representatives Ted Lieu (CA), Ken Buck (CO), and Anna Eshoo (CA) introduced the National AI Commission Act (H.R. 4223) in the 118th Congress to establish a 20-member AI commission; the bill was introduced on June 20, 2023, covered in news reports on June 21, 2023, and died in committee."
+      Run these exact searches first: '"Ted Lieu" "Anna Eshoo" "Ken Buck" "June 21, 2023" AI commission', '"H.R. 4223" "National AI Commission Act" 118th Congress status'.
+      Scope: Web search + congressional bill trackers (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact introduction date (June 20 vs. June 21, 2023) and whether the bill advanced out of committee.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-003
+    topic_key: "citation/gallego-lujan-senate-ai-committee-letters-2026"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-26"
+    disputed_by: []
+    text: "On September 9, 2026, U.S. Senator Ruben Gallego (AZ) sent a letter to Senate leaders John Thune (SD) and Chuck Schumer (NY) urging the establishment of a Senate Select Committee on AI with subpoena power; on September 28, 2026, U.S. Senator Ben Ray Luján (NM) released a separate letter making a similar request."
+    dispute_note: ""
+    sources:
+      - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+        title: "Sen. Ruben Gallego — AI Select Committee Letter PDF"
+        date: "2026-09-09"
+        tier: "primary"
+        note: "Original letter PDF urging establishment of a Senate Select Committee on AI with subpoena power."
+      - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+        title: "Sen. Ben Ray Luján — Press Release & Letter Text"
+        date: "2026-09-28"
+        tier: "primary"
+        note: "Official press release announcing a separate letter to Senate leadership."
+    repro_search:
+      exact_queries:
+        - '"Ruben Gallego" "select committee" AI "September 9, 2026" OR "2026"'
+        - '"Ben Ray Luján" OR "Lujan" "select committee" AI 2026'
+      search_scope: "Web search + official senate.gov releases/PDFs (December 25, 2026)."
+      included_sources:
+        - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+          tier: "primary"
+        - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+          tier: "primary"
+      excluded_noise: "Dropped syndicated reprints and secondary summaries where primary Senate PDFs/releases were available."
+      verified_date: "2026-12-26"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-003 from The Take Economy.
+      Claim: "On September 9, 2026, U.S. Senator Ruben Gallego (AZ) sent a letter to Senate leaders John Thune (SD) and Chuck Schumer (NY) urging the establishment of a Senate Select Committee on AI with subpoena power; on September 28, 2026, U.S. Senator Ben Ray Luján (NM) released a separate letter making a similar request."
+      Run these exact searches first: '"Ruben Gallego" "select committee" AI "September 9, 2026" OR "2026"', '"Ben Ray Luján" OR "Lujan" "select committee" AI 2026'.
+      Scope: Web search + official senate.gov releases/PDFs (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: whether either letter created legislation or only requested leadership action for the 120th Congress.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-004
+    topic_key: "citation/afp-ai-select-committee-call-2026"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-26"
+    disputed_by: []
+    text: "On November 19, 2026 (page updated November 24, 2026), the Alliance for Peacebuilding released a policy statement calling on Congress to establish \"a dedicated and specialized select committee\" on AI alongside an AI Commission."
+    dispute_note: ""
+    sources:
+      - url: "https://www.allianceforpeacebuilding.org/afp-publications/afp-ai-congress-risks111926"
+        title: "Alliance for Peacebuilding — As AI-Related Risks Grow, AfP Calls on the U.S. Congress to Act Quickly"
+        date: "2026-11-19"
+        tier: "primary"
+        note: "Original policy statement dated Nov 19, 2026 (page notes update Nov 24, 2026)."
+    repro_search:
+      exact_queries:
+        - '"Alliance for Peacebuilding" "dedicated and specialized select committee" AI'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://www.allianceforpeacebuilding.org/afp-publications/afp-ai-congress-risks111926"
+          tier: "primary"
+      excluded_noise: "Dropped unrelated civil society and corporate AI committee links."
+      verified_date: "2026-12-26"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-004 from The Take Economy.
+      Claim: "On November 19, 2026 (page updated November 24, 2026), the Alliance for Peacebuilding released a policy statement calling on Congress to establish "a dedicated and specialized select committee" on AI alongside an AI Commission."
+      Run these exact searches first: '"Alliance for Peacebuilding" "dedicated and specialized select committee" AI'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: exact wording and whether AfP represents advocacy rather than congressional action.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-005
+    topic_key: "citation/slotkin-joint-select-committee-proposal-2026"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-28"
+    disputed_by: []
+    text: "On December 2, 2026, U.S. Senator Elissa Slotkin (MI) sent a Dear Colleague letter proposing a conference rules amendment (Rule X, paragraph 12) to work toward an 18-member (10 majority, 8 minority) Joint Select Committee on AI modeled on the 1946 Joint Committee on Atomic Energy, followed by an AI Plan Fact Sheet dated December 7, 2026."
+    dispute_note: ""
+    sources:
+      - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        title: "Sen. Elissa Slotkin — Dear Colleague Letter & Proposed Rules Change PDF"
+        date: "2026-12-02"
+        tier: "primary"
+        note: "Original rules amendment proposal PDF dated Dec 2, 2026."
+      - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
+        title: "Sen. Elissa Slotkin — AI Plan Fact Sheet PDF"
+        date: "2026-12-07"
+        tier: "primary"
+        note: "Policy roadmap PDF dated Dec 7, 2026; calls for Joint Select Committee on AI and AI Safety Agency."
+      - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+        title: "Slotkin Statement on the Advancement of her Joint Select Committee on AI"
+        date: "2026-12-10"
+        tier: "primary"
+        note: "Sen. Elissa Slotkin (MI) December 10, 2026 release stating the proposal is \"modeled after the 1946 Atomic Energy Committee\"."
+    repro_search:
+      exact_queries:
+        - '"Elissa Slotkin" "joint" "select committee" AI "December" 2026'
+      search_scope: "Web search + official senate.gov PDFs (December 25, 2026)."
+      included_sources:
+        - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+          tier: "primary"
+        - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
+          tier: "primary"
+        - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+          tier: "primary"
+      excluded_noise: "Dropped legal blog summaries duplicating the PDF without new reporting."
+      verified_date: "2026-12-28"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-005 from The Take Economy.
+      Claim: "On December 2, 2026, U.S. Senator Elissa Slotkin (MI) sent a Dear Colleague letter proposing a conference rules amendment (Rule X, paragraph 12) to work toward an 18-member (10 majority, 8 minority) Joint Select Committee on AI modeled on the 1946 Joint Committee on Atomic Energy, followed by an AI Plan Fact Sheet dated December 7, 2026."
+      Run these exact searches first: '"Elissa Slotkin" "joint" "select committee" AI "December" 2026'.
+      Scope: Web search + official senate.gov PDFs (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: whether the Fact Sheet is a policy roadmap with no bill number and does not carry binding legal force.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-006
+    topic_key: "citation/joint-ai-committee-headline-vs-status-2026"
+    type: "disputed_classification"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-28"
+    disputed_by: []
+    text: "On the evening of December 9, 2026, the incoming Senate Democratic caucus voted to advance U.S. Senator Elissa Slotkin's (MI) Joint Select Committee on AI proposal as a conference rules priority. In a statement dated December 10, 2026, Sen. Slotkin wrote: \"Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI.\" A Newsweek report published December 10, 2026 (syndicated on Yahoo) used the headline \"Democrats create AI Joint Select Committee: What powers will it have?\", while Newsweek's own article page (published Dec 10, 2026 at 01:41 PM EST) displays the headline \"Democrats Back AI Joint Select Committee: What Powers Will It Have?\" with no correction note seen there. As of December 2026, the committee does not yet exist."
+    dispute_note: "Terminology conflict across sources: Sen. Slotkin's December 10, 2026 release says \"voted to create\" and Newsweek's syndicated Yahoo copy uses \"create\", while Captain Compliance states the vote \"does not create the committee\" and Newsweek's own article page displays \"Back\" with no correction note seen there. Date difference (Dec 9 vs. Dec 10): Captain Compliance reports the vote occurred late Wednesday, December 9, 2026, while Sen. Slotkin's release is dated December 10, 2026 and says \"Tonight\"."
+    sources:
+      - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+        title: "Slotkin Statement on the Advancement of her Joint Select Committee on AI"
+        date: "2026-12-10"
+        tier: "primary"
+        note: "Dated Dec 10, 2026; contains verbatim wording 'Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI.'"
+      - url: "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/"
+        title: "WHAT THEY ARE SAYING: Support for Slotkin's Joint Select Committee on AI"
+        date: "2026-12-14"
+        tier: "primary"
+        note: "Dated Dec 14, 2026; states next steps go to the House and full Senate."
+      - url: "https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620"
+        title: "Democrats Back AI Joint Select Committee: What Powers Will It Have? (Newsweek)"
+        date: "2026-12-10"
+        tier: "reporting"
+        note: "Newsweek article page by Joe Edwards, published Dec 10, 2026 at 01:41 PM EST; displays 'Back' headline with no correction note seen."
+      - url: "https://www.yahoo.com/news/politics/articles/democrats-create-ai-joint-select-184105212.html"
+        title: "Democrats create AI Joint Select Committee: What powers will it have? (Newsweek via Yahoo)"
+        date: "2026-12-10"
+        tier: "reporting"
+        note: "Syndicated copy with 'create' headline."
+      - url: "https://captaincompliance.com/news/senate-democrats-joint-select-committee-on-ai-120th-congress/"
+        title: "Captain Compliance — Senate Democrats Back Joint AI Committee for 120th Congress"
+        date: "2026-12-10"
+        tier: "analysis"
+        note: "Date corrected from Dec 9 to Dec 10, 2026; reports vote occurred late Wednesday, Dec 9, 2026 and does not create the committee."
+    repro_search:
+      exact_queries:
+        - '"Democrats create AI Joint Select Committee" Yahoo'
+        - 'Democrats create AI Joint Select Committee Yahoo'
+        - '"What powers will it have?" "Joint Select Committee" AI'
+        - '"Elissa Slotkin" "Senate Democrats" vote "Joint Select Committee on AI" December 2026'
+        - '"Elissa Slotkin" "Joint Select Committee on AI" vote December 2026'
+        - '"Elissa Slotkin" "Joint Select Committee on AI" December 10 2026 site:slotkin.senate.gov'
+        - '"Democrats Back AI Joint Select Committee" site:newsweek.com'
+      search_scope: "Web search + senate.gov + Newsweek/Yahoo (December 25, 2026). The first four searches listed were run by December 23, 2026."
+      included_sources:
+        - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+          tier: "primary"
+        - url: "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/"
+          tier: "primary"
+        - url: "https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620"
+          tier: "reporting"
+        - url: "https://www.yahoo.com/news/politics/articles/democrats-create-ai-joint-select-184105212.html"
+          tier: "reporting"
+        - url: "https://captaincompliance.com/news/senate-democrats-joint-select-committee-on-ai-120th-congress/"
+          tier: "analysis"
+      excluded_noise: "Dropped Newsweek author page (no article date or correction notice) and Ground News aggregator index where the Yahoo syndicated article was available."
+      verified_date: "2026-12-28"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-006 from The Take Economy.
+      Claim: "On the evening of December 9, 2026, the incoming Senate Democratic caucus voted to advance U.S. Senator Elissa Slotkin's (MI) Joint Select Committee on AI proposal as a conference rules priority. In a statement dated December 10, 2026, Sen. Slotkin wrote: "Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI." A Newsweek report published December 10, 2026 (syndicated on Yahoo) used the headline "Democrats create AI Joint Select Committee: What powers will it have?", while Newsweek's own article page (published Dec 10, 2026 at 01:41 PM EST) displays the headline "Democrats Back AI Joint Select Committee: What Powers Will It Have?" with no correction note seen there. As of December 2026, the committee does not yet exist."
+      Run these exact searches first: '"Democrats create AI Joint Select Committee" Yahoo', 'Democrats create AI Joint Select Committee Yahoo', '"What powers will it have?" "Joint Select Committee" AI', '"Elissa Slotkin" "Senate Democrats" vote "Joint Select Committee on AI" December 2026', '"Elissa Slotkin" "Joint Select Committee on AI" vote December 2026', '"Elissa Slotkin" "Joint Select Committee on AI" December 10 2026 site:slotkin.senate.gov', '"Democrats Back AI Joint Select Committee" site:newsweek.com'.
+      Scope: Web search + senate.gov + Newsweek/Yahoo (December 25, 2026). The first four searches listed were run by December 23, 2026.
+      Prioritize primary records over copies and summaries.
+      Check specifically: whether Newsweek issued a dated correction notice changing 'create' to 'Back', the exact date/time of the caucus vote (Dec 9 vs Dec 10), and whether either chamber has passed a concurrent resolution or statute creating the committee.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-007
+    topic_key: "citation/house-66-member-letter-and-ai-bill-of-rights-2026"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-28"
+    disputed_by: []
+    text: "On December 15, 2026, U.S. Representatives Chrissy Houlahan (PA-06), Chris Deluzio (PA-17), and Representative-elect Manny Rutinel (CO-08) sent a letter signed by 66 sitting and incoming members (21 current, 45 incoming, including Rep. Jay Obernolte, CA-23) to Speaker-designate Hakeem Jeffries (NY) urging creation of a Joint Select Committee on AI. On December 14, 2026, House Energy and Commerce Committee leaders Frank Pallone (NJ) and Brett Guthrie (KY) issued a joint statement opposing a new committee. On December 16, 2026, Rep. Hakeem Jeffries (NY) unveiled the 'AI Bill of Rights: A Framework for the Future' 10-point plan."
+    dispute_note: "Date of Pallone/Guthrie joint statement is December 14, 2026 (distinct from the December 16, 2026 framework release). Planned House resolution vote reference removed because the framework PDF does not mention a vote."
+    sources:
+      - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        title: "Rep. Chrissy Houlahan — Joint Select Committee on AI Letter PDF"
+        date: "2026-12-15"
+        tier: "primary"
+        note: "Signed letter PDF containing 66 names (21 current, 45 incoming, including Rep. Jay Obernolte)."
+      - url: "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281"
+        title: "Rep. Chrissy Houlahan — Official Press Release"
+        date: "2026-12-15"
+        tier: "primary"
+        note: "Press release accompanying the Dec 15, 2026 letter."
+      - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
+        title: "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI"
+        date: "2026-12-14"
+        tier: "primary"
+        note: "Official joint statement dated December 14, 2026 opposing a new AI committee."
+      - url: "https://www.nextgov.com/artificial-intelligence/2026/12/house-lawmakers-call-creation-joint-ai-committee/417832/"
+        title: "Nextgov/FCW — House lawmakers call for creation of a joint AI committee"
+        date: "2026-12-16"
+        tier: "reporting"
+        note: "Reports the 66-member letter and the Pallone/Guthrie joint statement opposing a new committee; gives no date for the statement."
+      - url: "https://lieu.house.gov/media-center/in-the-news/jeffries-unveils-ai-bill-rights-guide-democratic-goals"
+        title: "Jeffries Unveils AI 'Bill of Rights' to Guide Democratic Goals (Bloomberg News via Rep. Ted Lieu)"
+        date: "2026-12-16"
+        tier: "reporting"
+        note: "Dates the AI Bill of Rights unveiling to Wednesday, December 16, 2026."
+      - url: "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+        title: "US House Democrats unveil AI Bill of Rights for 120th Congress (IAPP)"
+        date: "2026-12-17"
+        tier: "reporting"
+        note: "Confirms the 10-point AI Bill of Rights plan for the 120th Congress."
+      - url: "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf"
+        title: "AI Bill of Rights: A Framework for the Future PDF"
+        date: ""
+        tier: "primary"
+        note: "Primary framework PDF; carries no publication date on the document itself."
+    repro_search:
+      exact_queries:
+        - '"Houlahan" "Deluzio" "December 15" 2026 "joint" AI committee'
+        - '"AI Bill of Rights" "Hakeem Jeffries" House Democrats December 2026'
+        - '"AI Bill of Rights" "Hakeem Jeffries" December 2026'
+        - '"AI Bill of Rights" "Hakeem Jeffries" December 2026 Quartz OR date'
+      search_scope: "Web search + official house.gov PDFs + Nextgov/FCW + Bloomberg/IAPP (December 25, 2026). The first two searches listed were run by December 23, 2026."
+      included_sources:
+        - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+          tier: "primary"
+        - url: "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281"
+          tier: "primary"
+        - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
+          tier: "primary"
+        - url: "https://www.nextgov.com/artificial-intelligence/2026/12/house-lawmakers-call-creation-joint-ai-committee/417832/"
+          tier: "reporting"
+        - url: "https://lieu.house.gov/media-center/in-the-news/jeffries-unveils-ai-bill-rights-guide-democratic-goals"
+          tier: "reporting"
+        - url: "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+          tier: "reporting"
+        - url: "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf"
+          tier: "primary"
+      excluded_noise: "Dropped syndicated reprints of Nextgov/FCW and unrelated state AI bills."
+      verified_date: "2026-12-28"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-007 from The Take Economy.
+      Claim: "On December 15, 2026, U.S. Representatives Chrissy Houlahan (PA-06), Chris Deluzio (PA-17), and Representative-elect Manny Rutinel (CO-08) sent a letter signed by 66 sitting and incoming members (21 current, 45 incoming, including Rep. Jay Obernolte, CA-23) to Speaker-designate Hakeem Jeffries (NY) urging creation of a Joint Select Committee on AI. On December 14, 2026, House Energy and Commerce Committee leaders Frank Pallone (NJ) and Brett Guthrie (KY) issued a joint statement opposing a new committee. On December 16, 2026, Rep. Hakeem Jeffries (NY) unveiled the 'AI Bill of Rights: A Framework for the Future' 10-point plan."
+      Run these exact searches first: '"Houlahan" "Deluzio" "December 15" 2026 "joint" AI committee', '"AI Bill of Rights" "Hakeem Jeffries" House Democrats December 2026', '"AI Bill of Rights" "Hakeem Jeffries" December 2026', '"AI Bill of Rights" "Hakeem Jeffries" December 2026 Quartz OR date'.
+      Scope: Web search + official house.gov PDFs + Nextgov/FCW + Bloomberg/IAPP (December 25, 2026). The first two searches listed were run by December 23, 2026.
+      Prioritize primary records over copies and summaries.
+      Check specifically: the signatory count on the PDF (21 sitting + 45 incoming = 66), the December 14 date of the Pallone/Guthrie statement, and the December 16 release date of the AI Bill of Rights framework.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-008
+    topic_key: "citation/congress-ai-bill-statuses-119th"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-26"
+    disputed_by: []
+    text: "As of the latest available records checked through December 25, 2026, none of the three cited standalone House AI bills (H.R. 2385 CREATE AI Act of 2026, H.R. 1694 AI Accountability Act, or H.R. 10538 Ban Artificial Superintelligence Act of 2026) has been enacted into law. The U.S. House suspended the rules and passed H.R. 2385, as amended, on December 14, 2026 (recorded in the Congressional Record); it was received in the Senate on December 15, 2026. H.R. 1694 and H.R. 10538 remain in House committees as of their last updated records."
+    dispute_note: "Replaced the prior introduced-in-House Congress.gov URL (dated March 26, 2025) with the Congressional Record URL showing House passage of H.R. 2385 on December 14, 2026."
+    sources:
+      - url: "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm"
+        title: "Congressional Record, Volume 172, Issue 190 (Monday, December 14, 2026)"
+        date: "2026-12-14"
+        tier: "primary"
+        note: "Official House floor record showing suspension of the rules and passage of H.R. 2385 (CREATE AI Act of 2026) as amended."
+      - url: "https://www.oneclickpolitics.com/bills/120528-hr-2385"
+        title: "One Click Politics — H.R. 2385 Status Tracker"
+        date: ""
+        tier: "analysis"
+        note: "Tracks Senate receipt on December 15, 2026. Page shows no publication date."
+      - url: "https://www.oneclickpolitics.com/bills/117970-hr-1694"
+        title: "One Click Politics — H.R. 1694 Status Tracker"
+        date: ""
+        tier: "analysis"
+        note: "Shows introduction February 27, 2025 and referral to House Energy and Commerce. Page shows no publication date."
+      - url: "https://www.govinfo.gov/app/details/BILLS-119hr10538ih/related"
+        title: "GovInfo — H.R. 10538 Ban Artificial Superintelligence Act of 2026"
+        date: "2026-09-24"
+        tier: "primary"
+        note: "Shows introduction September 24, 2026 and referral to House Oversight and Government Reform."
+    repro_search:
+      exact_queries:
+        - '"H.R. 2385" "CREATE AI Act" 119th Congress status'
+        - '"H.R. 1694" "AI Accountability Act" 119th Congress'
+        - '"H.R. 10538" "Ban Artificial Superintelligence Act"'
+        - '"H.R. 2385" "CREATE AI Act" passed House December 2026 site:congress.gov OR site:govinfo.gov'
+      search_scope: "Web search + GovInfo Congressional Record + bill trackers (December 25, 2026)."
+      included_sources:
+        - url: "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm"
+          tier: "primary"
+        - url: "https://www.oneclickpolitics.com/bills/120528-hr-2385"
+          tier: "analysis"
+        - url: "https://www.oneclickpolitics.com/bills/117970-hr-1694"
+          tier: "analysis"
+        - url: "https://www.govinfo.gov/app/details/BILLS-119hr10538ih/related"
+          tier: "primary"
+      excluded_noise: "Dropped introduced-text Congress.gov link dated March 26, 2025 and generic AI regulation roundups."
+      verified_date: "2026-12-26"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-008 from The Take Economy.
+      Claim: "As of the latest available records checked through December 25, 2026, none of the three cited standalone House AI bills (H.R. 2385 CREATE AI Act of 2026, H.R. 1694 AI Accountability Act, or H.R. 10538 Ban Artificial Superintelligence Act of 2026) has been enacted into law. The U.S. House suspended the rules and passed H.R. 2385, as amended, on December 14, 2026 (recorded in the Congressional Record); it was received in the Senate on December 15, 2026. H.R. 1694 and H.R. 10538 remain in House committees as of their last updated records."
+      Run these exact searches first: '"H.R. 2385" "CREATE AI Act" 119th Congress status', '"H.R. 1694" "AI Accountability Act" 119th Congress', '"H.R. 10538" "Ban Artificial Superintelligence Act"', '"H.R. 2385" "CREATE AI Act" passed House December 2026 site:congress.gov OR site:govinfo.gov'.
+      Scope: Web search + GovInfo Congressional Record + bill trackers (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: any Senate floor action or committee action on H.R. 2385, H.R. 1694, or H.R. 10538 after December 15, 2026.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-009
+    topic_key: "citation/pallone-guthrie-joint-statement-and-roles-2026"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-26"
+    disputed_by: []
+    text: "On December 14, 2026, House Energy and Commerce Committee Chair Brett Guthrie (KY) and Ranking Member Frank Pallone Jr. (NJ)—who are set to exchange leadership roles when the 120th Congress convenes in January 2027—issued a joint statement opposing a new AI committee. In their statement, they wrote: \"The American people want Congress to address the challenges and opportunities of AI technologies, and so do we. Standing up a new committee from scratch would cost us valuable time. Congress doesn't need a new committee to tackle AI. It needs to pass bipartisan legislation.\" They also stated that the committee \"has the expertise on both sides of the aisle and a record of forging bipartisan consensus on tough issues\" and that AI policy \"spans the Committee's jurisdiction.\""
+    dispute_note: "The statement's line about expertise is about the Energy and Commerce Committee, not all existing committees."
+    sources:
+      - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
+        title: "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI"
+        date: "2026-12-14"
+        tier: "primary"
+        note: "Official joint statement text containing the quoted reasons against creating a new AI committee."
+      - url: "https://democrats-energycommerce.house.gov/media/press-releases/guthrie-pallone-energy-and-commerce-ready-act-ai"
+        title: "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI (minority committee press release)"
+        date: "2026-12-14"
+        tier: "primary"
+        note: "Corroborates the December 14, 2026 joint statement and notes Frank Pallone Jr. (NJ) as incoming chair."
+      - url: "https://hooperlundy.com/congress-begins-outlining-ai-legislative-agenda-as-debate-emerges-over-committee-jurisdiction/"
+        title: "Congress Begins Outlining AI Legislative Agenda as Debate Emerges Over Committee Jurisdiction"
+        date: "2026-12-18"
+        tier: "analysis"
+        note: "States Guthrie and Pallone will exchange leadership roles in January 2027."
+    repro_search:
+      exact_queries:
+        - '"Frank Pallone" "Brett Guthrie" "AI" committee December 14 2026'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
+          tier: "primary"
+        - url: "https://democrats-energycommerce.house.gov/media/press-releases/guthrie-pallone-energy-and-commerce-ready-act-ai"
+          tier: "primary"
+        - url: "https://hooperlundy.com/congress-begins-outlining-ai-legislative-agenda-as-debate-emerges-over-committee-jurisdiction/"
+          tier: "analysis"
+      excluded_noise: "Dropped secondary blog summaries duplicating the official joint statement."
+      verified_date: "2026-12-26"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-009 from The Take Economy.
+      Claim: "On December 14, 2026, House Energy and Commerce Committee Chair Brett Guthrie (KY) and Ranking Member Frank Pallone Jr. (NJ)—who are set to exchange leadership roles when the 120th Congress convenes in January 2027—issued a joint statement opposing a new AI committee. In their statement, they wrote: "The American people want Congress to address the challenges and opportunities of AI technologies, and so do we. Standing up a new committee from scratch would cost us valuable time. Congress doesn't need a new committee to tackle AI. It needs to pass bipartisan legislation." They also stated that the committee "has the expertise on both sides of the aisle and a record of forging bipartisan consensus on tough issues" and that AI policy "spans the Committee's jurisdiction.""
+      Run these exact searches first: '"Frank Pallone" "Brett Guthrie" "AI" committee December 14 2026'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: whether the quoted reasons appear verbatim in the December 14, 2026 joint statement and whether Guthrie and Pallone are slated to swap committee leadership roles in January 2027.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-010
+    topic_key: "citation/joint-committee-creation-rule"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-28"
+    disputed_by: []
+    text: "Formally establishing a Joint Select Committee in Congress requires either a concurrent resolution adopted by both the House and the Senate or a statute enacted into law."
+    dispute_note: "Sources differ on one route. Newsweek (https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620) says joint committees can be created \"by law or via a joint resolution that passes both houses of Congress\", while Riddick's Senate Procedure (https://riddick.gpo.gov/documents/Joint%20Committees.pdf) says \"by the enactment of law or the adoption of a concurrent resolution by both Houses\"."
+    sources:
+      - url: "https://captaincompliance.com/news/senate-democrats-joint-select-committee-on-ai-120th-congress/"
+        title: "Captain Compliance — Senate Democrats Back Joint AI Committee for 120th Congress"
+        date: "2026-12-10"
+        tier: "analysis"
+        note: "Explains that a joint committee requires a concurrent resolution adopted by both chambers or a statute."
+      - url: "https://riddick.gpo.gov/documents/Joint%20Committees.pdf"
+        title: "Riddick's Senate Procedure - Joint Committees"
+        date: ""
+        tier: "primary"
+        note: "States that joint committees \"are created by the enactment of law or the adoption of a concurrent resolution by both Houses.\" Page shows no publication date."
+    repro_search:
+      exact_queries:
+        - '"House Practice" "Riddick''s Senate Procedure" "joint committee" concurrent resolution statute'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://captaincompliance.com/news/senate-democrats-joint-select-committee-on-ai-120th-congress/"
+          tier: "analysis"
+        - url: "https://riddick.gpo.gov/documents/Joint%20Committees.pdf"
+          tier: "primary"
+      excluded_noise: "Dropped unrelated CRS reports on enrollment corrections and budget reconciliation."
+      verified_date: "2026-12-28"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-010 from The Take Economy.
+      Claim: "Formally establishing a Joint Select Committee in Congress requires either a concurrent resolution adopted by both the House and the Senate or a statute enacted into law."
+      Run these exact searches first: '"House Practice" "Riddick's Senate Procedure" "joint committee" concurrent resolution statute'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: House Practice and Riddick's Senate Procedure rules governing establishment of joint committees, and whether the second route is a concurrent resolution or a joint resolution.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-011
+    topic_key: "citation/ai-bill-of-rights-planned-vote-120th"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-28"
+    disputed_by: []
+    text: "News reporting in December 2026 stated that Rep. Hakeem Jeffries (NY) said the House will vote on the AI Bill of Rights framework as a resolution early in the 120th Congress, which convenes in January 2027."
+    dispute_note: ""
+    sources:
+      - url: "https://aiweekly.co/alerts/jeffries-10-point-ai-bill-of-rights-previews-regulation-push"
+        title: "Jeffries' 10-Point AI Bill of Rights Previews Regulation Push"
+        date: "2026-12-21"
+        tier: "reporting"
+        note: "States Rep. Hakeem Jeffries (NY) said the House will vote on the framework as a resolution early in the 120th Congress."
+      - url: "https://hooperlundy.com/congress-begins-outlining-ai-legislative-agenda-as-debate-emerges-over-committee-jurisdiction/"
+        title: "Congress Begins Outlining AI Legislative Agenda as Debate Emerges Over Committee Jurisdiction"
+        date: "2026-12-18"
+        tier: "analysis"
+        note: "States House members of the incoming majority plan to vote on the resolution early next year."
+      - url: "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+        title: "US House Democrats unveil AI Bill of Rights for 120th Congress (IAPP)"
+        date: "2026-12-17"
+        tier: "reporting"
+        note: "Attributes the planned vote on the AI Bill of Rights framework to Rep. Hakeem Jeffries (NY)."
+    repro_search:
+      exact_queries:
+        - '"AI Bill of Rights" "Hakeem Jeffries" December 2026'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://aiweekly.co/alerts/jeffries-10-point-ai-bill-of-rights-previews-regulation-push"
+          tier: "reporting"
+        - url: "https://hooperlundy.com/congress-begins-outlining-ai-legislative-agenda-as-debate-emerges-over-committee-jurisdiction/"
+          tier: "analysis"
+        - url: "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+          tier: "reporting"
+      excluded_noise: "Dropped undated framework PDF because it does not mention a planned floor vote."
+      verified_date: "2026-12-28"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-011 from The Take Economy.
+      Claim: "News reporting in December 2026 stated that Rep. Hakeem Jeffries (NY) said the House will vote on the AI Bill of Rights framework as a resolution early in the 120th Congress, which convenes in January 2027."
+      Run these exact searches first: '"AI Bill of Rights" "Hakeem Jeffries" December 2026'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: whether a formal House resolution number has been introduced or scheduled for a vote.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.

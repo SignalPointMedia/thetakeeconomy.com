@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "slotkin-dec14-release",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "WHAT THEY ARE SAYING: Support for Slotkin's Joint Select Committee on Artificial Intelligence",
+    "author": [
+      {
+        "literal": "Office of U.S. Senator Elissa Slotkin"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senator Elissa Slotkin (MI)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Press release dated December 14, 2026 compiling statements of support following the prior week's caucus vote on the proposed Joint Select Committee on AI."
+    }
+  ]
+}

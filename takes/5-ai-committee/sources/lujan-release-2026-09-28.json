@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "lujan-release-2026-09-28",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Luján Calls on Senate Leadership to Establish Bipartisan Select Committee on AI",
+    "author": [
+      {
+        "literal": "Office of U.S. Senator Ben Ray Luján"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senator Ben Ray Luján (NM)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "On September 28, 2026, U.S. Senator Ben Ray Luján (NM) released a letter urging Senate leadership to establish a Select Committee on AI."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "record_version": "0.1",
+  "id": "govinfo-hr10538",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "report",
+    "title": "H.R. 10538 — Ban Artificial Superintelligence Act of 2026",
+    "publisher": "GovInfo",
+    "URL": "https://www.govinfo.gov/app/details/BILLS-119hr10538ih/related",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          24
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "govinfo.gov",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119hr10538ih/related"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "GovInfo record showing H.R. 10538 was introduced September 24, 2026 and referred to the House Committee on Oversight and Government Reform."
+    }
+  ]
+}

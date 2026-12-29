@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "houlahan-facebook-2026-12-21",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "post",
+    "title": "Rep. Chrissy Houlahan Official Facebook Post",
+    "author": [
+      {
+        "family": "Houlahan",
+        "given": "Chrissy"
+      }
+    ],
+    "publisher": "Facebook",
+    "URL": "https://www.facebook.com/RepChrissyHoulahan/posts/pfbid0WoVGPmDHsmWGsKUWFqzvGBdXd8JaVVPSV3MafZeynT4w5XTSXBo896KYYaXohXNql",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Representative Chrissy Houlahan (PA-06)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/RepChrissyHoulahan/posts/pfbid0WoVGPmDHsmWGsKUWFqzvGBdXd8JaVVPSV3MafZeynT4w5XTSXBo896KYYaXohXNql"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The American public expects Congress to take swift and decisive action in dealing with AI safety. We need a dedicated committee on AI that will fully explore the risks of this technology, weighed against any potential benefits, while developing real safeguards for the American people.",
+      "restated": "On Monday, December 21, 2026 at 4:30 PM Eastern, U.S. Representative Chrissy Houlahan (PA-06) published an official Facebook post calling for a dedicated committee on AI, carrying the same wording as her Bluesky post and an attached quote graphic."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "record_version": "0.1",
+  "id": "oneclickpolitics-hr4223",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "H.R. 4223 Bill Record (118th Congress)",
+    "publisher": "One Click Politics",
+    "URL": "https://www.oneclickpolitics.com/bills/1359790-hr-4223",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "note": "Bill date: June 20, 2023 (page shows no publication date)."
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "One Click Politics",
+    "url": "https://www.oneclickpolitics.com/bills/1359790-hr-4223"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Bill tracker lists H.R. 4223 (National AI Commission Act) as introduced June 20, 2023 and states it died in committee in the 118th Congress."
+    }
+  ]
+}

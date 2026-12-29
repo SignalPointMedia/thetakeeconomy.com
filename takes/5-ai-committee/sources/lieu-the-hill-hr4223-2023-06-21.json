@@ -1,0 +1,49 @@
+{
+  "record_version": "0.1",
+  "id": "lieu-the-hill-hr4223-2023-06-21",
+  "take": {
+    "issue": 5,
+    "phase": "amplification"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Bipartisan House members propose AI commission",
+    "container-title": "The Hill (reposted on lieu.house.gov)",
+    "publisher": "house.gov",
+    "URL": "https://lieu.house.gov/media-center/in-the-news/bipartisan-house-members-propose-ai-commission",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Hill (reposted by U.S. Representative Ted Lieu, CA)",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "house.gov",
+    "url": "https://lieu.house.gov/media-center/in-the-news/bipartisan-house-members-propose-ai-commission"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "News report describing the 2023 proposal by U.S. Representatives Ted Lieu (CA), Ken Buck (CO), and Anna Eshoo (CA) for a 20-member AI commission."
+    }
+  ]
+}

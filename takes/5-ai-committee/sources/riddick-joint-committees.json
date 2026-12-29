@@ -1,0 +1,45 @@
+{
+  "record_version": "0.1",
+  "id": "riddick-joint-committees",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "report",
+    "title": "Joint Committees",
+    "author": [
+      {
+        "literal": "Riddick's Senate Procedure"
+      }
+    ],
+    "publisher": "U.S. Government Publishing Office",
+    "URL": "https://riddick.gpo.gov/documents/Joint%20Committees.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Government Publishing Office",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "riddick.gpo.gov",
+    "url": "https://riddick.gpo.gov/documents/Joint%20Committees.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Joint committees of Congress are created by the enactment of law or the adoption of a concurrent resolution by both Houses.",
+      "restated": "Riddick's Senate Procedure states that joint committees of Congress are created either by enacting a law or by both Houses adopting a concurrent resolution."
+    }
+  ]
+}

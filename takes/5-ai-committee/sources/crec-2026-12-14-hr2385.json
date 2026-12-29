@@ -1,0 +1,43 @@
+{
+  "record_version": "0.1",
+  "id": "crec-2026-12-14-hr2385",
+  "take": {
+    "issue": 5,
+    "phase": "official-action"
+  },
+  "csl": {
+    "type": "report",
+    "title": "Congressional Record, Volume 172, Issue 190 (Monday, December 14, 2026) — H.R. 2385",
+    "publisher": "GovInfo",
+    "URL": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "govinfo.gov",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "The U.S. House suspended the rules and passed H.R. 2385 (CREATE AI Act of 2026), as amended, on December 14, 2026."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "record_version": "0.1",
+  "id": "ai-bill-of-rights-pdf-undated",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "report",
+    "title": "AI Bill of Rights: A Framework for the Future",
+    "publisher": "house.gov",
+    "URL": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "note": "Publication date omitted because the PDF carries no date on the document itself."
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "house.gov",
+    "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Framework PDF outlining principles for AI legislation; contains no release date or mention of a planned floor vote."
+    }
+  ]
+}
