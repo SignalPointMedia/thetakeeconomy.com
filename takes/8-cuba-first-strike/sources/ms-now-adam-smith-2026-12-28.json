@@ -1,0 +1,112 @@
+{
+  "record_version": "0.1",
+  "id": "ms-now-adam-smith-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "interview",
+    "title": "'We were NOT' briefed ahead of Cuba strike: Top Armed Services Dem - MS NOW, YouTube",
+    "author": [
+      {
+        "literal": "MS NOW"
+      }
+    ],
+    "container-title": "YouTube",
+    "URL": "https://youtu.be/gG0cJhY2Ocg",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "note": "The site's owner compared A1 and A2 with the video on December 28, 2026: both quotes match, and the points on readiness and on briefing Congress are a fair account. A3 and A4 are worded as in YouTube's captions.",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "MS NOW",
+    "kind": "channel"
+  },
+  "appearance": {
+    "format": "video",
+    "url": "https://youtu.be/gG0cJhY2Ocg",
+    "clips": [
+      {
+        "id": "C1",
+        "start": 40,
+        "end": 100,
+        "label": "Rep. Adam Smith (WA) on whether Cuba threatens the United States, and on blockades"
+      },
+      {
+        "id": "C2",
+        "start": 128,
+        "end": 190,
+        "label": "Rep. Adam Smith (WA) on threat, notice to Congress, readiness and deterrence"
+      },
+      {
+        "id": "C3",
+        "start": 55,
+        "end": 62,
+        "label": "Rep. Adam Smith (WA) says Cuba does not threaten the United States"
+      },
+      {
+        "id": "C4",
+        "start": 102,
+        "end": 140,
+        "label": "Rep. Adam Smith (WA) on whether he was briefed, and on what is known of the drones"
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "clip": "C3",
+      "verbatim": "Cuba does not threaten us",
+      "restated": "Rep. Adam Smith (WA) states that Cuba does not threaten the United States.",
+      "keywords": [
+        "Adam Smith",
+        "Cuba"
+      ]
+    },
+    {
+      "id": "A2",
+      "clip": "C2",
+      "verbatim": "Trump made us less safe and open to that threat",
+      "restated": "Rep. Adam Smith (WA) adds this about the extent to which Cuba threatens the United States, and states that spending on Iran and Cuba undermines readiness and deterrence.",
+      "keywords": [
+        "readiness",
+        "deterrence"
+      ]
+    },
+    {
+      "id": "A3",
+      "clip": "C4",
+      "verbatim": "No, we were not",
+      "restated": "Rep. Adam Smith (WA) answers a question about whether he was given a briefing ahead of time.",
+      "keywords": [
+        "briefing",
+        "Congress"
+      ]
+    },
+    {
+      "id": "A4",
+      "clip": "C4",
+      "verbatim": "We don't know that, we don't know how capable those drones were and that those drones could potentially threaten the United States.",
+      "restated": "Rep. Adam Smith (WA) on the argument that Cuba had drones.",
+      "keywords": [
+        "drones"
+      ]
+    }
+  ]
+}

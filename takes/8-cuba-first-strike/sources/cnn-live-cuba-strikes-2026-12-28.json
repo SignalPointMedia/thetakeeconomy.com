@@ -1,0 +1,66 @@
+{
+  "record_version": "0.1",
+  "id": "cnn-live-cuba-strikes-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Recap: The latest we learned about US strikes against Cuba - CNN (post by Aditi Sangal in CNN's live updates)",
+    "author": [
+      {
+        "literal": "Aditi Sangal, CNN"
+      }
+    ],
+    "container-title": "CNN",
+    "URL": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CNN",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "four sources familiar with the latest US intelligence emphasized that Cuba's domestically manufactured drones are rudimentary, hobbyist-level systems.",
+      "restated": "CNN reports statements from four unnamed sources familiar with the latest US intelligence describing Cuba's domestically manufactured drones as rudimentary, hobbyist-level systems.",
+      "keywords": [
+        "Cuba",
+        "drones",
+        "US intelligence"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Even if some of them theoretically could reach the US mainland, roughly 140 miles away, Cuba appears to lack the sophisticated targeting capabilities necessary to guide one of its drones onto a desired target, the sources said.",
+      "restated": "CNN reports its sources saying some drones could in theory reach the US mainland roughly 140 miles away, while Cuba appears to lack the sophisticated targeting capabilities to guide one onto a desired target.",
+      "keywords": [
+        "140 miles",
+        "targeting capabilities",
+        "drones"
+      ]
+    }
+  ]
+}

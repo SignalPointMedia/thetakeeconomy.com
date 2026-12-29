@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "cotton-cuba-statement-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cotton Statement on U.S. Strikes in Cuba - Senator Tom Cotton",
+    "author": [
+      {
+        "literal": "Office of Senator Tom Cotton (AR)"
+      }
+    ],
+    "container-title": "cotton.senate.gov",
+    "URL": "https://www.cotton.senate.gov/news/press-releases/cotton-statement-on-u-s-strikes-in-cuba/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Senator Tom Cotton",
+    "kind": "elected"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cotton.senate.gov/news/press-releases/cotton-statement-on-u-s-strikes-in-cuba/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "We cannot allow Cuba to obtain offensive weapons capable of ranging the United States.",
+      "restated": "Sen. Tom Cotton (AR) issues a December 28, 2026 statement supporting the U.S. strikes in Cuba.",
+      "keywords": [
+        "Tom Cotton",
+        "offensive weapons"
+      ]
+    }
+  ]
+}

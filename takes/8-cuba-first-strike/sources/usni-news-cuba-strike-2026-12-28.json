@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "usni-news-cuba-strike-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-magazine",
+    "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana - USNI News",
+    "author": [
+      {
+        "literal": "USNI News"
+      }
+    ],
+    "container-title": "USNI News",
+    "URL": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "USNI News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The heavy weather and notifications to the Cubans ahead of the strikes kept collateral damage and casualties to a minimum.",
+      "restated": "USNI News's own words, credited to Gen. Dan Caine. The page also lists Pentagon and White House pictures.",
+      "keywords": [
+        "F-35",
+        "Dan Caine",
+        "notifications"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "record_version": "0.1",
+  "id": "krmg-ap-latest-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "The Latest: Trump calls Cuba 'a direct threat' in effort to justify US strikes - Associated Press, on 96.5 KRMG",
+    "author": [
+      {
+        "literal": "Associated Press"
+      }
+    ],
+    "container-title": "96.5 KRMG",
+    "URL": "https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "96.5 KRMG",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Rubio told Coons the U.S. government had told Cuban officials that the drone capabilities they had acquired were concerning and there could be military action if Cuba didn't shut down that program, Coons told The Associated Press.",
+      "restated": "AP reports an account from Sen. Chris Coons (DE) of a call with Secretary of State Marco Rubio.",
+      "keywords": [
+        "Chris Coons",
+        "Marco Rubio",
+        "military action"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "nothing in the intelligence we have reviewed, nor anything we heard in today's briefing, suggests that there was an imminent threat to the United States that justified these military strikes.",
+      "restated": "Quotes a joint statement by Sen. Mark Warner (VA) and Rep. Jim Himes (CT), made after a briefing with Secretary of State Marco Rubio.",
+      "keywords": [
+        "Mark Warner",
+        "Jim Himes",
+        "imminent threat"
+      ]
+    }
+  ]
+}

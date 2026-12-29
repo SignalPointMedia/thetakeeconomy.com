@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "state-gov-cuba-terrorism-2019",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "Country Reports on Terrorism 2019: Cuba - U.S. Department of State",
+    "author": [
+      {
+        "literal": "U.S. Department of State"
+      }
+    ],
+    "container-title": "state.gov",
+    "URL": "https://www.state.gov/reports/country-reports-on-terrorism-2019/cuba",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Department of State",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.state.gov/reports/country-reports-on-terrorism-2019/cuba"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "designated as a State Sponsor of Terrorism in 1982 because of its long history of providing advice, safe haven",
+      "restated": "Records Cuba's 1982 designation as a State Sponsor of Terrorism for providing advice, safe haven, communications, training, and financial support to guerrilla groups and individual terrorists.",
+      "keywords": [
+        "1982",
+        "State Sponsor of Terrorism"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "This designation was rescinded in 2015.",
+      "restated": "Records the 2015 rescission.",
+      "keywords": [
+        "2015",
+        "rescission"
+      ]
+    }
+  ]
+}

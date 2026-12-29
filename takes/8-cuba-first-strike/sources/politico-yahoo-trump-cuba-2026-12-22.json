@@ -1,0 +1,88 @@
+{
+  "record_version": "0.1",
+  "id": "politico-yahoo-trump-cuba-2026-12-22",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Trump downplays immediate Cuba operation - Politico, on Yahoo News (by Scott Waldman)",
+    "author": [
+      {
+        "literal": "Scott Waldman, Politico"
+      }
+    ],
+    "container-title": "Yahoo News",
+    "URL": "https://www.yahoo.com/news/politics/articles/trump-downplays-immediate-cuba-operation-235055145.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Politico, on Yahoo News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-downplays-immediate-cuba-operation-235055145.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "immediate situation",
+      "restated": "Politico reports President Donald Trump said there was none that would require military action in Cuba.",
+      "keywords": [
+        "immediate situation"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Some people are saying they do, some people are saying they don't.",
+      "restated": "Quotes President Donald Trump on whether Cuba had weapons.",
+      "keywords": [
+        "weapons",
+        "Cuba"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "We don't know that for a fact yet.",
+      "restated": "Quotes President Donald Trump on whether Cuba had weapons.",
+      "keywords": [
+        "weapons",
+        "Cuba"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "If they have weapons of any kind, we'd probably do something, but we'll have to see that.",
+      "restated": "Quotes President Donald Trump on what the U.S. might do.",
+      "keywords": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "A5",
+      "verbatim": "nothing specific",
+      "restated": "Politico reports President Donald Trump used these words in a later conversation about what he was referring to on Cuba's weaponry.",
+      "keywords": [
+        "weaponry"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "white-case-ieepa-tariffs-2026-03-02",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "United States terminates IEEPA-based tariffs following supreme court decision - White & Case LLP",
+    "author": [
+      {
+        "literal": "White & Case LLP"
+      }
+    ],
+    "container-title": "White & Case LLP",
+    "URL": "https://www.whitecase.com/insight-alert/united-states-terminates-ieepa-based-tariffs-following-supreme-court-decision",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          2
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "White & Case LLP",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.whitecase.com/insight-alert/united-states-terminates-ieepa-based-tariffs-following-supreme-court-decision"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "though no tariffs were in effect under any of these systems at the time of the Supreme Court decision.",
+      "restated": "Says this of the orders on countries trading oil and certain other products with Cuba, Venezuela, Russia and Iran. A footnote names Executive Order 14380 for Cuba.",
+      "keywords": [
+        "Executive Order 14380",
+        "tariffs"
+      ]
+    }
+  ]
+}

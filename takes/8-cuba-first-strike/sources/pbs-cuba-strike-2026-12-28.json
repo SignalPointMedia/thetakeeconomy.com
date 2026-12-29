@@ -1,0 +1,71 @@
+{
+  "record_version": "0.1",
+  "id": "pbs-cuba-strike-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "What we know about the U.S. military strike on Cuba | PBS News",
+    "author": [
+      {
+        "literal": "PBS News"
+      }
+    ],
+    "container-title": "PBS News",
+    "URL": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "PBS News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "we have a lot of pictures that you'll never have",
+      "restated": "Quotes President Trump on pictures.",
+      "keywords": [
+        "pictures"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "something would have happened at some point",
+      "restated": "Quotes President Trump, who said the U.S. did not \"find a statement\" from Cuba saying it would attack.",
+      "keywords": [
+        "statement",
+        "attack"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "I've been hearing about it for months and then we got proof probably two months ago.",
+      "restated": "Quotes President Donald Trump speaking to reporters on December 28, 2026.",
+      "keywords": [
+        "proof"
+      ]
+    }
+  ]
+}

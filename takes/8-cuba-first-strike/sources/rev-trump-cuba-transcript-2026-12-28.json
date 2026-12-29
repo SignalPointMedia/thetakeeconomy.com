@@ -1,0 +1,152 @@
+{
+  "record_version": "0.1",
+  "id": "rev-trump-cuba-transcript-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "speech",
+    "title": "Trump Holds Press Conference on Cuba Strikes (transcript) - Rev",
+    "author": [
+      {
+        "literal": "Rev"
+      }
+    ],
+    "container-title": "Rev",
+    "URL": "https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Rev",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn.",
+      "restated": "At 32:44, President Donald Trump describes Cuba's weapons program.",
+      "keywords": [
+        "aerial drones",
+        "missiles",
+        "underwater attack systems",
+        "Mar-a-Lago"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "It was a direct threat to our homeland",
+      "restated": "At 34:32, President Donald Trump describes the program as a direct threat.",
+      "keywords": [
+        "direct threat",
+        "homeland"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "we have a lot of pictures that you'll never have",
+      "restated": "At 1:10:31, President Donald Trump speaks about pictures.",
+      "keywords": [
+        "pictures"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "it's none of your business",
+      "restated": "At 57:54, President Donald Trump answers a question about suppliers.",
+      "keywords": [
+        "suppliers"
+      ]
+    },
+    {
+      "id": "A5",
+      "verbatim": "not at liberty to discuss here due to classification concerns",
+      "restated": "At 48:26, Gen. Dan Caine speaks about platforms used.",
+      "keywords": [
+        "Dan Caine",
+        "classification concerns"
+      ]
+    },
+    {
+      "id": "A6",
+      "verbatim": "Did we find a statement, somewhere along the line they will be attacking? No. But when you have that kind of weaponry.",
+      "restated": "At 56:19, President Donald Trump answers a reporter who asked if he had assessed \"that Cuba was preparing to use these drones on the United States\".",
+      "keywords": [
+        "attacking"
+      ]
+    },
+    {
+      "id": "A7",
+      "verbatim": "So we had a very strong indication based upon fact that something would've happened at some point.",
+      "restated": "At 57:02, President Donald Trump continues his answer.",
+      "keywords": [
+        "indication"
+      ]
+    },
+    {
+      "id": "A8",
+      "verbatim": "The options to address it were presented to the president and he chose to execute on it",
+      "restated": "At 1:01:55, Secretary of State Marco Rubio speaks about options presented to President Donald Trump.",
+      "keywords": [
+        "Marco Rubio",
+        "options"
+      ]
+    },
+    {
+      "id": "A9",
+      "verbatim": "The ones made by Cuba were in fact less sophisticated, but they had some highly sophisticated weapons that would've done damage. And by the way, the ones made by Cuba were not very sophisticated, but very powerful.",
+      "restated": "At 1:10:31, President Donald Trump speaks about weapons made by Cuba and weapons delivered there.",
+      "keywords": [
+        "made by Cuba",
+        "weapons"
+      ]
+    },
+    {
+      "id": "A10",
+      "verbatim": "I've been hearing about it for months, and then we got proof probably two months ago, and we started seeing pictures of missiles.",
+      "restated": "At 1:10:59, President Donald Trump answers a reporter who asked \"when did you learn about this, sir?\"",
+      "keywords": [
+        "proof",
+        "missiles"
+      ]
+    },
+    {
+      "id": "A11",
+      "verbatim": "He spoke with them as recently as last night",
+      "restated": "At 37:19, President Donald Trump speaks about Secretary of State Marco Rubio and Cuba.",
+      "keywords": [
+        "Marco Rubio",
+        "Cuba"
+      ]
+    },
+    {
+      "id": "A12",
+      "verbatim": "No, we informed, Marco called everybody last night. Some were not there, some didn't pick up the phone, some did, but he did this during and before the attack.",
+      "restated": "At 1:03:25, President Donald Trump answers a reporter who asked about informing Congress.",
+      "keywords": [
+        "Congress",
+        "Marco Rubio"
+      ]
+    }
+  ]
+}

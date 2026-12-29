@@ -1,0 +1,62 @@
+{
+  "record_version": "0.1",
+  "id": "yahoo-miami-herald-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Cuba breaks diplomatic ties with U.S., suspends deportation flights after strike - Miami Herald, on Yahoo News",
+    "author": [
+      {
+        "literal": "Miami Herald"
+      }
+    ],
+    "container-title": "Yahoo News",
+    "URL": "https://www.yahoo.com/news/us/articles/cuba-breaks-diplomatic-ties-u-145924619.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Miami Herald, on Yahoo News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.yahoo.com/news/us/articles/cuba-breaks-diplomatic-ties-u-145924619.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "the breaking of diplomatic relations with the United States of America",
+      "restated": "Quotes, in English, Cuba's announcement on diplomatic relations.",
+      "keywords": [
+        "diplomatic ties"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "the suspension of flights returning Cuban migrants under the migration agreements",
+      "restated": "Quotes, in English, Cuba's announcement on deportation flights.",
+      "keywords": [
+        "deportation flights"
+      ]
+    }
+  ]
+}

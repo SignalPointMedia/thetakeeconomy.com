@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "jns-cuba-drone-threat-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Trump admin describes similar drone threat, but no direct link, between Cuba, Iran - JNS",
+    "author": [
+      {
+        "literal": "JNS"
+      }
+    ],
+    "container-title": "Jewish News Syndicate",
+    "URL": "https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "JNS",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "They seem quite crude",
+      "restated": "Quotes Benjamin Fogel, a non-resident fellow at NATO Defense College, calling the photographed drones crude and \"derivatives, knockoffs of knockoffs\".",
+      "keywords": [
+        "Benjamin Fogel",
+        "NATO Defense College",
+        "drones"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "derivatives, knockoffs of knockoffs",
+      "restated": "Quotes Benjamin Fogel on the drones in the pictures.",
+      "keywords": [
+        "Benjamin Fogel",
+        "drones"
+      ]
+    }
+  ]
+}

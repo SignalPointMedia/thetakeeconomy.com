@@ -1,0 +1,73 @@
+{
+  "record_version": "0.1",
+  "id": "ctv-cnn-ratcliffe-havana-2026-05-16",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cubans prepare for 'invasion' as U.S. escalates tensions with long-suffering island",
+    "author": [
+      {
+        "literal": "CNN"
+      }
+    ],
+    "container-title": "CTV News",
+    "URL": "https://www.ctvnews.ca/world/article/cubans-prepare-for-invasion-as-us-escalates-tensions-with-long-suffering-island/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          16
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CTV News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.ctvnews.ca/world/article/cubans-prepare-for-invasion-as-us-escalates-tensions-with-long-suffering-island/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Ratcliffe accused the Cuban officials of hosting Russian and Chinese listening posts on the island and thwarting U.S. interests in the region, according to U.S. officials.",
+      "restated": "CNN report republished by CTV News on CIA Director John Ratcliffe's May 2026 visit to Havana.",
+      "keywords": [
+        "John Ratcliffe",
+        "Havana",
+        "listening posts"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "oil blockade",
+      "restated": "Uses these words for the U.S. measures on oil to Cuba.",
+      "keywords": [
+        "oil blockade"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "they laid out the case why their island does not pose a threat to the U.S.",
+      "restated": "Reports what Cuban officials said about the visit, citing a Cuban government statement.",
+      "keywords": [
+        "Cuban officials",
+        "threat"
+      ]
+    }
+  ]
+}

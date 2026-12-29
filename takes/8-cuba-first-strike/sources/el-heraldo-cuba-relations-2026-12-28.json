@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "el-heraldo-cuba-relations-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Cuba rompe relaciones con EE UU y suspende recepción de vuelos de deportados tras ataque - El Heraldo",
+    "author": [
+      {
+        "literal": "El Heraldo"
+      }
+    ],
+    "container-title": "El Heraldo",
+    "URL": "https://www.elheraldo.hn/mundo/cuba-rompe-relaciones-estados-unidos-suspende-recepcion-vuelos-deportados-ataque-base-militar-AD33035050",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "El Heraldo",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.elheraldo.hn/mundo/cuba-rompe-relaciones-estados-unidos-suspende-recepcion-vuelos-deportados-ataque-base-militar-AD33035050"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "la ruptura de relaciones diplomáticas con los Estados Unidos de América",
+      "restated": "Reports Cuban Foreign Minister Bruno Rodríguez Parrilla announcing that Cuba was severing diplomatic relations with the United States.",
+      "keywords": [
+        "Bruno Rodríguez Parrilla",
+        "relaciones diplomáticas"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "la suspensión de los vuelos de devolución de migrantes cubanos",
+      "restated": "Reports Foreign Minister Bruno Rodríguez Parrilla announcing the suspension of flights that return Cuban migrants.",
+      "keywords": [
+        "vuelos",
+        "migrantes"
+      ]
+    }
+  ]
+}

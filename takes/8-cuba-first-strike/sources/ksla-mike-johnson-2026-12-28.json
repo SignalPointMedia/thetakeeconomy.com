@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "ksla-mike-johnson-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Speaker Mike Johnson responds to the US' strikes on Cuba - KSLA",
+    "author": [
+      {
+        "literal": "KSLA"
+      }
+    ],
+    "container-title": "KSLA",
+    "URL": "https://ksla.com/2026/12/28/speaker-mike-johnson-responds-strikes-cuba",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "KSLA",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://ksla.com/2026/12/28/speaker-mike-johnson-responds-strikes-cuba"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "a one-time strike to eliminate the imminent threat of an attack drone manufacturing facility in Cuba",
+      "restated": "Quotes Speaker of the House Mike Johnson (LA) written statement of December 28, 2026.",
+      "keywords": [
+        "Mike Johnson",
+        "imminent threat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "latin-times-cuba-talks-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cuba says no talks took place with Washington before or after the strike on Havana, directly contradicting Trump's account - Latin Times",
+    "author": [
+      {
+        "literal": "Latin Times"
+      }
+    ],
+    "container-title": "Latin Times",
+    "URL": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Latin Times",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "I categorically deny and refute",
+      "restated": "Reports, in its own words, President Donald Trump's account that Marco Rubio spoke with Cuba as recently as Sunday, and quotes Cuban Foreign Minister Bruno Rodríguez denying any contact.",
+      "keywords": [
+        "Bruno Rodríguez",
+        "Marco Rubio",
+        "talks"
+      ]
+    }
+  ]
+}

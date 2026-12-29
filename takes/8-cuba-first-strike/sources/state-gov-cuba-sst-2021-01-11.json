@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "state-gov-cuba-sst-2021-01-11",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "U.S. Announces Designation of Cuba as a State Sponsor of Terrorism - U.S. Department of State (Archived)",
+    "author": [
+      {
+        "literal": "Michael R. Pompeo"
+      }
+    ],
+    "container-title": "2017-2021.state.gov",
+    "URL": "https://2017-2021.state.gov/u-s-announces-designation-of-cuba-as-a-state-sponsor-of-terrorism/",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          11
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Department of State",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://2017-2021.state.gov/u-s-announces-designation-of-cuba-as-a-state-sponsor-of-terrorism/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "repeatedly providing support for acts of international terrorism in granting safe harbor to terrorists",
+      "restated": "Press statement dated January 11, 2021 announcing Cuba's designation as a State Sponsor of Terrorism.",
+      "keywords": [
+        "January 11, 2021",
+        "State Sponsor of Terrorism"
+      ]
+    }
+  ]
+}

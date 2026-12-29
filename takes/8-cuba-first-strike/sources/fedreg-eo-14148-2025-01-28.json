@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "fedreg-eo-14148-2025-01-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "Executive Order 14148, Initial Rescissions of Harmful Executive Orders and Actions - Federal Register",
+    "author": [
+      {
+        "literal": "President Donald J. Trump"
+      }
+    ],
+    "container-title": "Federal Register",
+    "URL": "https://govinfo.gov/content/pkg/FR-2025-01-28/html/2025-01901.htm",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Government Publishing Office",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://govinfo.gov/content/pkg/FR-2025-01-28/html/2025-01901.htm"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Certification of Rescission of Cuba's Designation as a State Sponsor of Terrorism",
+      "restated": "Executive Order 14148 lists this January 14, 2025 item among those it revokes on January 20, 2025.",
+      "keywords": [
+        "Executive Order 14148",
+        "January 20, 2025"
+      ]
+    }
+  ]
+}

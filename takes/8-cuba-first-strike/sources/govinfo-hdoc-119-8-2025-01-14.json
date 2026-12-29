@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "govinfo-hdoc-119-8-2025-01-14",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "House Document 119-8: Report With Respect to the Proposed Rescission of Cuba's Designation as a State Sponsor of Terrorism",
+    "author": [
+      {
+        "literal": "U.S. Government Publishing Office"
+      }
+    ],
+    "container-title": "govinfo.gov",
+    "URL": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc8/pdf/CDOC-119hdoc8.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Government Publishing Office",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc8/pdf/CDOC-119hdoc8.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "with respect to the rescission of the determination of January 12, 2021, regarding Cuba",
+      "restated": "House Document 119-8 documenting President Joe Biden's January 14, 2025 certification to Congress.",
+      "keywords": [
+        "Joe Biden",
+        "January 14, 2025"
+      ]
+    }
+  ]
+}

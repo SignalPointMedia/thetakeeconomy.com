@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "la-jornada-cuba-strike-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "\"Cuba responderá con fuerza a cualquier agresión\": Díaz-Canel tras ataque de EU; reportan un herido en La Habana - La Jornada",
+    "author": [
+      {
+        "literal": "La Jornada"
+      }
+    ],
+    "container-title": "La Jornada",
+    "URL": "https://www.jornada.com.mx/noticia/2026/12/28/mundo/cuba-respondera-con-fuerza-a-cualquier-agresion-diazcanel-tras-ataque-de-eu",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "La Jornada",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.jornada.com.mx/noticia/2026/12/28/mundo/cuba-respondera-con-fuerza-a-cualquier-agresion-diazcanel-tras-ataque-de-eu"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "limitado, pero totalmente injustificado",
+      "restated": "Reports Cuban President Miguel Díaz-Canel, in messages on X, calling the attack limited but totally unjustified.",
+      "keywords": [
+        "Díaz-Canel",
+        "X"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "una instalación del sistema empresarial militar",
+      "restated": "Reports a declaration by Cuba's government that describes the site as an installation of the military business system in Casablanca, in Regla, Havana.",
+      "keywords": [
+        "Casablanca",
+        "Regla",
+        "Gobierno Revolucionario"
+      ]
+    }
+  ]
+}
