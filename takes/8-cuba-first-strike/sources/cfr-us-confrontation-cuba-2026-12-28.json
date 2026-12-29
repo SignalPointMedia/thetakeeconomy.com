@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "cfr-us-confrontation-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "U.S. Confrontation With Cuba - Council on Foreign Relations",
+    "author": [
+      {
+        "literal": "Council on Foreign Relations"
+      }
+    ],
+    "container-title": "Global Conflict Tracker",
+    "URL": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Council on Foreign Relations",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The U.S. oil blockade, in place since January 2026",
+      "restated": "Uses the words \"oil blockade\" for the U.S. measures on oil to Cuba.",
+      "keywords": [
+        "oil blockade",
+        "CFR"
+      ]
+    }
+  ]
+}

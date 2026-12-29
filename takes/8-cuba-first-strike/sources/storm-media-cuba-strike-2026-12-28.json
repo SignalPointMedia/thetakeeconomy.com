@@ -1,0 +1,63 @@
+{
+  "record_version": "0.1",
+  "id": "storm-media-cuba-strike-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "US Strikes Cuba Over Drone Threat, but Offers Little Proof It Exists - The Storm Media",
+    "author": [
+      {
+        "literal": "The Storm Media"
+      }
+    ],
+    "container-title": "The Storm Media",
+    "URL": "https://world.storm.mg/articles/1195312",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Storm Media",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://world.storm.mg/articles/1195312"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "ABC News said it had not independently verified the images.",
+      "restated": "Reports that ABC News had not independently verified the pictures.",
+      "keywords": [
+        "ABC News"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "AP reported that the images offered no sign of how far the drones could fly",
+      "restated": "Citing AP, reports that the pictures did not show the drones' range, whether they could evade U.S. defenses, or how much damage they could do.",
+      "keywords": [
+        "AP",
+        "drone range"
+      ]
+    }
+  ]
+}

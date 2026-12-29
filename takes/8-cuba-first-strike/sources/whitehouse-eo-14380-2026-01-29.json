@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "whitehouse-eo-14380-2026-01-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "Addressing Threats to the United States by the Government of Cuba - The White House",
+    "author": [
+      {
+        "literal": "The White House"
+      }
+    ],
+    "container-title": "The White House",
+    "URL": "https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The White House",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "unusual and extraordinary threat",
+      "restated": "Executive Order 14380 declares a national emergency over Cuba and allows added tariffs on goods from countries that supply oil to Cuba.",
+      "keywords": [
+        "Executive Order 14380",
+        "tariffs",
+        "oil"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "an additional ad valorem rate of duty may be imposed on goods imported into the United States",
+      "restated": "States what tariffs the order allows.",
+      "keywords": [
+        "tariffs"
+      ]
+    }
+  ]
+}

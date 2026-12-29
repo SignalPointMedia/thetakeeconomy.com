@@ -1,0 +1,74 @@
+{
+  "record_version": "0.1",
+  "id": "cbs-miami-cuba-strike-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Live updates on U.S. military action in Cuba: What's next and how is South Florida reacting?",
+    "author": [
+      {
+        "literal": "CBS News Miami"
+      }
+    ],
+    "container-title": "CBS News",
+    "URL": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CBS News Miami",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.",
+      "restated": "Reports President Donald Trump's December 28, 2026 Truth Social post announcing the strike and describing the targeted facility in Havana harbor.",
+      "keywords": [
+        "Truth Social",
+        "attack drones",
+        "Port of Havana"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "one purpose and only one purpose: to use them against the United States of America",
+      "restated": "Quotes Rep. Mario Díaz-Balart (FL) on the purpose of the Cuban drones.",
+      "keywords": [
+        "Mario Díaz-Balart",
+        "drones"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "no one from the Trump Administration could point to a shred of any direct or imminent threat to the US",
+      "restated": "Quotes Sen. Chuck Schumer (NY) following the administration briefing.",
+      "keywords": [
+        "Chuck Schumer",
+        "imminent threat"
+      ]
+    }
+  ]
+}

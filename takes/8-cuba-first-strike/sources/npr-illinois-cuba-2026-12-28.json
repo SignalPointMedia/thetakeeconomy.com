@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "npr-illinois-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible - NPR",
+    "author": [
+      {
+        "literal": "NPR"
+      }
+    ],
+    "container-title": "NPR Illinois",
+    "URL": "https://www.nprillinois.org/2026-12-28/u-s-launches-precision-strikes-on-cuba-and-says-more-action-is-possible",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "NPR Illinois",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.nprillinois.org/2026-12-28/u-s-launches-precision-strikes-on-cuba-and-says-more-action-is-possible"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Congress did not authorize this. No imminent threat existed",
+      "restated": "Quotes Rep. Thomas Massie (KY) posting on X regarding the December 28, 2026 strikes.",
+      "keywords": [
+        "Thomas Massie",
+        "authorize",
+        "imminent threat"
+      ]
+    }
+  ]
+}

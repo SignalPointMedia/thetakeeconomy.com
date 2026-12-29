@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "wlrn-axios-drones-2026-05-18",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "U.S. intelligence shows Cuba acquiring 300+ drones, weighs possible U.S. attack, Axios reports - WLRN",
+    "author": [
+      {
+        "literal": "WLRN"
+      }
+    ],
+    "container-title": "WLRN",
+    "URL": "https://www.wlrn.org/americas/2026-05-18/axios-reports-cuba-acquiring-hundreds-of-drones-weighing-attacks-on-u-s-cuba-says-it-has",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "WLRN",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.wlrn.org/americas/2026-05-18/axios-reports-cuba-acquiring-hundreds-of-drones-weighing-attacks-on-u-s-cuba-says-it-has"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Classified U.S. intelligence reveals Cuba has acquired more than 300 military drones",
+      "restated": "Reports Axios's May 2026 article citing classified U.S. intelligence that Cuba had acquired more than 300 military drones and weighed attacks on Guantanamo Bay, U.S. vessels, and possibly Key West, along with the Cuban foreign minister's reply.",
+      "keywords": [
+        "Axios",
+        "300 drones",
+        "Guantanamo Bay"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "a fraudulent case to justify the ruthless economic war against the Cuban people",
+      "restated": "Quotes Cuban Foreign Minister Bruno Rodríguez on X.",
+      "keywords": [
+        "Bruno Rodríguez"
+      ]
+    }
+  ]
+}

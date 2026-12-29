@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "cbs-news-cuba-un-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks, calling strikes \"unjustified and unacceptable\" - CBS News",
+    "author": [
+      {
+        "literal": "CBS News"
+      }
+    ],
+    "container-title": "CBS News",
+    "URL": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CBS News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and it will not do so in the future",
+      "restated": "Quotes Cuban President Miguel Díaz-Canel's December 28, 2026 X post denying Cuba acquired or developed offensive weapons to attack U.S. territory.",
+      "keywords": [
+        "Díaz-Canel",
+        "X",
+        "offensive weapons"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Cuba poses absolutely no threat to the United States or to any other country.",
+      "restated": "Quotes Cuban U.N. Ambassador Ernesto Soberón Guzmán calling the attack \"a flagrant violation of international law\".",
+      "keywords": [
+        "Ernesto Soberón Guzmán",
+        "United Nations"
+      ]
+    }
+  ]
+}

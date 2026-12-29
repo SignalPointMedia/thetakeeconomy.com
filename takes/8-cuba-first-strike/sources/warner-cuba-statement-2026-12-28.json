@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "warner-cuba-statement-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Incoming Senate Intel Chairman Warner Statement on Cuba Strikes - Senator Mark R. Warner",
+    "author": [
+      {
+        "literal": "Office of Senator Mark R. Warner (VA)"
+      }
+    ],
+    "container-title": "warner.senate.gov",
+    "URL": "https://www.warner.senate.gov/newsroom/press-releases/incoming-senate-intel-chairman-warner-statement-on-cuba-strikes/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Senator Mark R. Warner",
+    "kind": "elected"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.warner.senate.gov/newsroom/press-releases/incoming-senate-intel-chairman-warner-statement-on-cuba-strikes/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "condemnation of the Cuban regime is not, in and of itself, a justification for taking military action",
+      "restated": "Sen. Mark Warner (VA), incoming chair of the Senate Intelligence Committee, issues a December 28, 2026 statement on the Cuba strikes.",
+      "keywords": [
+        "Mark Warner",
+        "justification"
+      ]
+    }
+  ]
+}

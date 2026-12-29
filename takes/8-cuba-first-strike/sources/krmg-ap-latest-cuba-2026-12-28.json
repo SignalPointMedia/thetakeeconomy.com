@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "krmg-ap-latest-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "The Latest: Trump calls Cuba 'a direct threat' in effort to justify US strikes - Associated Press, on 96.5 KRMG",
+    "author": [
+      {
+        "literal": "Associated Press"
+      }
+    ],
+    "container-title": "96.5 KRMG",
+    "URL": "https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "96.5 KRMG",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "AP reports an account from Sen. Chris Coons (DE) of a call with Secretary of State Marco Rubio: that the U.S. had told Cuban officials that the drone capabilities were concerning and that there could be military action if Cuba did not shut down the program.",
+      "keywords": [
+        "Chris Coons",
+        "Marco Rubio",
+        "military action"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "kota-thune-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Thune backs Cuba strikes but hints at need for details behind offensive - KOTA",
+    "author": [
+      {
+        "literal": "KOTA"
+      }
+    ],
+    "container-title": "KOTA",
+    "URL": "https://www.kotatv.com/2026/12/28/thune-backs-cuba-strikes-hints-need-details-behind-offensive/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "KOTA",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.kotatv.com/2026/12/28/thune-backs-cuba-strikes-hints-need-details-behind-offensive/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "neutralizing any threat posed by them is a national security imperative",
+      "restated": "Quotes Senate Majority Leader John Thune (SD) backing the strikes.",
+      "keywords": [
+        "John Thune",
+        "national security imperative"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "on the nature of the threat posed by the drone facilities it eliminated",
+      "restated": "Quotes Senate Majority Leader John Thune (SD) asking for information.",
+      "keywords": [
+        "John Thune",
+        "information"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "record_version": "0.1",
+  "id": "axios-cuba-drones-2026-05-17",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Exclusive: U.S. eyes attack-drone threat from Cuba - Axios",
+    "author": [
+      {
+        "literal": "Marc Caputo"
+      }
+    ],
+    "container-title": "Axios",
+    "URL": "https://www.axios.com/2026/05/17/us-military-drones-cuba",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          17
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Axios",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.axios.com/2026/05/17/us-military-drones-cuba"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Cuba has acquired more than 300 military drones",
+      "restated": "Reports, citing classified intelligence shared with Axios, how many drones Cuba has.",
+      "keywords": [
+        "Axios",
+        "300 drones"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "recently began discussing plans to use them to attack the U.S. base at Guantanamo Bay, U.S. military vessels and possibly Key West, Fla.",
+      "restated": "Reports what the intelligence says Cuba discussed.",
+      "keywords": [
+        "Guantanamo Bay",
+        "Key West"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "U.S. officials don't believe Cuba is an imminent threat, or actively planning to attack American interests.",
+      "restated": "Reports the view of U.S. officials in May 2026.",
+      "keywords": [
+        "imminent threat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "wlky-massie-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Rep. Thomas Massie says Congress did not authorize military strikes on Cuba - WLKY",
+    "author": [
+      {
+        "literal": "WLKY"
+      }
+    ],
+    "container-title": "WLKY",
+    "URL": "https://www.wlky.com/article/cuba-strikes-thomas-massie-trump-kentucky/74802882",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "WLKY",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.wlky.com/article/cuba-strikes-thomas-massie-trump-kentucky/74802882"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Congress did not authorize this. No imminent threat existed",
+      "restated": "Reports Rep. Thomas Massie (KY) stating Congress did not authorize the December 28, 2026 military strikes on Cuba.",
+      "keywords": [
+        "Thomas Massie",
+        "Congress"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "tribune-ani-cuba-drones-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "US intelligence finds no serious threat from Cuba's rudimentary drones; lawmakers question justification for strikes - The Tribune (ANI)",
+    "author": [
+      {
+        "literal": "ANI"
+      }
+    ],
+    "container-title": "The Tribune",
+    "URL": "https://www.tribuneindia.com/news/usa-news/us-intelligence-finds-no-serious-threat-from-cubas-rudimentary-drones-lawmakers-question-justification-for-strikes",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Tribune",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.tribuneindia.com/news/usa-news/us-intelligence-finds-no-serious-threat-from-cubas-rudimentary-drones-lawmakers-question-justification-for-strikes"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "acknowledged that there was no imminent threat against the United States but argued that the existence of Cuban drone capabilities itself constituted a threat warranting military action.",
+      "restated": "Reports, citing two unnamed sources, what officials said at a briefing of congressional leaders on December 28, 2026.",
+      "keywords": [
+        "congressional briefing",
+        "no imminent threat",
+        "ANI"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Cuba's home-produced drones were largely rudimentary, hobbyist-level systems",
+      "restated": "Retells CNN's report on what four sources familiar with the latest US intelligence said.",
+      "keywords": [
+        "CNN",
+        "drones"
+      ]
+    }
+  ]
+}

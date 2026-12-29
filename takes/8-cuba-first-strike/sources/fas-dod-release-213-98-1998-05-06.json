@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "fas-dod-release-213-98-1998-05-06",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Secretary Cohen Forwards Cuban Threat Assessment to Congress - Department of Defense news release 213-98 (copy held by the Federation of American Scientists)",
+    "author": [
+      {
+        "literal": "U.S. Department of Defense"
+      }
+    ],
+    "container-title": "Federation of American Scientists",
+    "URL": "https://irp.fas.org/news/1998/05/b05061998_bt213-98.html",
+    "issued": {
+      "date-parts": [
+        [
+          1998,
+          5,
+          6
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Federation of American Scientists",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://irp.fas.org/news/1998/05/b05061998_bt213-98.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "SECRETARY COHEN FORWARDS CUBAN THREAT ASSESSMENT TO CONGRESS",
+      "restated": "Department of Defense news release 213-98 dated May 6, 1998 announcing the transmission of the DIA Cuban threat assessment to Congress.",
+      "keywords": [
+        "William Cohen",
+        "213-98",
+        "May 1998"
+      ]
+    }
+  ]
+}

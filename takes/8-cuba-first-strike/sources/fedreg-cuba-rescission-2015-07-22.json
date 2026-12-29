@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "fedreg-cuba-rescission-2015-07-22",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "Cuba: Implementing Rescission of State Sponsor of Terrorism Designation - Federal Register",
+    "author": [
+      {
+        "literal": "Federal Register"
+      }
+    ],
+    "container-title": "Federal Register",
+    "URL": "https://www.federalregister.gov/documents/2015/07/22/2015-17981/cuba-implementing-rescission-of-state-sponsor-of-terrorism-designation",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          22
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Federal Register",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.federalregister.gov/documents/2015/07/22/2015-17981/cuba-implementing-rescission-of-state-sponsor-of-terrorism-designation"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The Secretary of State rescinded the designation of Cuba as a State Sponsor of Terrorism on May 29, 2015.",
+      "restated": "Documents the May 29, 2015 rescission of Cuba's State Sponsor of Terrorism designation.",
+      "keywords": [
+        "May 29, 2015",
+        "rescission"
+      ]
+    }
+  ]
+}

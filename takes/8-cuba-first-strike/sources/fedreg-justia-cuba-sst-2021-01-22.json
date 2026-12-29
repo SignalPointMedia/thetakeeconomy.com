@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "fedreg-justia-cuba-sst-2021-01-22",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "Republic of Cuba Designation as a State Sponsor of Terrorism (SST) - Federal Register notice 2021-01416 (Justia copy)",
+    "author": [
+      {
+        "literal": "U.S. Department of State"
+      }
+    ],
+    "container-title": "Federal Register (Justia copy)",
+    "URL": "https://regulations.justia.com/regulations/fedreg/2021/01/22/2021-01416.html",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          22
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Justia",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://regulations.justia.com/regulations/fedreg/2021/01/22/2021-01416.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "I hereby determine that the Republic of Cuba has repeatedly provided support for acts of international terrorism.",
+      "restated": "Federal Register notice publishing the formal determination dated January 12, 2021.",
+      "keywords": [
+        "January 12, 2021",
+        "2021-01416"
+      ]
+    }
+  ]
+}

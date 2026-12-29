@@ -1,0 +1,47 @@
+{
+  "record_version": "0.1",
+  "id": "fas-dia-cuban-threat-1998",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "The Cuban Threat to U.S. National Security - Defense Intelligence Agency (copy held by the Federation of American Scientists)",
+    "author": [
+      {
+        "literal": "Defense Intelligence Agency"
+      }
+    ],
+    "container-title": "Federation of American Scientists",
+    "URL": "https://irp.fas.org/dia/product/980507-dia-cubarpt.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Federation of American Scientists",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://irp.fas.org/dia/product/980507-dia-cubarpt.htm"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "At present, Cuba does not pose a significant military threat to the U.S. or to other countries in the region.",
+      "restated": "States in its own words that Cuba did not pose a significant military threat at the time, and also describes a limited capability for some military and intelligence activities that could harm U.S. interests.",
+      "keywords": [
+        "Defense Intelligence Agency",
+        "1998",
+        "military threat"
+      ]
+    }
+  ]
+}

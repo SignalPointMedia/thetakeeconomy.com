@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "whitehouse-fact-sheet-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba's Drone and Missile Threat to the American Homeland",
+    "author": [
+      {
+        "literal": "The White House"
+      }
+    ],
+    "container-title": "The White House",
+    "URL": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The White House",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Cuba's offensive drone capabilities posed a serious national security threat.",
+      "restated": "States Cuba's offensive drone capabilities posed a serious national security threat and cites Iran, Russia, and China using Cuba for hostile, military, or espionage activity.",
+      "keywords": [
+        "Cuba",
+        "drone threat",
+        "national security"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "The Cuban regime had been building, assembling, and testing amphibious and aerial attack drones at the military complex.",
+      "restated": "States what the White House says was at the site.",
+      "keywords": [
+        "attack drones",
+        "military complex"
+      ]
+    }
+  ]
+}
