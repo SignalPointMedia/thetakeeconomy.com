@@ -60,6 +60,15 @@
         "attack drones",
         "military complex"
       ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "The Cuban regime's drone and missile capabilities threatened critical infrastructure across South Central Florida, including two nuclear power plants, major military installations, and communities home to over 20 million Americans.",
+      "restated": "States what the White House says the capabilities threatened.",
+      "keywords": [
+        "critical infrastructure",
+        "South Central Florida"
+      ]
     }
   ]
 }

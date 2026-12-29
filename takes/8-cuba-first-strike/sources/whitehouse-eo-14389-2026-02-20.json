@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "whitehouse-eo-14389-2026-02-20",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "Ending Certain Tariff Actions (Executive Order 14389) - The White House",
+    "author": [
+      {
+        "literal": "The White House"
+      }
+    ],
+    "container-title": "The White House",
+    "URL": "https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          20
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The White House",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "In light of recent events, the additional ad valorem duties imposed pursuant to IEEPA in Executive Order 14193, as amended; Executive Order 14194, as amended; Executive Order 14195, as amended; Executive Order 14245; Executive Order 14257, as amended; Executive Order 14323, as amended; Executive Order 14329, as amended; Executive Order 14380; and Executive Order 14382 shall no longer be in effect and, as soon as practicable, shall no longer be collected.",
+      "restated": "Ends the added duties under several orders, Executive Order 14380 on Cuba among them.",
+      "keywords": [
+        "Executive Order 14380",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "remain in effect and shall not be affected by this order.",
+      "restated": "States this of the national emergencies declared or described in the same orders, Executive Order 14380 among them.",
+      "keywords": [
+        "national emergency",
+        "Executive Order 14380"
+      ]
+    }
+  ]
+}

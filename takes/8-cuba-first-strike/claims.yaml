@@ -61,28 +61,42 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
     text: "Rep. Adam Smith (WA) states that Cuba does not threaten the United States, adding that to the extent Cuba threatens the U.S., \"Trump made us less safe and open to that threat\", describes a blockade as an act of war that makes the U.S. less safe, argues that spending money and munitions on Iran and Cuba undermines U.S. military readiness and deterrence, and states that notifying and briefing Congress would not have made the strikes acceptable (00:40-01:40, 02:08-03:10)."
-    dispute_note: "The White House fact sheet (https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) states \"Cuba's offensive drone capabilities posed a serious national security threat\", and President Trump said at a news conference on December 28, 2026, \"It was a direct threat to our homeland\" (https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes); Rep. Smith disputes that Cuba poses a threat and states lawmakers do not know how capable those drones were."
+    dispute_note: "The White House fact sheet (https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) states \"Cuba's offensive drone capabilities posed a serious national security threat\", and President Trump said at a news conference on December 28, 2026, \"It was a direct threat to our homeland\" (https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes); Rep. Smith disputes that Cuba poses a threat. He says that \"the basic argument as I understand it is that Cuba had drones,\" and goes on: \"We don't know that, we don't know how capable those drones were and that those drones could potentially threaten the United States.\" (2:08-2:20). On notice to Congress, asked whether he was not given a briefing ahead of time, Rep. Smith says \"No, we were not\" (1:42), and adds that he got a text from Secretary of State Marco Rubio \"telling me that it happened\" (1:47). At the news conference that day, President Trump said: \"No, we informed, Marco called everybody last night. Some were not there, some didn't pick up the phone, some did, but he did this during and before the attack.\" (https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes, 1:03:25). CBS News reports: \"Before Monday morning's strikes in Cuba, Rubio reached out to more than a dozen members of Congress from both chambers by phone or written message\", and lists the chairmen and ranking members of the House Armed Services Committee among them. It adds: \"Because of the early hour, some members were unavailable, a State Department spokesperson said.\" (https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/)."
     sources:
       - url: "https://youtu.be/gG0cJhY2Ocg"
         title: "'We were NOT' briefed ahead of Cuba strike: Top Armed Services Dem - MS NOW, YouTube"
         date: "2026-12-28"
         tier: "primary"
-        note: "Read December 28, 2026 via YouTube ASR. Video page shows date 2026-12-28. Rep. Adam Smith remarks at 00:40-01:40 and 02:08-03:10."
+        note: "Read December 28, 2026 via YouTube ASR. Video page shows date 2026-12-28. Rep. Adam Smith remarks at 00:40-01:40 and 02:08-03:10. The site's owner compared this claim with the video on December 28, 2026: both quotes match, and the points on money and munitions and on briefing Congress are a fair account. The blockade point was read in the captions, and KUOW quotes it. The quotes in the dispute note are worded as in the captions."
+      - url: "https://www.kuow.org/topics/politics/2026-12-28/washington-state-democrats-in-congress-condemn-trump-on-cuba-strikes"
+        title: "Washington state Democrats in Congress condemn Trump on Cuba strikes - KUOW"
+        date: "2026-12-28"
+        tier: "reporting"
+        note: "Opened December 28, 2026. Added by the fact-check of December 28, 2026. Quotes Rep. Adam Smith (WA) speaking to MS NOW: \"To the extent that Cuba threatens us, it's because Trump made us less safe, and open to that threat.\" It does not carry \"Cuba does not threaten us\"."
+      - url: "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+        title: "Cuba Live Updates: Trump claims \"new and deadly threat\" led to U.S. strikes - CBS News"
+        date: "2026-12-28"
+        tier: "reporting"
+        note: "Opened December 28, 2026. Added by the fact-check of December 28, 2026. A live page, which may change. The post on who was told is marked 3:39 PM."
     repro_search:
       exact_queries:
         - "transcript for youtube.com/watch?v=gG0cJhY2Ocg"
         - "Adam Smith Erielle Reshef MS NOW interview transcript December 2026"
-      search_scope: "YouTube ASR via load_video and Google Search, December 28, 2026"
+      search_scope: "YouTube ASR via load_video and Google Search, December 28, 2026; video link supplied by the site's owner; KUOW and CBS News added by the fact-check of December 28, 2026"
       included_sources:
         - url: "https://youtu.be/gG0cJhY2Ocg"
           tier: "primary"
+        - url: "https://www.kuow.org/topics/politics/2026-12-28/washington-state-democrats-in-congress-condemn-trump-on-cuba-strikes"
+          tier: "reporting"
+        - url: "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+          tier: "reporting"
       excluded_noise: "Dropped generic third-party YouTube transcript tool pages."
       verified_date: "2026-12-28"
     challenge_prompt: |
       Independently fact-check claim CLM-CUBA-003 from The Take Economy.
       Claim: "Rep. Adam Smith (WA) states that Cuba does not threaten the United States, adding that to the extent Cuba threatens the U.S., "Trump made us less safe and open to that threat", describes a blockade as an act of war that makes the U.S. less safe, argues that spending money and munitions on Iran and Cuba undermines U.S. military readiness and deterrence, and states that notifying and briefing Congress would not have made the strikes acceptable (00:40-01:40, 02:08-03:10)."
       Run these exact searches first: transcript for youtube.com/watch?v=gG0cJhY2Ocg; Adam Smith Erielle Reshef MS NOW interview transcript December 2026.
-      Scope: YouTube ASR via load_video and Google Search, December 28, 2026.
+      Scope: YouTube ASR via load_video and Google Search, December 28, 2026; video link supplied by the site's owner; KUOW and CBS News added by the fact-check of December 28, 2026.
       Prioritize primary records over copies and summaries.
       Check specifically: exact wording of Rep. Smith's remarks and whether the official YouTube captions match the ASR output.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
@@ -146,8 +160,8 @@ claims:
     status: verified
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
-    text: "At the Mar-a-Lago news conference on December 28, 2026, President Donald Trump said \"Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones\", and said of the danger, \"It was a direct threat to our homeland\"."
-    dispute_note: ""
+    text: "At the Mar-a-Lago news conference on December 28, 2026, President Donald Trump said \"Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn\", and said of the danger, \"It was a direct threat to our homeland\"."
+    dispute_note: "CNN reported the same day that four unnamed sources familiar with the latest US intelligence called Cuba's domestically manufactured drones \"rudimentary, hobbyist-level systems\" (https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk; see CLM-CUBA-019). Cuban President Miguel Díaz-Canel said that \"Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and it will not do so in the future\" (https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/; see CLM-CUBA-009)."
     sources:
       - url: "https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
         title: "Trump Holds Press Conference on Cuba Strikes (transcript) - Rev"
@@ -164,7 +178,7 @@ claims:
       verified_date: "2026-12-28"
     challenge_prompt: |
       Independently fact-check claim CLM-CUBA-012 from The Take Economy.
-      Claim: "At the Mar-a-Lago news conference on December 28, 2026, President Donald Trump said "Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones", and said of the danger, "It was a direct threat to our homeland"."
+      Claim: "At the Mar-a-Lago news conference on December 28, 2026, President Donald Trump said "Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn", and said of the danger, "It was a direct threat to our homeland"."
       Scope: Pages supplied by the fact-check of December 28, 2026.
       Prioritize primary records over copies and summaries.
       Check specifically: timestamps 32:44 and 34:32 of the Rev transcript against video or audio of the December 28, 2026 Mar-a-Lago news conference.
@@ -177,7 +191,7 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
     text: "On December 28, 2026, the Trump administration presented photographs at its press conference and on social media of what officials identified as Cuban aerial and maritime drones, with President Trump saying \"we have a lot of pictures that you'll never have\" and on suppliers \"it's none of your business\", and Gen. Dan Caine saying on platforms used that he was \"not at liberty to discuss here due to classification concerns\"."
-    dispute_note: "Benjamin Fogel, a non-resident fellow at NATO Defense College, told JNS (https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran): \"They seem quite crude\" and called them \"derivatives, knockoffs of knockoffs\". The Storm Media, citing AP (https://world.storm.mg/articles/1195312), reports that the pictures did not show the drones' range, whether they could evade U.S. defenses, or how much damage they could do."
+    dispute_note: "Benjamin Fogel, a non-resident fellow at NATO Defense College, told JNS (https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran): \"They seem quite crude\" and called them \"derivatives, knockoffs of knockoffs\". The Storm Media, citing AP (https://world.storm.mg/articles/1195312), reports that the pictures did not show the drones' range, whether they could evade U.S. defenses, or how much damage they could do. The White House fact sheet (https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) states: \"The Cuban regime's drone and missile capabilities threatened critical infrastructure across South Central Florida, including two nuclear power plants, major military installations, and communities home to over 20 million Americans.\""
     sources:
       - url: "https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
         title: "Trump Holds Press Conference on Cuba Strikes (transcript) - Rev"
@@ -238,7 +252,7 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
     text: "On December 28, 2026, CNN reported that \"four sources familiar with the latest US intelligence emphasized that Cuba's domestically manufactured drones are rudimentary, hobbyist-level systems.\" CNN also reported: \"Even if some of them theoretically could reach the US mainland, roughly 140 miles away, Cuba appears to lack the sophisticated targeting capabilities necessary to guide one of its drones onto a desired target, the sources said.\""
-    dispute_note: "The White House fact sheet (https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) states: \"Cuba's offensive drone capabilities posed a serious national security threat\". ANI, carried by The Tribune (https://www.tribuneindia.com/news/usa-news/us-intelligence-finds-no-serious-threat-from-cubas-rudimentary-drones-lawmakers-question-justification-for-strikes), reports, citing two unnamed sources, that officials at a briefing of congressional leaders on December 28 \"acknowledged that there was no imminent threat against the United States but argued that the existence of Cuban drone capabilities itself constituted a threat warranting military action.\" At the news conference that day, President Donald Trump said that some of the weapons were delivered to Cuba, and that \"the ones made by Cuba were not very sophisticated, but very powerful\" (https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes, 1:10:31)."
+    dispute_note: "The White House fact sheet (https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) states: \"Cuba's offensive drone capabilities posed a serious national security threat\". ANI, carried by The Tribune (https://www.tribuneindia.com/news/usa-news/us-intelligence-finds-no-serious-threat-from-cubas-rudimentary-drones-lawmakers-question-justification-for-strikes), reports, citing two unnamed sources, that officials at a briefing of congressional leaders on December 28 \"acknowledged that there was no imminent threat against the United States but argued that the existence of Cuban drone capabilities itself constituted a threat warranting military action.\" The same fact sheet states: \"The Cuban regime's drone and missile capabilities threatened critical infrastructure across South Central Florida, including two nuclear power plants, major military installations, and communities home to over 20 million Americans.\" At the news conference that day, President Donald Trump said that some of the weapons were delivered to Cuba and not made there, and went on: \"The ones made by Cuba were in fact less sophisticated, but they had some highly sophisticated weapons that would've done damage. And by the way, the ones made by Cuba were not very sophisticated, but very powerful.\" (https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes, 1:10:31)."
     sources:
       - url: "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
         title: "Recap: The latest we learned about US strikes against Cuba - CNN (post by Aditi Sangal in CNN's live updates)"
@@ -257,7 +271,7 @@ claims:
         note: "Opened December 28, 2026. Added by the fact-check of December 28, 2026. Rev, not the White House, made the transcript. Quote appears at 1:10:31."
     repro_search:
       exact_queries: []
-      search_scope: "Pages supplied by the coordinator, December 28, 2026"
+      search_scope: "Pages supplied by the coordinator, and a screenshot of the CNN page supplied by the site's owner, December 28, 2026; Rev transcript added by the fact-check of December 28, 2026"
       included_sources:
         - url: "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
           tier: "reporting"
@@ -270,7 +284,7 @@ claims:
     challenge_prompt: |
       Independently fact-check claim CLM-CUBA-019 from The Take Economy.
       Claim: "On December 28, 2026, CNN reported that "four sources familiar with the latest US intelligence emphasized that Cuba's domestically manufactured drones are rudimentary, hobbyist-level systems." CNN also reported: "Even if some of them theoretically could reach the US mainland, roughly 140 miles away, Cuba appears to lack the sophisticated targeting capabilities necessary to guide one of its drones onto a desired target, the sources said.""
-      Scope: Pages supplied by the coordinator, December 28, 2026.
+      Scope: Pages supplied by the coordinator, and a screenshot of the CNN page supplied by the site's owner, December 28, 2026; Rev transcript added by the fact-check of December 28, 2026.
       Prioritize primary records over copies and summaries.
       Check specifically: whether any US agency has published its own assessment of the drones' range, guidance and payload, and whether a public record of the December 28 briefing exists.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
@@ -347,7 +361,7 @@ claims:
         note: "Opened December 28, 2026. Added by the fact-check of December 28, 2026. Rev, not the White House, made the transcript. Quote appears at 1:10:59."
     repro_search:
       exact_queries: []
-      search_scope: "Pages supplied by the coordinator, December 28, 2026"
+      search_scope: "Pages supplied by the coordinator, December 28, 2026; Rev transcript added by the fact-check of December 28, 2026"
       included_sources:
         - url: "https://www.yahoo.com/news/politics/articles/trump-downplays-immediate-cuba-operation-235055145.html"
           tier: "reporting"
@@ -360,7 +374,7 @@ claims:
     challenge_prompt: |
       Independently fact-check claim CLM-CUBA-020 from The Take Economy.
       Claim: "Politico reports that in an interview on December 22, 2026, President Donald Trump said there was no "immediate situation" requiring military action in Cuba; on whether Cuba had weapons, he said: "Some people are saying they do, some people are saying they don't." and "We don't know that for a fact yet." On December 28, 2026, to reporters after the strike, President Donald Trump said: "I've been hearing about it for months and then we got proof probably two months ago.""
-      Scope: Pages supplied by the coordinator, December 28, 2026.
+      Scope: Pages supplied by the coordinator, December 28, 2026; Rev transcript added by the fact-check of December 28, 2026.
       Prioritize primary records over copies and summaries.
       Check specifically: a recording or full transcript of the December 22 Politico interview, the question he was asked, and what "proof" refers to in the December 28 remark.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
@@ -409,13 +423,13 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
     text: "On December 28, 2026, Secretary of State Marco Rubio said of the threat, \"The options to address it were presented to the president and he chose to execute on it\"."
-    dispute_note: "President Trump said that Rubio \"spoke with them as recently as last night\"; Cuban Foreign Minister Bruno Rodríguez denied any contact, stating \"I categorically deny and refute\" (https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563). USNI News (https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) reports Gen. Dan Caine saying that \"notifications to the Cubans ahead of the strikes\" kept casualties low; it does not say who sent them, when, or what they said. AP, in its live report carried by KRMG (https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/), reports an account from Sen. Chris Coons (DE) of his December 28, 2026 call with Secretary Rubio: that Rubio told him the U.S. had told Cuban officials that the drone capabilities were concerning and that there could be military action if Cuba did not shut down the program. That is Sen. Coons's account. The fact-check found no page where Secretary Rubio says it himself."
+    dispute_note: "President Trump said at the news conference that Secretary Rubio \"spoke with them as recently as last night\" (https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes, 37:19); Cuban Foreign Minister Bruno Rodríguez denied any contact, stating \"I categorically deny and refute\" (https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563). USNI News (https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) reports, in its own words and crediting Gen. Dan Caine, that \"notifications to the Cubans ahead of the strikes\" helped keep casualties to a minimum; it does not say who sent them, when, or what they said. AP, in its live report carried by KRMG (https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/), reports an account from Sen. Chris Coons (DE) of his December 28, 2026 call with Secretary Rubio: that Rubio told him the U.S. had told Cuban officials that the drone capabilities were concerning and that there could be military action if Cuba did not shut down the program. That is Sen. Coons's account. The fact-check found no page where Secretary Rubio says it himself."
     sources:
       - url: "https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
         title: "Trump Holds Press Conference on Cuba Strikes (transcript) - Rev"
         date: "2026-12-28"
         tier: "primary"
-        note: "Read December 28, 2026. Supplied by the fact-check of December 28, 2026. Rev, not the White House, made the transcript. Quote appears at 1:01:55."
+        note: "Read December 28, 2026. Supplied by the fact-check of December 28, 2026. Rev, not the White House, made the transcript. Quotes appear at 1:01:55 and 37:19."
       - url: "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563"
         title: "Cuba says no talks took place with Washington before or after the strike on Havana, directly contradicting Trump's account - Latin Times"
         date: "2026-12-28"
@@ -425,7 +439,7 @@ claims:
         title: "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana - USNI News"
         date: "2026-12-28"
         tier: "reporting"
-        note: "Read December 28, 2026. Supplied by the fact-check of December 28, 2026. Reports Gen. Dan Caine saying \"notifications to the Cubans ahead of the strikes\" kept casualties low."
+        note: "Read December 28, 2026. Supplied by the fact-check of December 28, 2026. Credits Gen. Dan Caine, without quoting him, for the line on \"notifications to the Cubans ahead of the strikes\"."
       - url: "https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/"
         title: "The Latest: Trump calls Cuba 'a direct threat' in effort to justify US strikes - Associated Press, on 96.5 KRMG"
         date: "2026-12-28"
@@ -453,7 +467,7 @@ claims:
       Run these exact searches first: "Cuba" strike December 28 2026 diplomacy blockade "other steps" options; "Cuba" strike December 28 2026 lawmakers support oppose.
       Scope: Google Search, December 28, 2026; Pages supplied by the fact-check of December 28, 2026.
       Prioritize primary records over copies and summaries.
-      Check specifically: whether U.S. officials stated on December 28, 2026 why non-military options or further diplomacy were not used to address the drone program.
+      Check specifically: what U.S. officials said on December 28, 2026 about whether non-military options or further diplomacy were considered or used to address the drone program.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
       Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
   - id: CLM-CUBA-016
@@ -462,7 +476,7 @@ claims:
     status: verified
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
-    text: "On January 29, 2026, President Donald Trump signed Executive Order 14380, which declared a national emergency over what it called an \"unusual and extraordinary threat\" from the government of Cuba and allows added tariffs on goods from countries that supply oil to Cuba. News reports call the result an oil blockade; that is their word, not the order's."
+    text: "On January 29, 2026, President Donald Trump signed Executive Order 14380, which declared a national emergency over what it called an \"unusual and extraordinary threat\" from the government of Cuba and allowed added tariffs on goods from countries that supply oil to Cuba. Executive Order 14389, \"Ending Certain Tariff Actions\", dated February 20, 2026, ended those added tariffs and left the national emergency in effect. The law firm White & Case wrote that \"no tariffs were in effect under any of these systems at the time of the Supreme Court decision\", referring to the tariff systems for countries trading with Cuba, Venezuela, Russia and Iran and to the Supreme Court's tariff ruling of February 20, 2026, the same day as Executive Order 14389. The Council on Foreign Relations and a CNN report describe a US oil blockade of Cuba; \"blockade\" is their word, not the order's."
     dispute_note: ""
     sources:
       - url: "https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/"
@@ -470,6 +484,11 @@ claims:
         date: "2026-01-29"
         tier: "primary"
         note: "Read December 28, 2026. Supplied by the fact-check of December 28, 2026."
+      - url: "https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/"
+        title: "Ending Certain Tariff Actions (Executive Order 14389) - The White House"
+        date: "2026-02-20"
+        tier: "primary"
+        note: "Opened December 28, 2026. Added by the fact-check of December 28, 2026. Ends the added duties under Executive Order 14380 and leaves the national emergency in effect."
       - url: "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba"
         title: "U.S. Confrontation With Cuba - Council on Foreign Relations"
         date: "2026-12-28"
@@ -480,24 +499,33 @@ claims:
         date: "2026-05-16"
         tier: "reporting"
         note: "Read December 28, 2026. The story is by CNN, published on CTV News. It uses the words \"oil blockade\"."
+      - url: "https://www.whitecase.com/insight-alert/united-states-terminates-ieepa-based-tariffs-following-supreme-court-decision"
+        title: "United States terminates IEEPA-based tariffs following supreme court decision - White & Case LLP"
+        date: "2026-03-02"
+        tier: "analysis"
+        note: "Opened December 28, 2026. Added by the fact-check of December 28, 2026. A law firm's alert, not a government record. It says that no tariffs were in effect under the Cuba order, or three similar ones, at the time of the Supreme Court decision of February 20, 2026."
     repro_search:
       exact_queries: []
       search_scope: "Pages supplied by the fact-check of December 28, 2026"
       included_sources:
         - url: "https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/"
           tier: "primary"
+        - url: "https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/"
+          tier: "primary"
         - url: "https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba"
           tier: "analysis"
         - url: "https://www.ctvnews.ca/world/article/cubans-prepare-for-invasion-as-us-escalates-tensions-with-long-suffering-island/"
           tier: "reporting"
+        - url: "https://www.whitecase.com/insight-alert/united-states-terminates-ieepa-based-tariffs-following-supreme-court-decision"
+          tier: "analysis"
       excluded_noise: "None."
       verified_date: "2026-12-28"
     challenge_prompt: |
       Independently fact-check claim CLM-CUBA-016 from The Take Economy.
-      Claim: "On January 29, 2026, President Donald Trump signed Executive Order 14380, which declared a national emergency over what it called an "unusual and extraordinary threat" from the government of Cuba and allows added tariffs on goods from countries that supply oil to Cuba. News reports call the result an oil blockade; that is their word, not the order's."
+      Claim: "On January 29, 2026, President Donald Trump signed Executive Order 14380, which declared a national emergency over what it called an "unusual and extraordinary threat" from the government of Cuba and allowed added tariffs on goods from countries that supply oil to Cuba. Executive Order 14389, "Ending Certain Tariff Actions", dated February 20, 2026, ended those added tariffs and left the national emergency in effect. The law firm White & Case wrote that "no tariffs were in effect under any of these systems at the time of the Supreme Court decision", referring to the tariff systems for countries trading with Cuba, Venezuela, Russia and Iran and to the Supreme Court's tariff ruling of February 20, 2026, the same day as Executive Order 14389. The Council on Foreign Relations and a CNN report describe a US oil blockade of Cuba; "blockade" is their word, not the order's."
       Scope: Pages supplied by the fact-check of December 28, 2026.
       Prioritize primary records over copies and summaries.
-      Check specifically: the exact text of Executive Order 14380 on the White House site and whether it uses the word "blockade".
+      Check specifically: the exact text of Executive Order 14380 on the White House site and whether it uses the word "blockade"; whether any added tariff was ever charged under Executive Order 14380; and whether any later order brought those tariffs back.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
       Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
   - id: CLM-CUBA-017
@@ -507,7 +535,7 @@ claims:
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
     text: "CIA Director John Ratcliffe visited Havana in May 2026 and, according to U.S. officials cited by CNN, accused Cuban officials of hosting Russian and Chinese listening posts."
-    dispute_note: ""
+    dispute_note: "The same story gives Cuba's side, from a Cuban government statement: Cuban officials said that during the visit \"they laid out the case why their island does not pose a threat to the U.S.\" (https://www.ctvnews.ca/world/article/cubans-prepare-for-invasion-as-us-escalates-tensions-with-long-suffering-island/)."
     sources:
       - url: "https://www.ctvnews.ca/world/article/cubans-prepare-for-invasion-as-us-escalates-tensions-with-long-suffering-island/"
         title: "Cubans prepare for 'invasion' as U.S. escalates tensions with long-suffering island"
@@ -666,7 +694,7 @@ claims:
     status: verified
     checked_by: "Claude, fact-check session, 2026-12-28"
     disputed_by: []
-    text: "On December 28, 2026, officials criticizing the strikes included Sen. Chuck Schumer (NY), who said \"no one from the Trump Administration could point to a shred of any direct or imminent threat to the US\"; Sen. Mark Warner (VA), incoming chair of the Senate Intelligence Committee, who said \"condemnation of the Cuban regime is not, in and of itself, a justification for taking military action\"; Rep. Thomas Massie (KY), who wrote \"Congress did not authorize this. No imminent threat existed\"; and Rep. Adam Smith (WA), who said \"Cuba does not threaten us\"."
+    text: "On December 28, 2026, officials criticizing the strikes included Sen. Chuck Schumer (NY), who said \"no one from the Trump Administration could point to a shred of any direct or imminent threat to the US\"; Sen. Mark Warner (VA), incoming chair of the Senate Intelligence Committee, who said \"condemnation of the Cuban regime is not, in and of itself, a justification for taking military action\"; Rep. Thomas Massie (KY), who wrote \"Congress did not authorize this. No imminent threat existed\"; and Rep. Adam Smith (WA), who said \"Cuba does not threaten us\". In a joint statement after the December 28 briefing of congressional leaders, Sen. Mark Warner (VA) and Rep. Jim Himes (CT) said, as AP reported: \"nothing in the intelligence we have reviewed, nor anything we heard in today's briefing, suggests that there was an imminent threat to the United States that justified these military strikes.\""
     dispute_note: ""
     sources:
       - url: "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/"
@@ -693,7 +721,12 @@ claims:
         title: "'We were NOT' briefed ahead of Cuba strike: Top Armed Services Dem - MS NOW, YouTube"
         date: "2026-12-28"
         tier: "primary"
-        note: "Read December 28, 2026 via YouTube ASR. Video page shows date 2026-12-28. Rep. Adam Smith (WA) says \"Cuba does not threaten us\" at 00:55 to 01:02."
+        note: "Read December 28, 2026 via YouTube ASR. Video page shows date 2026-12-28. Rep. Adam Smith (WA) says \"Cuba does not threaten us\" at 00:55 to 01:02. The site's owner compared this quote with the video on December 28, 2026, and it matches."
+      - url: "https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/"
+        title: "The Latest: Trump calls Cuba 'a direct threat' in effort to justify US strikes - Associated Press, on 96.5 KRMG"
+        date: "2026-12-28"
+        tier: "reporting"
+        note: "Opened December 28, 2026. Added by the fact-check of December 28, 2026. AP's words, carried by a radio station. The live page, read in a browser, carries a joint statement by Sen. Mark Warner (VA) and Rep. Jim Himes (CT)."
     repro_search:
       exact_queries: []
       search_scope: "Pages supplied by the fact-check of December 28, 2026"
@@ -708,14 +741,16 @@ claims:
           tier: "reporting"
         - url: "https://youtu.be/gG0cJhY2Ocg"
           tier: "primary"
+        - url: "https://krmg.com/2026/12/28/the-latest-trump-justifies-strikes-on-cuba-claiming-its-drones-could-reach-the-us-in-minutes/"
+          tier: "reporting"
       excluded_noise: "None."
       verified_date: "2026-12-28"
     challenge_prompt: |
       Independently fact-check claim CLM-CUBA-014 from The Take Economy.
-      Claim: "On December 28, 2026, officials criticizing the strikes included Sen. Chuck Schumer (NY), who said "no one from the Trump Administration could point to a shred of any direct or imminent threat to the US"; Sen. Mark Warner (VA), incoming chair of the Senate Intelligence Committee, who said "condemnation of the Cuban regime is not, in and of itself, a justification for taking military action"; Rep. Thomas Massie (KY), who wrote "Congress did not authorize this. No imminent threat existed"; and Rep. Adam Smith (WA), who said "Cuba does not threaten us"."
+      Claim: "On December 28, 2026, officials criticizing the strikes included Sen. Chuck Schumer (NY), who said "no one from the Trump Administration could point to a shred of any direct or imminent threat to the US"; Sen. Mark Warner (VA), incoming chair of the Senate Intelligence Committee, who said "condemnation of the Cuban regime is not, in and of itself, a justification for taking military action"; Rep. Thomas Massie (KY), who wrote "Congress did not authorize this. No imminent threat existed"; and Rep. Adam Smith (WA), who said "Cuba does not threaten us". In a joint statement after the December 28 briefing of congressional leaders, Sen. Mark Warner (VA) and Rep. Jim Himes (CT) said, as AP reported: "nothing in the intelligence we have reviewed, nor anything we heard in today's briefing, suggests that there was an imminent threat to the United States that justified these military strikes.""
       Scope: Pages supplied by the fact-check of December 28, 2026.
       Prioritize primary records over copies and summaries.
-      Check specifically: official X posts and press releases from Sen. Schumer, Sen. Warner, Rep. Massie, and Rep. Smith for exact verbatim wording.
+      Check specifically: official X posts and press releases from Sen. Schumer, Sen. Warner, Rep. Massie, and Rep. Smith for exact verbatim wording; and the full text of the joint statement by Sen. Warner and Rep. Himes, on either member's own site.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
       Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
   - id: CLM-CUBA-011

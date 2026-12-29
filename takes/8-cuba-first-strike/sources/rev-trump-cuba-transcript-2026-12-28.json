@@ -44,10 +44,12 @@
   "assertions": [
     {
       "id": "A1",
-      "verbatim": "Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones",
-      "restated": "At 32:44, President Donald Trump describes Cuba's drone program.",
+      "verbatim": "Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn.",
+      "restated": "At 32:44, President Donald Trump describes Cuba's weapons program.",
       "keywords": [
         "aerial drones",
+        "missiles",
+        "underwater attack systems",
         "Mar-a-Lago"
       ]
     },
@@ -112,7 +114,7 @@
     },
     {
       "id": "A9",
-      "verbatim": "the ones made by Cuba were not very sophisticated, but very powerful",
+      "verbatim": "The ones made by Cuba were in fact less sophisticated, but they had some highly sophisticated weapons that would've done damage. And by the way, the ones made by Cuba were not very sophisticated, but very powerful.",
       "restated": "At 1:10:31, President Donald Trump speaks about weapons made by Cuba and weapons delivered there.",
       "keywords": [
         "made by Cuba",
@@ -126,6 +128,24 @@
       "keywords": [
         "proof",
         "missiles"
+      ]
+    },
+    {
+      "id": "A11",
+      "verbatim": "He spoke with them as recently as last night",
+      "restated": "At 37:19, President Donald Trump speaks about Secretary of State Marco Rubio and Cuba.",
+      "keywords": [
+        "Marco Rubio",
+        "Cuba"
+      ]
+    },
+    {
+      "id": "A12",
+      "verbatim": "No, we informed, Marco called everybody last night. Some were not there, some didn't pick up the phone, some did, but he did this during and before the attack.",
+      "restated": "At 1:03:25, President Donald Trump answers a reporter who asked about informing Congress.",
+      "keywords": [
+        "Congress",
+        "Marco Rubio"
       ]
     }
   ]

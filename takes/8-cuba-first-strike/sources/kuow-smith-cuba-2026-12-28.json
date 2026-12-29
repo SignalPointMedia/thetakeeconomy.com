@@ -1,0 +1,63 @@
+{
+  "record_version": "0.1",
+  "id": "kuow-smith-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Washington state Democrats in Congress condemn Trump on Cuba strikes - KUOW",
+    "author": [
+      {
+        "literal": "Paige Browning, Sally Ho"
+      }
+    ],
+    "container-title": "KUOW",
+    "URL": "https://www.kuow.org/topics/politics/2026-12-28/washington-state-democrats-in-congress-condemn-trump-on-cuba-strikes",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "KUOW",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.kuow.org/topics/politics/2026-12-28/washington-state-democrats-in-congress-condemn-trump-on-cuba-strikes"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "To the extent that Cuba threatens us, it's because Trump made us less safe, and open to that threat.",
+      "restated": "Quotes Rep. Adam Smith (WA) speaking to MS NOW.",
+      "keywords": [
+        "Adam Smith",
+        "MS NOW"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "A blockade is an act of war, and that's what Trump has done.",
+      "restated": "Quotes Rep. Adam Smith (WA) speaking to MS NOW.",
+      "keywords": [
+        "blockade"
+      ]
+    }
+  ]
+}

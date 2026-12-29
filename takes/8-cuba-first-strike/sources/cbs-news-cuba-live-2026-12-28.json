@@ -1,0 +1,63 @@
+{
+  "record_version": "0.1",
+  "id": "cbs-news-cuba-live-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cuba Live Updates: Trump claims \"new and deadly threat\" led to U.S. strikes - CBS News",
+    "author": [
+      {
+        "literal": "Caroline Linton, Kaia Hubbard, Emily Mae Czachor"
+      }
+    ],
+    "container-title": "CBS News",
+    "URL": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CBS News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Before Monday morning's strikes in Cuba, Rubio reached out to more than a dozen members of Congress from both chambers by phone or written message",
+      "restated": "Reports whom Secretary of State Marco Rubio contacted before the strikes, the chairmen and ranking members of the House Armed Services Committee among them.",
+      "keywords": [
+        "Marco Rubio",
+        "Congress"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Because of the early hour, some members were unavailable, a State Department spokesperson said.",
+      "restated": "Reports what a State Department spokesperson said about those calls and messages.",
+      "keywords": [
+        "State Department"
+      ]
+    }
+  ]
+}

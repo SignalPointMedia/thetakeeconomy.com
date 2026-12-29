@@ -23,6 +23,7 @@
         ]
       ]
     },
+    "note": "The site's owner compared A1 and A2 with the video on December 28, 2026: both quotes match, and the points on readiness and on briefing Congress are a fair account. A3 and A4 are worded as in YouTube's captions.",
     "accessed": {
       "date-parts": [
         [
@@ -58,6 +59,12 @@
         "start": 55,
         "end": 62,
         "label": "Rep. Adam Smith (WA) says Cuba does not threaten the United States"
+      },
+      {
+        "id": "C4",
+        "start": 102,
+        "end": 140,
+        "label": "Rep. Adam Smith (WA) on whether he was briefed, and on what is known of the drones"
       }
     ]
   },
@@ -80,6 +87,25 @@
       "keywords": [
         "readiness",
         "deterrence"
+      ]
+    },
+    {
+      "id": "A3",
+      "clip": "C4",
+      "verbatim": "No, we were not",
+      "restated": "Rep. Adam Smith (WA) answers a question about whether he was given a briefing ahead of time.",
+      "keywords": [
+        "briefing",
+        "Congress"
+      ]
+    },
+    {
+      "id": "A4",
+      "clip": "C4",
+      "verbatim": "We don't know that, we don't know how capable those drones were and that those drones could potentially threaten the United States.",
+      "restated": "Rep. Adam Smith (WA) on the argument that Cuba had drones.",
+      "keywords": [
+        "drones"
       ]
     }
   ]

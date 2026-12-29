@@ -44,11 +44,22 @@
   "assertions": [
     {
       "id": "A1",
-      "restated": "AP reports an account from Sen. Chris Coons (DE) of a call with Secretary of State Marco Rubio: that the U.S. had told Cuban officials that the drone capabilities were concerning and that there could be military action if Cuba did not shut down the program.",
+      "verbatim": "Rubio told Coons the U.S. government had told Cuban officials that the drone capabilities they had acquired were concerning and there could be military action if Cuba didn't shut down that program, Coons told The Associated Press.",
+      "restated": "AP reports an account from Sen. Chris Coons (DE) of a call with Secretary of State Marco Rubio.",
       "keywords": [
         "Chris Coons",
         "Marco Rubio",
         "military action"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "nothing in the intelligence we have reviewed, nor anything we heard in today's briefing, suggests that there was an imminent threat to the United States that justified these military strikes.",
+      "restated": "Quotes a joint statement by Sen. Mark Warner (VA) and Rep. Jim Himes (CT), made after a briefing with Secretary of State Marco Rubio.",
+      "keywords": [
+        "Mark Warner",
+        "Jim Himes",
+        "imminent threat"
       ]
     }
   ]
