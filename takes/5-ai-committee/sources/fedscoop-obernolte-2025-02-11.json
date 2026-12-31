@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "fedscoop-obernolte-2025-02-11",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "FedScoop report on Rep. Jay Obernolte and an AI committee",
+    "author": [
+      {
+        "literal": "FedScoop"
+      }
+    ],
+    "publisher": "FedScoop",
+    "URL": "https://fedscoop.com/jay-obernolte-codify-nairr-establish-ai-committee/",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          11
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "FedScoop",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "FedScoop",
+    "url": "https://fedscoop.com/jay-obernolte-codify-nairr-establish-ai-committee/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Rep. Obernolte is pushing Congress to form an AI select committee, and says a group of people should be focused on the task, whatever form it takes."
+    }
+  ]
+}

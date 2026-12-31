@@ -10,10 +10,10 @@
                   href: "https://www.youtube.com/watch?v=..." }
 */
 window.COVER = {
-  updated: "3 Dec 2026",
+  updated: "30 Dec 2026",
   dates: [
-    { date: "11 Dec 2026", label: "Funding deadline", href: "after-the-wave.html" },
     { date: "3 Jan 2027", label: "New Congress opens", href: "after-the-wave.html" },
+    { date: "19 Mar 2027", label: "Next funding deadline", href: "after-the-wave.html" },
     { date: "12 Apr 2027", label: "First 100 days end", href: "after-the-wave.html" }
   ],
   featuredTake: null

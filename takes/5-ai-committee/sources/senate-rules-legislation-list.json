@@ -1,0 +1,44 @@
+{
+  "record_version": "0.1",
+  "id": "senate-rules-legislation-list",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Senate Committee on Rules and Administration, Legislation",
+    "author": [
+      {
+        "literal": "Senate Committee on Rules and Administration"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.rules.senate.gov/hearings/legislation",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Senate Committee on Rules and Administration",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.rules.senate.gov/hearings/legislation"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "The committee lists the legislation referred to it, S. Res. 918 among it, with no later action shown for that resolution."
+    }
+  ]
+}

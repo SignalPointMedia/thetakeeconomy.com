@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "punchbowl-lieu-2026-12-15",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Punchbowl News on House AI plans for January",
+    "author": [
+      {
+        "literal": "Punchbowl News"
+      }
+    ],
+    "publisher": "Punchbowl News",
+    "URL": "https://punchbowl.news/article/tech/house-ai-january-plans/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Punchbowl News",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Punchbowl News",
+    "url": "https://punchbowl.news/article/tech/house-ai-january-plans/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Rep. Lieu previously supported a select panel on AI and has now \"backed away from the idea\"."
+    }
+  ]
+}

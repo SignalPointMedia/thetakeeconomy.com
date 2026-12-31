@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "washingtonsun-ai-caucus-2026-11-23",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "The House’s New AI Caucus Has Big Ambitions — And Divisions",
+    "author": [
+      {
+        "literal": "The Washington Sun"
+      }
+    ],
+    "publisher": "The Washington Sun",
+    "URL": "https://www.washingtonsun.com/technology/house-new-ai-caucus",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          23
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Washington Sun",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "The Washington Sun",
+    "url": "https://www.washingtonsun.com/technology/house-new-ai-caucus"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Rep. Moran would \"fully support an AI select committee\". Rep. Beyer joined the push for one and said \"We don't absolutely have to have a select committee\"."
+    }
+  ]
+}

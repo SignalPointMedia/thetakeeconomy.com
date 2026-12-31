@@ -1,0 +1,54 @@
+{
+  "record_version": "0.1",
+  "id": "commons-1900-poster",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "File:The Administration's Promises Have Been Kept.jpg",
+    "author": [
+      {
+        "literal": "Wikimedia Commons"
+      }
+    ],
+    "container-title": "Wikimedia Commons",
+    "URL": "https://commons.wikimedia.org/wiki/File:The_Administration%27s_Promises_Have_Been_Kept.jpg",
+    "issued": {
+      "date-parts": [
+        [
+          1900
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "The date given is the poster's, not the page's."
+  },
+  "deliverer": {
+    "name": "Wikimedia Commons",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Administration%27s_Promises_Have_Been_Kept.jpg"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.",
+      "restated": "Gives the poster's date as 1900, its author as unknown, and its copyright status in the United States.",
+      "keywords": [
+        "poster",
+        "public domain"
+      ]
+    }
+  ]
+}

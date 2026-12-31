@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "grabien-trump-iranian-drones-2026-07-13",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Trump Says the U.S. Will Not Allow Any Iranian Drones in Cuba - Grabien",
+    "author": [
+      {
+        "literal": "Grabien"
+      }
+    ],
+    "container-title": "Grabien",
+    "URL": "https://grabien.com/story?id=599554",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Grabien",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://grabien.com/story?id=599554"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Well, if they do have that, and they might very well have that, we'll take care of it.",
+      "restated": "Prints President Donald Trump's words under a C-SPAN clip.",
+      "keywords": [
+        "Donald Trump",
+        "Iranian drones"
+      ]
+    }
+  ]
+}

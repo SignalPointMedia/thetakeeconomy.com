@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "wsj-tovima-cuba-warning-shot-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "How Trump Landed on Cuba Warning Shot After 12-Month Pressure Campaign - The Wall Street Journal, on To Vima",
+    "author": [
+      {
+        "literal": "Vera Bergengruen, Alex Leary, Philip Wegmann and Alexander Ward, The Wall Street Journal"
+      }
+    ],
+    "container-title": "To Vima",
+    "URL": "https://www.tovima.com/wsj/how-trump-landed-on-cuba-warning-shot-after-12-month-pressure-campaign",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Wall Street Journal, on To Vima",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.tovima.com/wsj/how-trump-landed-on-cuba-warning-shot-after-12-month-pressure-campaign"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "A senior White House official said the administration began warning Cuban leaders against expanding their weapons program in the spring",
+      "restated": "Reports what an unnamed White House official said after the strike.",
+      "keywords": [
+        "White House",
+        "warning",
+        "weapons program"
+      ]
+    }
+  ]
+}

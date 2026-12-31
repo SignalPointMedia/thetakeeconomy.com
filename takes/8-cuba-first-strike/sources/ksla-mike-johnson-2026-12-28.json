@@ -50,6 +50,24 @@
         "Mike Johnson",
         "imminent threat"
       ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "President Trump explained in his press conference this morning that last night's action was a one-time strike to eliminate the imminent threat of an attack drone manufacturing facility in Cuba, just 90 miles from the U.S.",
+      "restated": "Prints the full first paragraph of Speaker Mike Johnson's statement.",
+      "keywords": [
+        "Mike Johnson",
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "I was informed about the strike by Secretary of State Rubio shortly before it began early this morning.",
+      "restated": "Prints the Speaker's second paragraph.",
+      "keywords": [
+        "Mike Johnson",
+        "Marco Rubio"
+      ]
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "just-the-news-letter-to-congress-2026-12-30",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Trump lawfully notifies Congress of precision strike on Cuba under War Powers Resolution - Just the News",
+    "author": [
+      {
+        "literal": "Virginia Grace McKinnon, Just the News"
+      }
+    ],
+    "container-title": "Just the News",
+    "URL": "https://justthenews.com/politics-policy/all-things-trump/trump-lawfully-notifies-congress-precision-strike-cuba-under-war",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Just the News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://justthenews.com/politics-policy/all-things-trump/trump-lawfully-notifies-congress-precision-strike-cuba-under-war"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "I acted pursuant to my constitutional authority as Commander in Chief and as Chief Executive to conduct United States foreign relations.",
+      "restated": "Quotes President Donald Trump's letter to Congress on the Cuba strikes.",
+      "keywords": [
+        "letter to Congress",
+        "Commander in Chief"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "in response to threats presented by the Government of Cuba's unmanned weapons systems",
+      "restated": "Quotes the same letter.",
+      "keywords": [
+        "letter to Congress",
+        "drones"
+      ]
+    }
+  ]
+}

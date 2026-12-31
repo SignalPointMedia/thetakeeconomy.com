@@ -1,0 +1,92 @@
+{
+  "record_version": "0.1",
+  "id": "just-the-news-gorka-cuba-drones-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cuba got drones, training from Iran and other U.S. adversaries, Trump adviser confirms - Just the News",
+    "author": [
+      {
+        "literal": "John Solomon, Just the News"
+      }
+    ],
+    "container-title": "Just the News",
+    "URL": "https://justthenews.com/government/security/cuba-got-drones-training-iran-and-other-us-adversaries-trump-adviser-confirms",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Just the News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://justthenews.com/government/security/cuba-got-drones-training-iran-and-other-us-adversaries-trump-adviser-confirms"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "You can go on and find the information about the Iranian military assistance, the training that was provided to the Cubans to use these drones,",
+      "restated": "Quotes White House adviser Seb Gorka.",
+      "keywords": [
+        "Seb Gorka",
+        "Iran"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "it is the duty of the intelligence community to provide the actionable intelligence that talks of an imminent threat, he was absolutely right.",
+      "restated": "Quotes Seb Gorka speaking of Jay Clayton, the director of national intelligence.",
+      "keywords": [
+        "Seb Gorka",
+        "Jay Clayton",
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "They are flown towards a target and detonated",
+      "restated": "Quotes Seb Gorka on the drones.",
+      "keywords": [
+        "Seb Gorka",
+        "drones"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "They are 90 miles from the coast of the United States. That is the target.",
+      "restated": "Quotes Seb Gorka on the drones.",
+      "keywords": [
+        "Seb Gorka",
+        "target"
+      ]
+    },
+    {
+      "id": "A5",
+      "verbatim": "DJI Chinese drones",
+      "restated": "Quotes Seb Gorka naming a maker of drones.",
+      "keywords": [
+        "Seb Gorka",
+        "DJI"
+      ]
+    }
+  ]
+}

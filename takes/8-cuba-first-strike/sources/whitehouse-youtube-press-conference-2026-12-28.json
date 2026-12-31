@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "whitehouse-youtube-press-conference-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "motion_picture",
+    "title": "President Trump Hosts a Press Conference, Dec. 28, 2026",
+    "author": [
+      {
+        "literal": "The White House"
+      }
+    ],
+    "container-title": "The White House, YouTube",
+    "URL": "https://www.youtube.com/watch?v=hi01ITCt71A",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Words from YouTube's captions, read December 29, 2026. Colin Mattis listened to 55:56 to 57:26 on December 29, 2026."
+  },
+  "deliverer": {
+    "name": "The White House",
+    "kind": "channel"
+  },
+  "appearance": {
+    "format": "video",
+    "url": "https://www.youtube.com/watch?v=hi01ITCt71A"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Mr. President, did you assess ahead of this attack that Cuba was preparing to use these drones on the United States?",
+      "restated": "A reporter's question to President Donald Trump on December 28, 2026, as YouTube's captions show it at 55:56.",
+      "keywords": [
+        "news conference",
+        "drones"
+      ]
+    }
+  ]
+}

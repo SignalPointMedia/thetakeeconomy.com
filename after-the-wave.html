@@ -6,7 +6,7 @@
 <title>After the wave · Magazine 01 · The Take Economy</title>
 <meta name="description" content="Are the Democratic Party's leaders in Congress doing what they told voters they would? A draft magazine: the yardstick, the tests and the record, with sources.">
 <link rel="canonical" href="https://thetakeeconomy.com/after-the-wave.html">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&amp;display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0}
 a{color:#14110F}a:hover{color:#7A5A0E}
@@ -31,6 +31,24 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 @media (max-width:719px){
 .cover{padding:22px 34px 22px 22px}
 }
+/* "Replace this image": only on pictures made with AI. It takes no space of its own, so nothing on a page moves. */
+.rti{box-sizing:border-box;font-family:'IBM Plex Mono','Jost',ui-monospace,monospace;font-size:11px;line-height:14px;font-weight:500;letter-spacing:.04em;text-transform:none;text-decoration:none;white-space:nowrap;background:#14110F;color:#F6F1E7!important;border:1px solid #F6F1E7}
+.rti:hover{background:#F6F1E7;color:#14110F!important}
+.rti:focus-visible{outline:2px solid #E2B552;outline-offset:2px}
+/* a cover: in the empty margin beside the ruler */
+.cover>.rti{position:absolute;right:20px;bottom:14px;writing-mode:vertical-rl;padding:10px 9px}
+@media (max-width:719px){.cover>.rti{right:0;border-right:0}}
+/* a framed picture: in its corner */
+.tte-plate{position:relative}
+.tte-plate>.rti{position:absolute;right:0;bottom:0;padding:8px 10px;border-width:1px 0 0 1px}
+/* an ordinary page: under the picture */
+.fig-rti{display:inline-block;padding:14px 16px;margin-top:10px}
+/* The yellow tab ("Open the Dossier", "The yardstick") hangs from the top of the cover, so it stays clear of the button at the bottom at any size. */
+.cover>.tab,.cover>a[href="#p-promises"]{top:0!important;transform:none!important}
+/* a very low window: both get shorter */
+@media (max-height:400px){.cover>.tab,.cover>a[href="#p-promises"]{padding:8px 10px!important}.cover>.rti{bottom:0;padding:4px 9px}}
+/* a phone on its side: the cover grows with its words there, so it is kept tall enough for both */
+@media (max-width:1239px){.shell:not(.held) .cover:has(>.rti){min-height:max(92vh,380px)}}
 </style>
 </head>
 <body>
@@ -59,12 +77,13 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <div style="max-width: 640px; border-top: 1px solid rgba(246,241,231,.35); padding-top: 10px; display: flex; flex-direction: column; gap: 8px">
 <div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #D9D2C4">The dates this magazine turns on</div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
-<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">11 DEC 2026</div><div style="font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.15; font-weight: 600">Funding deadline</div></div>
 <div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">3 JAN 2027</div><div style="font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.15; font-weight: 600">New Congress opens</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">19 MAR 2027</div><div style="font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.15; font-weight: 600">Next funding deadline</div></div>
 <div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; color: #E2B552">12 APR 2027</div><div style="font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.15; font-weight: 600">First 100 days end</div></div>
 </div>
 </div>
 </div>
+<a class="rti" href="replace-this-image/#after-the-wave">Replace this image</a>
 </aside>
 
 <main class="reader" style="flex: 0 0 816px; min-width: 0; height: 100%; display: flex; flex-direction: column; background: #FFFFFF">
@@ -72,7 +91,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <span style="align-self: stretch; display: flex; align-items: center; background: #E2B552; color: #14110F; font-weight: 500; padding: 0 12px">New in this magazine</span>
 <span>Yardstick drafted 2 Dec</span>
 <span aria-hidden="true" style="color: #7A5A0E">/</span>
-<span>Next test: 11 Dec</span>
+<span>Test 4: 11 Dec, not yet recorded</span>
 <span aria-hidden="true" style="color: #7A5A0E">/</span>
 <span>No takes yet</span>
 <a href="#p-contents" style="margin-left: auto; align-self: stretch; display: flex; align-items: center; padding: 0 16px; background: #14110F; color: #F6F1E7; font-weight: 500; text-decoration: none">Contents</a>
@@ -87,79 +106,70 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 
 <div style="flex: 2 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <h1 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: clamp(56px, 11vw, 92px); line-height: 0.9; font-weight: 600; letter-spacing: -0.03em">Contents</h1>
-<p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.3; color: #2B2621">Five parts, in the same order in every magazine.</p>
+<p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.3; color: #2B2621">Each question in this magazine, page by page.</p>
 
 <nav aria-label="Contents" style="flex: 1 1 auto; margin-top: 6px; display: flex; flex-direction: column; border-bottom: 1.5px solid #14110F">
 
-<div style="flex: 1 1 auto; padding: 12px 0 8px; border-top: 1.5px solid #14110F; display: flex; flex-direction: column; gap: 2px">
-<a href="#p-question"style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0 12px; align-items: start; color: #14110F; text-decoration: none">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 54px; line-height: 0.9; font-weight: 600; color: #7A5A0E">2</span>
+<div style="flex: 1 1 auto; padding: 12px 0 8px; border-top: 1.5px solid #14110F; display: flex; flex-direction: column; gap: 8px">
+<a href="#p-question" style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0 12px; align-items: start; color: #14110F; text-decoration: none">
+<span style="font-family: 'Newsreader', Georgia, serif; font-size: 54px; line-height: 0.9; font-weight: 600; color: #7A5A0E">1</span>
 <span style="display: flex; flex-direction: column; gap: 3px">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.1; font-weight: 600">The yardstick</span>
-<span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3; color: #2B2621">What were they supposed to do?</span>
+<span style="font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.1; font-weight: 600">After the wave</span>
+<span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3; color: #2B2621">Are the party's leaders doing what they told voters they would?</span>
 </span>
 </a>
-<div style="margin-left: 84px; display: flex; flex-direction: column">
-<a href="#p-question"style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
+<div style="margin-left: 84px; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; gap: 6px">
+<div style="border-top: 1px solid #D9D2C4; padding-top: 9px; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px"><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #7A5A0E">The yardstick</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #2B2621">What were they supposed to do?</span></div>
+<a href="#p-question" style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
 <span>Who is measured, and the duties of the job</span>
 <span aria-hidden="true" style="flex: 1 1 auto; min-width: 12px; border-bottom: 1px dotted #5B554C"></span>
 <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; color: #14110F">2</span>
 </a>
-<a href="#p-promises"style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
+<a href="#p-promises" style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
 <span>Eight promises with a date</span>
 <span aria-hidden="true" style="flex: 1 1 auto; min-width: 12px; border-bottom: 1px dotted #5B554C"></span>
 <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; color: #14110F">3</span>
 </a>
-<a href="#p-more"style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
+<a href="#p-more" style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
 <span>Seven more, and what they would not promise</span>
 <span aria-hidden="true" style="flex: 1 1 auto; min-width: 12px; border-bottom: 1px dotted #5B554C"></span>
 <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; color: #14110F">4</span>
 </a>
 </div>
-</div>
-
-<div style="flex: 1 1 auto; padding: 12px 0; border-top: 1.5px solid #14110F; display: flex; flex-direction: column; gap: 4px">
-<a href="#p-tests"style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0 12px; align-items: start; color: #14110F; text-decoration: none">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 54px; line-height: 0.9; font-weight: 600; color: #7A5A0E">5</span>
-<span style="display: flex; flex-direction: column; gap: 3px">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.1; font-weight: 600">The tests</span>
-<span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3; color: #2B2621">When did it matter?</span>
-</span>
+<div style="border-top: 1px solid #D9D2C4; padding-top: 9px; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px"><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #7A5A0E">The tests</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #2B2621">When did it matter?</span></div>
+<a href="#p-tests" style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
+<span>Four dated events. One is not yet recorded.</span>
+<span aria-hidden="true" style="flex: 1 1 auto; min-width: 12px; border-bottom: 1px dotted #5B554C"></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; color: #14110F">5</span>
 </a>
-<div style="margin-left: 84px; font-size: 13.5px; line-height: 1.4; color: #3F3A33">Four dated events. One is still ahead.</div>
 </div>
-
-<div style="flex: 1 1 auto; padding: 12px 0; border-top: 1.5px solid #14110F; display: flex; flex-direction: column; gap: 4px">
-<a href="#p-testone"style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0 12px; align-items: start; color: #14110F; text-decoration: none">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 54px; line-height: 0.9; font-weight: 600; color: #7A5A0E">6</span>
-<span style="display: flex; flex-direction: column; gap: 3px">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.1; font-weight: 600">The record</span>
-<span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3; color: #2B2621">What did they do?</span>
-</span>
+<div style="border-top: 1px solid #D9D2C4; padding-top: 9px; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px"><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #7A5A0E">The record</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #2B2621">What did they do?</span></div>
+<a href="#p-testone" style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
+<span>Test 1: the vote on impeaching the Defense Secretary.</span>
+<span aria-hidden="true" style="flex: 1 1 auto; min-width: 12px; border-bottom: 1px dotted #5B554C"></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; color: #14110F">6</span>
 </a>
-<div style="margin-left: 84px; font-size: 13.5px; line-height: 1.4; color: #3F3A33">Test 1: the vote on impeaching the Defense Secretary.</div>
 </div>
-
-<div style="flex: 1 1 auto; padding: 12px 0; border-top: 1.5px solid #14110F; display: flex; flex-direction: column; gap: 4px">
-<a href="#p-takes"style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0 12px; align-items: start; color: #14110F; text-decoration: none">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 54px; line-height: 0.9; font-weight: 600; color: #7A5A0E">7</span>
-<span style="display: flex; flex-direction: column; gap: 3px">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.1; font-weight: 600">The takes</span>
-<span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3; color: #2B2621">What are people being told?</span>
-</span>
+<div style="border-top: 1px solid #D9D2C4; padding-top: 9px; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px"><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #7A5A0E">The takes</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #2B2621">What are people being told?</span></div>
+<a href="#p-takes" style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
+<span>Three piles: pushing it, pushing back, changing the subject.</span>
+<span aria-hidden="true" style="flex: 1 1 auto; min-width: 12px; border-bottom: 1px dotted #5B554C"></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; color: #14110F">7</span>
 </a>
-<div style="margin-left: 84px; font-size: 13.5px; line-height: 1.4; color: #3F3A33">Three piles: pushing it, pushing back, changing the subject.</div>
 </div>
-
-<div style="flex: 1 1 auto; padding: 12px 0; border-top: 1.5px solid #14110F; display: flex; flex-direction: column; gap: 4px">
-<a href="#p-takes"style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0 12px; align-items: start; color: #14110F; text-decoration: none">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 54px; line-height: 0.9; font-weight: 600; color: #7A5A0E">7</span>
-<span style="display: flex; flex-direction: column; gap: 3px">
-<span style="font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.1; font-weight: 600">The talk</span>
-<span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3; color: #2B2621">What do we make of it?</span>
-</span>
+<div style="border-top: 1px solid #D9D2C4; padding-top: 9px; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px"><span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #7A5A0E">The talk</span><span style="font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.3; color: #2B2621">What do we make of it?</span></div>
+<a href="#p-takes" style="display: flex; align-items: baseline; gap: 6px; padding: 6px 0; color: #3F3A33; text-decoration: none; font-size: 13.5px; line-height: 1.4">
+<span>Members talk it through, kindly and with sources.</span>
+<span aria-hidden="true" style="flex: 1 1 auto; min-width: 12px; border-bottom: 1px dotted #5B554C"></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; color: #14110F">7</span>
 </a>
-<div style="margin-left: 84px; font-size: 13.5px; line-height: 1.4; color: #3F3A33">Members talk it through, kindly and with sources.</div>
+</div>
+</div>
 </div>
 
 </nav>
@@ -180,7 +190,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 </div>
 <div style="display: flex; flex-direction: column; gap: 2px">
 <dt style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #5B554C">Tests</dt>
-<dd style="margin: 0; font-size: 14px; line-height: 1.35; font-weight: 600">4, one still ahead</dd>
+<dd style="margin: 0; font-size: 14px; line-height: 1.35; font-weight: 600">4, one not yet recorded</dd>
 </div>
 <div style="display: flex; flex-direction: column; gap: 2px">
 <dt style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #5B554C">Promises</dt>
@@ -569,14 +579,14 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 
 <div style="box-sizing: border-box; border: 1.5px dashed #14110F; background: #FFFFFF; padding: 12px 13px 13px; display: flex; flex-direction: column; gap: 9px">
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 6px">
-<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #7A5A0E">Test 4 · still ahead</span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #7A5A0E">Test 4 · not yet recorded</span>
 <span style="background: #FFFFFF; color: #14110F; border: 1px solid #14110F; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 7px">11 Dec 2026</span>
 </div>
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-size: 21px; line-height: 1.15; font-weight: 600">The funding deadline and the war in Iran</h2>
-<p style="margin: 0; font-size: 13.5px; line-height: 1.42">Government funding runs out. Some Democrats want any funding bill to bar money for the war.</p>
+<p style="margin: 0; font-size: 13.5px; line-height: 1.42">Government funding was due to run out. Some Democrats wanted any funding bill to bar money for the war.</p>
 <div style="margin-top: auto; border-top: 1px solid #D9D2C4; padding-top: 8px; display: flex; flex-direction: column; gap: 3px">
 <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5A0E">The yardstick can check</span>
-<span style="font-size: 12.5px; line-height: 1.4; color: #3F3A33">What the bill says about Iran, and how each leader votes.</span>
+<span style="font-size: 12.5px; line-height: 1.4; color: #3F3A33">What the bill says about Iran, and how each leader voted.</span>
 </div>
 <div style="min-height: 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1px dashed #5B554C; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #5B554C; padding: 0 8px">Pages still to draw</div>
 </div>
@@ -806,13 +816,17 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; color: #7A5A0E">2 DEC</span>
 <span style="font-size: 13px; line-height: 1.4">The yardstick drafted: duties from the rule books, 15 promises in the leaders' own words.</span>
 </div>
+<div style="border-top: 1px solid #D9D2C4; padding: 7px 0 8px; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 0 10px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; color: #7A5A0E">30 DEC</span>
+<span style="font-size: 13px; line-height: 1.4">Dates that had passed brought up to date. The next funding deadline is 19 March 2027.</span>
+</div>
 </div>
 
 <div style="box-sizing: border-box; border: 1.5px solid #14110F; background: #FFFFFF; padding: 12px 14px 8px; display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #5B554C">What is next</span>
 <div style="border-top: 1px solid #D9D2C4; padding: 7px 0 8px; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 0 10px">
-<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; color: #7A5A0E">11 DEC</span>
-<span style="font-size: 13px; line-height: 1.4">Test 4: the funding deadline, and whether a funding bill bars money for the war in Iran.</span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; color: #7A5A0E">NEXT</span>
+<span style="font-size: 13px; line-height: 1.4">Record Test 4: the 11 December funding deadline, and whether the funding bill barred money for the war in Iran.</span>
 </div>
 <div style="border-top: 1px solid #D9D2C4; padding: 7px 0 8px; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 0 10px">
 <span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; color: #7A5A0E">3 JAN</span>

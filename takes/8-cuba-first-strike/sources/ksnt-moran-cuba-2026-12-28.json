@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "ksnt-moran-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "motion_picture",
+    "title": "Kansas lawmakers weigh in on U.S. strike against Cuba",
+    "author": [
+      {
+        "literal": "KSNT News"
+      }
+    ],
+    "container-title": "KSNT News, YouTube",
+    "URL": "https://www.youtube.com/watch?v=OK0xqVE5Gac",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "KSNT News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "video",
+    "url": "https://www.youtube.com/watch?v=OK0xqVE5Gac"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "it’s important for the president, for the administration to present to Congress the evidence of an imminent threat",
+      "restated": "Sen. Jerry Moran (KS) speaks to a reporter in Topeka on December 28, 2026.",
+      "keywords": [
+        "Jerry Moran",
+        "evidence"
+      ]
+    }
+  ]
+}

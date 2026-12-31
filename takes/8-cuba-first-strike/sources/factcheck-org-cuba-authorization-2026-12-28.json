@@ -1,0 +1,82 @@
+{
+  "record_version": "0.1",
+  "id": "factcheck-org-cuba-authorization-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba? - FactCheck.org",
+    "author": [
+      {
+        "literal": "Lori Robertson, FactCheck.org"
+      }
+    ],
+    "container-title": "FactCheck.org",
+    "URL": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "FactCheck.org",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "But in practice, several presidents have unilaterally ordered military action in other countries.",
+      "restated": "Says this after noting that experts say an originalist reading of the Constitution requires approval by Congress.",
+      "keywords": [
+        "Congress",
+        "authorization"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "why no AUMF [Authorization for Use of Military Force] or declaration of war was sought from Congress.",
+      "restated": "Quotes Sen. Mike Lee (UT) on what the senator wanted to be briefed on.",
+      "keywords": [
+        "Mike Lee",
+        "AUMF"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "long been the position",
+      "restated": "Law scholar Peter Shane describes the view of the Justice Department's Office of Legal Counsel.",
+      "keywords": [
+        "Office of Legal Counsel",
+        "Peter Shane"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "that history has ratified unilateral presidential deployments of military force",
+      "restated": "Law scholar Peter Shane gives the office's view, with two limits.",
+      "keywords": [
+        "Office of Legal Counsel",
+        "military force"
+      ]
+    }
+  ]
+}

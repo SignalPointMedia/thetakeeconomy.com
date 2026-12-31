@@ -1,0 +1,63 @@
+{
+  "record_version": "0.1",
+  "id": "mediaite-yahoo-waltz-cnn-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "'I Can't Believe That I'm Debating You!' Mike Waltz and Dana Bash Throw Down on Cuba Strikes After Fiery UN Hearing - Mediaite, on Yahoo News",
+    "author": [
+      {
+        "literal": "Zachary Leeman, Mediaite"
+      }
+    ],
+    "container-title": "Mediaite, on Yahoo News",
+    "URL": "https://www.yahoo.com/news/politics/articles/t-believe-m-debating-mike-221810532.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Mediaite, on Yahoo News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.yahoo.com/news/politics/articles/t-believe-m-debating-mike-221810532.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "multiple warnings",
+      "restated": "Quotes Mike Waltz on warnings to Cuba about its drone program, one of them from CIA Director John Ratcliffe in May.",
+      "keywords": [
+        "Mike Waltz",
+        "John Ratcliffe"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "wait until we have a drone flying into a ship or a nuclear power plant in South Florida.",
+      "restated": "Quotes Mike Waltz on what the President was not going to do.",
+      "keywords": [
+        "Mike Waltz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "axios-house-letter-2026-12-15",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Scoop: House Dems lobby Jeffries for AI select committee",
+    "author": [
+      {
+        "literal": "Axios"
+      }
+    ],
+    "publisher": "Axios",
+    "URL": "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Axios",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Axios",
+    "url": "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "House members were circulating a draft letter urging Rep. Jeffries to support a joint select committee on AI. Rep. Ruiz said a select committee would not \"have the authority to put bills together\"."
+    }
+  ]
+}

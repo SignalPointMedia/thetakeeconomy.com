@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "tnnd-ai-committee-2026-12-16",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Congress split on whether it should have a bipartisan AI committee",
+    "author": [
+      {
+        "literal": "The National News Desk"
+      }
+    ],
+    "publisher": "WJLA",
+    "URL": "https://wjla.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The National News Desk",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "WJLA",
+    "url": "https://wjla.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Members of Congress are split on a bipartisan AI committee. Sen. Schatz calls the method \"inside baseball\", and Rep. Lieu says AI safety work will largely be done in Energy and Commerce."
+    }
+  ]
+}

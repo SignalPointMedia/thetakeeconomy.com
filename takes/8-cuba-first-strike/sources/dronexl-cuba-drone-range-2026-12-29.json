@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "dronexl-cuba-drone-range-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Cuba's Hobby Drone Can Reach U.S., Luckey Says. Most Estimates Say No",
+    "author": [
+      {
+        "literal": "Haye Kesteloo, DroneXL"
+      }
+    ],
+    "container-title": "DroneXL",
+    "URL": "https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "DroneXL",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "a former U.S. Army soldier who runs the drone company Powerus",
+      "restated": "Describes Brett Velicovich and names the company.",
+      "keywords": [
+        "Brett Velicovich",
+        "Powerus"
+      ]
+    }
+  ]
+}

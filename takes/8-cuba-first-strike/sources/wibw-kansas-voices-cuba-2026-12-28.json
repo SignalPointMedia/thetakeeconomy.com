@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "wibw-kansas-voices-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Kansas voices question justification for U.S. attack on Cuba - WIBW (by Callie Holthaus)",
+    "author": [
+      {
+        "literal": "Callie Holthaus, WIBW"
+      }
+    ],
+    "container-title": "WIBW",
+    "URL": "https://www.wibw.com/2026/12/29/kansas-voices-question-justification-us-attack-cuba/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "WIBW",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.wibw.com/2026/12/29/kansas-voices-question-justification-us-attack-cuba/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "it’s important for the president, for the administration to present to Congress the evidence of an imminent threat",
+      "restated": "Quotes Sen. Jerry Moran (KS), who spoke to reporters in Topeka on December 28, 2026.",
+      "keywords": [
+        "Jerry Moran",
+        "evidence"
+      ]
+    }
+  ]
+}

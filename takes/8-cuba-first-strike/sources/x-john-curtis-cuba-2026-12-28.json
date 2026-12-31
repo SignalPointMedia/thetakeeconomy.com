@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "x-john-curtis-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "post",
+    "title": "Post on X",
+    "author": [
+      {
+        "literal": "Senator John Curtis"
+      }
+    ],
+    "container-title": "X",
+    "URL": "https://x.com/SenJohnCurtis/status/2137584587454714243",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Senator John Curtis",
+    "kind": "elected"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://x.com/SenJohnCurtis/status/2137584587454714243"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "the Administration should explain what justified acting without congressional authorization—specifically, whether the threat was imminent.",
+      "restated": "Sen. John Curtis (UT) posts on X on December 28, 2026 asking the Administration for an explanation.",
+      "keywords": [
+        "John Curtis",
+        "imminent"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Reports of Cuba’s weapons development are a serious concern",
+      "restated": "Sen. John Curtis (UT) posts on X on December 28, 2026 about Cuba's weapons.",
+      "keywords": [
+        "John Curtis",
+        "weapons"
+      ]
+    }
+  ]
+}

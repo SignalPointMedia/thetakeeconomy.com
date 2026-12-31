@@ -1,0 +1,44 @@
+{
+  "record_version": "0.1",
+  "id": "gpo-house-practice-118-committees",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "report",
+    "title": "House Practice, chapter 11, Committees",
+    "author": [
+      {
+        "literal": "U.S. House of Representatives"
+      }
+    ],
+    "publisher": "U.S. Government Publishing Office",
+    "URL": "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-118/pdf/GPO-HPRACTICE-118-12.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Government Publishing Office",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "U.S. Government Publishing Office",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-118/pdf/GPO-HPRACTICE-118-12.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Standing committees receive bills within their jurisdiction. Select committees may or may not have legislative jurisdiction. Most of the select committees created to study matters with a view toward legislative action lacked authority to report legislation, and several were empowered to report it directly to the House."
+    }
+  ]
+}

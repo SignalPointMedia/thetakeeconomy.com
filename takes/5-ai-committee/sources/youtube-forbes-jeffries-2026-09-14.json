@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "youtube-forbes-jeffries-2026-09-14",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "motion_picture",
+    "title": "Rep. Hakeem Jeffries, posted by Forbes",
+    "author": [
+      {
+        "literal": "Forbes"
+      }
+    ],
+    "container-title": "Forbes",
+    "publisher": "YouTube",
+    "URL": "https://www.youtube.com/watch?v=eAiQf0tjjME",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Forbes",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "video",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eAiQf0tjjME",
+    "clips": [
+      {
+        "id": "C1",
+        "start": 30,
+        "end": 64,
+        "label": "Rep. Jeffries on supporting a select committee"
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "clip": "C1",
+      "restated": "Rep. Jeffries on supporting a select committee, in the speaker’s own words.",
+      "verbatim": "We’re focused on the substance, not the process"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "hickenlooper-release-2026-12-10",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Hickenlooper Welcomes AI Select Committee Vote",
+    "author": [
+      {
+        "literal": "Office of U.S. Senator John Hickenlooper"
+      }
+    ],
+    "publisher": "senate.gov",
+    "URL": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-welcomes-ai-select-committee-vote/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senator John Hickenlooper (CO)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "senate.gov",
+    "url": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-welcomes-ai-select-committee-vote/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Sen. Hickenlooper welcomes the caucus vote and says \"creating a select committee on AI is an important step toward catching up\"."
+    }
+  ]
+}

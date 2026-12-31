@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "washingtonsun-warren-2026-12-15",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Democrats Fight Internal War Over Regulating Artificial Intelligence",
+    "author": [
+      {
+        "literal": "The Washington Sun"
+      }
+    ],
+    "publisher": "The Washington Sun",
+    "URL": "https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Washington Sun",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "The Washington Sun",
+    "url": "https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Sen. Warren has not taken a position on a separate AI panel, and says the Banking Committee is already in the middle of an AI investigation."
+    }
+  ]
+}

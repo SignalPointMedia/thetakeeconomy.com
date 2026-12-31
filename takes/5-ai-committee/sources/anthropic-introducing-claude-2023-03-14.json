@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "anthropic-introducing-claude-2023-03-14",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Introducing Claude",
+    "author": [
+      {
+        "literal": "Anthropic"
+      }
+    ],
+    "publisher": "anthropic.com",
+    "URL": "https://www.anthropic.com/news/introducing-claude",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Anthropic",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "anthropic.com",
+    "url": "https://www.anthropic.com/news/introducing-claude"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Anthropic introduces Claude as its own AI assistant."
+    }
+  ]
+}

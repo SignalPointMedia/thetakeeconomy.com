@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "x-marco-rubio-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "post",
+    "title": "Post on X",
+    "author": [
+      {
+        "literal": "Secretary of State Marco Rubio"
+      }
+    ],
+    "container-title": "X",
+    "URL": "https://x.com/marcorubio/status/2137451940061626628",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Secretary of State Marco Rubio",
+    "kind": "channel"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://x.com/marcorubio/status/2137451940061626628"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Tonight the President ordered a targeted and successful strike on the dangerous drone program developed by the regime in Cuba which was a threat to the national security of the United States.",
+      "restated": "Secretary of State Marco Rubio posts this with four pictures.",
+      "keywords": [
+        "Marco Rubio",
+        "drones",
+        "pictures"
+      ]
+    }
+  ]
+}

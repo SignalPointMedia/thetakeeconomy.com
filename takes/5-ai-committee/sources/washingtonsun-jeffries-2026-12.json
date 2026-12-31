@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "washingtonsun-jeffries-2026-12",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Senate Democrats’ AI Proposal Lands With a Thud",
+    "author": [
+      {
+        "literal": "The Washington Sun"
+      }
+    ],
+    "publisher": "The Washington Sun",
+    "URL": "https://www.washingtonsun.com/congress/senate-democrats-ai-proposal-lands-with-a-thud",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Washington Sun",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "The Washington Sun",
+    "url": "https://www.washingtonsun.com/congress/senate-democrats-ai-proposal-lands-with-a-thud"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Asked about the Senate plan, Rep. Jeffries said \"we'll have a conversation amongst ourselves about the best path forward\"."
+    }
+  ]
+}

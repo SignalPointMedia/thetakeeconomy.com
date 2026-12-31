@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "nextgov-foster-lieu-2026-09-09",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Democrats mull creating a select AI committee if they win the House",
+    "author": [
+      {
+        "literal": "Alexandra Kelley"
+      }
+    ],
+    "publisher": "Nextgov/FCW",
+    "URL": "https://www.nextgov.com/artificial-intelligence/2026/09/democrats-mull-creating-select-ai-committee-if-they-win-house/415885/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          9
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Nextgov/FCW",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Nextgov/FCW",
+    "url": "https://www.nextgov.com/artificial-intelligence/2026/09/democrats-mull-creating-select-ai-committee-if-they-win-house/415885/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Reps. Foster and Lieu \"are advocating for the new select committee\" and met with Rep. Jeffries to discuss it."
+    }
+  ]
+}

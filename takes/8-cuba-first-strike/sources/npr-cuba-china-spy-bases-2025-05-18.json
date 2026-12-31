@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "npr-cuba-china-spy-bases-2025-05-18",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cuba's deputy foreign minister denies claims China is building spy bases in the country - NPR",
+    "author": [
+      {
+        "literal": "Eyder Peralta, Ayesha Rascoe, NPR"
+      }
+    ],
+    "container-title": "NPR",
+    "URL": "https://www.npr.org/2025/05/18/nx-s1-5395989/cubas-deputy-foreign-minister-denies-claims-china-is-building-spy-bases-in-the-country",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "NPR",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.npr.org/2025/05/18/nx-s1-5395989/cubas-deputy-foreign-minister-denies-claims-china-is-building-spy-bases-in-the-country"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "It is not. And there is no foreign military base in Cuba, with the exception of the Guantanamo U.S. military base",
+      "restated": "Quotes Deputy Foreign Minister Carlos Fernández de Cossío, asked if China is building spy bases in Cuba.",
+      "keywords": [
+        "Carlos Fernández de Cossío",
+        "China"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "There are many antennas in Cuba, which have diverse technology.",
+      "restated": "Quotes Deputy Foreign Minister Carlos Fernández de Cossío.",
+      "keywords": [
+        "antennas",
+        "Cuba"
+      ]
+    }
+  ]
+}

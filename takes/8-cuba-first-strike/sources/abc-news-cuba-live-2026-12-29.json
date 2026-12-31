@@ -1,0 +1,110 @@
+{
+  "record_version": "0.1",
+  "id": "abc-news-cuba-live-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cuba live updates: Trump says Rubio has delivered the U.S. 'terms' to Cuba - ABC News",
+    "author": [
+      {
+        "literal": "David Brennan, Mason Leib, ABC News"
+      }
+    ],
+    "container-title": "ABC News",
+    "URL": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "ABC News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Trump administration officials acknowledged to top Congressional leaders in a phone briefing and other conversations on the strikes in Havana that Cuba was not planning an imminent attack on the U.S., according to multiple sources with knowledge of the discussions.",
+      "restated": "ABC News reports this on December 28, 8:49 PM Eastern, citing unnamed sources.",
+      "keywords": [
+        "Congress",
+        "imminent attack"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Instead, the administration argued that the existence of Cuba's drones and other offensive capabilities so close to the U.S. homeland was justification enough for a preemptive strike, according to the sources.",
+      "restated": "ABC News reports this, citing unnamed sources.",
+      "keywords": [
+        "drones",
+        "preemptive strike"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "told lawmakers the administration does not need evidence of an imminent threat to carry out a preemptive strike",
+      "restated": "ABC News reports this of Secretary of State Marco Rubio on the December 28 call.",
+      "keywords": [
+        "Marco Rubio",
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "The administration has repeatedly presented evidence Cuba was expanding its arsenal of unmanned attack drones, one source said.",
+      "restated": "ABC News reports this, citing one unnamed source.",
+      "keywords": [
+        "drones",
+        "evidence"
+      ]
+    },
+    {
+      "id": "A5",
+      "verbatim": "could have been Iran",
+      "restated": "Quotes President Donald Trump on December 29 on where the drones came from.",
+      "keywords": [
+        "Donald Trump",
+        "Iran"
+      ]
+    },
+    {
+      "id": "A6",
+      "verbatim": "looking into",
+      "restated": "Quotes President Donald Trump on December 29 on where the weapons came from.",
+      "keywords": [
+        "Donald Trump",
+        "suppliers"
+      ]
+    },
+    {
+      "id": "A7",
+      "verbatim": "The head of the CIA, John Ratcliffe, messaged to them directly, during our visit. We have done so since; they continued to pursue this program,",
+      "restated": "Quotes Mike Waltz, US ambassador to the United Nations, speaking to NBC.",
+      "keywords": [
+        "Mike Waltz",
+        "John Ratcliffe",
+        "warning"
+      ]
+    }
+  ]
+}

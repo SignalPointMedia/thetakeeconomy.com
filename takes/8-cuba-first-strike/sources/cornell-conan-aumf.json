@@ -1,0 +1,46 @@
+{
+  "record_version": "0.1",
+  "id": "cornell-conan-aumf",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Declarations of War vs. Authorizations for Use of Military Force (AUMF)",
+    "author": [
+      {
+        "literal": "Constitution Annotated"
+      }
+    ],
+    "container-title": "Constitution Annotated, at Cornell Law School",
+    "URL": "https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-1/declarations-of-war-vs-authorizations-for-use-of-military-force-aumf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Constitution Annotated, at Cornell Law School",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-1/declarations-of-war-vs-authorizations-for-use-of-military-force-aumf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Congress has, on various occasions, passed what have become known as authorizations for the use of military force (or AUMFs), which permit the President to use United States military forces in pursuit of set objectives and within defined parameters.",
+      "restated": "Says that Congress passes AUMFs and that they permit the President to use U.S. military forces within limits.",
+      "keywords": [
+        "AUMF",
+        "Congress"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "nbc-aol-waltz-building-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S. - NBC News, on AOL",
+    "author": [
+      {
+        "literal": "Kyla Guilfoil, NBC News"
+      }
+    ],
+    "container-title": "NBC News, on AOL",
+    "URL": "https://www.aol.com/articles/u-n-ambassador-mike-waltz-233345000.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "NBC News, on AOL",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.aol.com/articles/u-n-ambassador-mike-waltz-233345000.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The threat was building.",
+      "restated": "Quotes Mike Waltz, pressed by Kristen Welker on whether there had been an \"imminent\" threat from Cuba.",
+      "keywords": [
+        "Mike Waltz",
+        "imminent"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "He didn't have some type of immediate letter, you know, saying something was going to happen in the next minute. But we saw the threat building, and he took the responsible action to take it down in a limited, focused way.",
+      "restated": "Quotes Mike Waltz on President Donald Trump.",
+      "keywords": [
+        "Mike Waltz",
+        "Donald Trump"
+      ]
+    }
+  ]
+}

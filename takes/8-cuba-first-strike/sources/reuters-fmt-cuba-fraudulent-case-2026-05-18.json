@@ -1,0 +1,63 @@
+{
+  "record_version": "0.1",
+  "id": "reuters-fmt-cuba-fraudulent-case-2026-05-18",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Cuba accuses US of fabrication after Axios report alleges drone threat - Reuters, on Free Malaysia Today",
+    "author": [
+      {
+        "literal": "Reuters"
+      }
+    ],
+    "container-title": "Free Malaysia Today",
+    "URL": "https://www.freemalaysiatoday.com/category/world/2026/05/18/cuba-accuses-us-of-fabrication-after-axios-report-alleges-drone-threat",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Reuters, on Free Malaysia Today",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/05/18/cuba-accuses-us-of-fabrication-after-axios-report-alleges-drone-threat"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Rodriguez did not explicitly mention the drone allegations in his statement.",
+      "restated": "Reports this of Cuban Foreign Minister Bruno Rodríguez's statement of May 17, 2026.",
+      "keywords": [
+        "Bruno Rodríguez",
+        "drones"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "fraudulent case",
+      "restated": "Quotes Bruno Rodríguez on what the US was building.",
+      "keywords": [
+        "Bruno Rodríguez"
+      ]
+    }
+  ]
+}

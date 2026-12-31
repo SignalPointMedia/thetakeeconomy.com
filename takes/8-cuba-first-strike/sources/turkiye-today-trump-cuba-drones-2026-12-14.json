@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "turkiye-today-trump-cuba-drones-2026-12-14",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Trump says US 'wouldn't take it lightly' if Cuba produces weapons, drones - Türkiye Today",
+    "author": [
+      {
+        "literal": "Türkiye Today Newsroom"
+      }
+    ],
+    "container-title": "Türkiye Today",
+    "URL": "https://www.turkiyetoday.com/world/trump-says-us-wouldnt-take-it-lightly-if-cuba-produces-weapons-drones-3234490",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Türkiye Today",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.turkiyetoday.com/world/trump-says-us-wouldnt-take-it-lightly-if-cuba-produces-weapons-drones-3234490"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "If we saw them doing something bad, like manufacturing weapons or anything of that sort, making drones, we wouldn't take it lightly,",
+      "restated": "Quotes President Donald Trump to reporters on Sunday, December 13, 2026.",
+      "keywords": [
+        "Donald Trump",
+        "drones",
+        "Cuba"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "that the United States had evidence of such weapons production.",
+      "restated": "Reports that the President did not indicate this.",
+      "keywords": [
+        "evidence"
+      ]
+    }
+  ]
+}

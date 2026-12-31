@@ -1,0 +1,44 @@
+{
+  "record_version": "0.1",
+  "id": "billstatus-hr5584",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Bill status, H.R. 5584, 119th Congress",
+    "author": [
+      {
+        "literal": "U.S. Government Publishing Office"
+      }
+    ],
+    "publisher": "govinfo.gov",
+    "URL": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5584.xml",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Government Publishing Office",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "govinfo.gov",
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5584.xml"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "The latest action on H.R. 5584 is its receipt in the Senate on December 15, 2026 and referral to the Commerce, Science, and Transportation Committee."
+    }
+  ]
+}

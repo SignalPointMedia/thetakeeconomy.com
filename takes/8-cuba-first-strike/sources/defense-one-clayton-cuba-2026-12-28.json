@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "defense-one-clayton-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "US intelligence flagged Cuba's drone program before Havana strike, DNI says - Defense One",
+    "author": [
+      {
+        "literal": "David DiMolfetta, Defense One"
+      }
+    ],
+    "container-title": "Defense One",
+    "URL": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Defense One",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "the department said intelligence reports suggested Cuba had acquired Iranian attack drones and that Cuban military officials had consulted Iranian advisers about using drones in a possible conflict with the United States.",
+      "restated": "Describes a July 2026 State Department report on Cuba.",
+      "keywords": [
+        "State Department",
+        "Iran",
+        "drones"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "President Donald Trump said after Clayton's remarks that the U.S. had no intelligence of an imminent Cuban attack.",
+      "restated": "Gives the outlet's own reading of the President's answer.",
+      "keywords": [
+        "Donald Trump",
+        "imminent"
+      ]
+    }
+  ]
+}

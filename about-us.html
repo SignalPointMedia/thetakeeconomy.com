@@ -6,7 +6,7 @@
 <title>About us · The Take Economy</title>
 <meta name="description" content="Who publishes The Take Economy, the take it exists to answer, how it shows its work, and the party it is built to support. A draft, labeled honestly.">
 <link rel="canonical" href="https://thetakeeconomy.com/about-us.html">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&amp;display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0;background:#14110F}
 a{color:#14110F}a:hover{color:#7A5A0E}
@@ -92,6 +92,9 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 .rule{border:0;border-top:1.5px solid #14110F;margin:14px 0 0}
 .video{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:flex-start;border:1.5px solid #14110F;padding:14px}
 .video iframe{flex:0 0 auto;width:270px;height:480px;border:0;background:#14110F}
+.video .play{flex:0 0 auto;box-sizing:border-box;width:270px;height:480px;max-width:100%;background:#14110F;color:#FFFFFF;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;font-size:14.5px;line-height:1.45}
+.video .play b{font-size:18px;font-weight:600}
+.video .play:focus-visible{outline:3px solid #14110F;outline-offset:3px}
 .video .cap{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px;font-size:14.5px;line-height:1.45}
 .video .cap b{font-family:'Newsreader',Georgia,serif;font-size:21px;line-height:1.2;font-weight:600}
 .plat{margin:0;border-left:4px solid #E2B552;background:#F4EEDF;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
@@ -102,6 +105,18 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 .cover.about::before{background:linear-gradient(to bottom,rgba(20,17,15,.85) 0,rgba(20,17,15,.4) 16%,rgba(20,17,15,0) 22%)}
 .cover.about h1{font-size:clamp(36px,3.4vw,52px)}
 .cover.about .foot p{font-size:16px;max-width:300px}
+/* "Replace this image": only on pictures made with AI. It takes no space of its own, so nothing on a page moves. */
+.rti{box-sizing:border-box;font-family:'IBM Plex Mono','Jost',ui-monospace,monospace;font-size:11px;line-height:14px;font-weight:500;letter-spacing:.04em;text-transform:none;text-decoration:none;white-space:nowrap;background:#14110F;color:#F6F1E7!important;border:1px solid #F6F1E7}
+.rti:hover{background:#F6F1E7;color:#14110F!important}
+.rti:focus-visible{outline:2px solid #E2B552;outline-offset:2px}
+/* a cover: in the empty margin beside the ruler */
+.cover>.rti{position:absolute;right:20px;bottom:14px;writing-mode:vertical-rl;padding:10px 9px}
+@media (max-width:719px){.cover>.rti{right:0;border-right:0}}
+/* a framed picture: in its corner */
+.tte-plate{position:relative}
+.tte-plate>.rti{position:absolute;right:0;bottom:0;padding:8px 10px;border-width:1px 0 0 1px}
+/* an ordinary page: under the picture */
+.fig-rti{display:inline-block;padding:14px 16px;margin-top:10px}
 </style>
 </head>
 <body>
@@ -125,6 +140,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <div class="kicker mono">About us</div>
 <h1 class="serif">How this came to be</h1>
 </div>
+<a class="rti" href="replace-this-image/#about-us">Replace this image</a>
 </aside>
 
 <main class="reader">
@@ -147,7 +163,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <p style="font-size:13px">Source: <a href="https://www.bloomberg.com/view/articles/2018-02-09/has-anyone-seen-the-president">Michael Lewis, &ldquo;Has Anyone Seen the President?&rdquo;, Bloomberg, 9 February 2018</a>. Figure: <a href="https://www.congress.gov/crs-product/IF12899">Congressional Research Service, report IF12899, 16 November 2026</a>, citing BCG.</p>
 
 <div class="video">
-<iframe src="https://www.youtube-nocookie.com/embed/M15hFLbTPCo" title="Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<a class="play" id="play" href="https://www.youtube.com/watch?v=M15hFLbTPCo" data-v="M15hFLbTPCo" data-t="Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works"><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#FFFFFF" stroke-width="2"/><path d="M26 20l20 12-20 12z" fill="#FFFFFF"/></svg><b>Play the video</b><span>It loads from YouTube when you press.</span></a>
 <div class="cap">
 <span class="label mono">One take on the strategy</span>
 <b>Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works</b>
@@ -187,6 +203,12 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <hr class="rule">
 <h2 id="party">Who we are built to support</h2>
 <p class="lead">The Take Economy is intended to support the Aletheist Party, which is launching soon. SignalPoint Media Group of Phoenixville, Pennsylvania, will publish it until it has enough motion to sustain itself.</p>
+<blockquote class="plat" id="ownership">
+<span class="label mono">From the founder, Colin Mattis</span>
+<p>This website is currently owned and managed by SignalPoint Media Group LLC. That ownership is of necessity. The challenges created by the take economy must be addressed before it is too late. The AI used to create the citation engine that powers this site is fantastic and deserves praise. The unregulated AI that our Government is telling us is an existential threat while slow walking legislation requires mass mobilization now. (Take coming soon)</p>
+<p>&ldquo;the fact that you got rogue AI agents out there acting on their own in ways that threaten humanity and threaten the American way of life.&rdquo; <a href="https://www.youtube.com/watch?v=fXD2Y1Hx2w4&amp;t=1283s">21:30</a> Hakeem Jeffries.</p>
+</blockquote>
+<p id="signalpoint">SignalPoint Media Group used Anthropic's Claude models to design a citation engine that locates the exact words people or entities use when presenting their take on issues that affect voters. For YouTube content, Gemini has been scaffolded with rules to verify claims from relevant, significant, connected (aka not random streamers with no connection to the &ldquo;levers&rdquo; that determine legislation) sources. Magazine storage and distribution rely on the Cognitive Scaffolding designed by SignalPoint for the Aletheist Party, a non-ballot 3rd party. <a href="prospectus/#:~:text=The%20Alethecratic%20Initiative%20builds%20civic%20infrastructure%20that%20runs%20on%20citizens%3A%20experts%20instead%20of%20lobbyists%2C%20independent%20creators%20instead%20of%20captured%20media%2C%20and%20informed%20voters%20instead%20of%20party%20bosses.">The Alethecratic Initiative builds civic infrastructure that runs on citizens: experts instead of lobbyists, independent creators instead of captured media, and informed voters instead of party bosses.</a></p>
 <p>Given the current media environment, our elected representatives likely do not know the extent to which they are manipulated by paid takes. Establishing a &ldquo;non-party&rdquo; third party founded on radical transparency requires real-time media filtration that is available 24/7/365 and formatted for easy consumption and amplification.</p>
 <p>The Aletheist Party wants its members to have an unbiased source they can use to engage with politics. This site is meant to be that source.</p>
 <p>You should weigh that. A site connected to a political party is asking for your trust, and it has to earn it. That is why the rules above exist, and why they apply to us first.</p>
@@ -198,5 +220,6 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 </main>
 
 </div>
+<script>document.getElementById("play").addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+this.dataset.v+"?autoplay=1";f.title=this.dataset.t;f.referrerPolicy="strict-origin-when-cross-origin";f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";f.allowFullscreen=true;f.tabIndex=0;this.replaceWith(f);f.focus()})</script>
 </body>
 </html>

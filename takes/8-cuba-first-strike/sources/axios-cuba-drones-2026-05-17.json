@@ -67,6 +67,35 @@
       "keywords": [
         "imminent threat"
       ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "U.S intelligence indicates the island's military officials have been discussing drone warfare plans in case hostilities erupt as relations with the U.S. continue to deteriorate.",
+      "restated": "Follows the sentence on the view of U.S. officials.",
+      "keywords": [
+        "hostilities",
+        "drone warfare plans"
+      ]
+    },
+    {
+      "id": "A5",
+      "verbatim": "and bluntly warned officials there against engaging in hostilities.",
+      "restated": "Reports what CIA Director John Ratcliffe did in Cuba, citing a CIA official.",
+      "keywords": [
+        "John Ratcliffe",
+        "CIA",
+        "warning"
+      ]
+    },
+    {
+      "id": "A6",
+      "verbatim": "Cuba has been acquiring attack drones of \"varying capabilities\" from Russia and Iran since 2023",
+      "restated": "Reports where the drones came from, citing U.S. officials.",
+      "keywords": [
+        "Russia",
+        "Iran",
+        "drones"
+      ]
     }
   ]
 }

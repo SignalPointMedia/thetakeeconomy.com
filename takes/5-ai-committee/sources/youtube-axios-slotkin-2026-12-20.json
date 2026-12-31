@@ -1,0 +1,63 @@
+{
+  "record_version": "0.1",
+  "id": "youtube-axios-slotkin-2026-12-20",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "motion_picture",
+    "title": "Axios interview with Sen. Elissa Slotkin",
+    "author": [
+      {
+        "literal": "Axios"
+      }
+    ],
+    "container-title": "Axios",
+    "publisher": "YouTube",
+    "URL": "https://www.youtube.com/watch?v=eTgipIsUErc",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Axios",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "video",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eTgipIsUErc",
+    "clips": [
+      {
+        "id": "C1",
+        "start": 600,
+        "end": 734,
+        "label": "Sen. Slotkin on committee chairs’ objections"
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "clip": "C1",
+      "restated": "Sen. Slotkin on committee chairs’ objections, in the speaker’s own words."
+    }
+  ]
+}

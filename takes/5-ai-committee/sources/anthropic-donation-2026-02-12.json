@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "anthropic-donation-2026-02-12",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Anthropic is donating $20 million to Public First Action",
+    "author": [
+      {
+        "literal": "Anthropic"
+      }
+    ],
+    "publisher": "anthropic.com",
+    "URL": "https://www.anthropic.com/news/donate-public-first-action",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          12
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Anthropic",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "anthropic.com",
+    "url": "https://www.anthropic.com/news/donate-public-first-action"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Anthropic says it is giving $20 million to Public First Action, and calls it a new bipartisan 501(c)(4) that will support public education about AI."
+    }
+  ]
+}
