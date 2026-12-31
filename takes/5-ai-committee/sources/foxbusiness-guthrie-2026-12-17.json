@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "foxbusiness-guthrie-2026-12-17",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "broadcast",
+    "title": "Fox Business interview with Rep. Brett Guthrie",
+    "author": [
+      {
+        "literal": "Fox Business"
+      }
+    ],
+    "publisher": "Fox Business",
+    "URL": "https://www.foxbusiness.com/video/6409836999112",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Fox Business",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "video",
+    "platform": "Fox Business",
+    "url": "https://www.foxbusiness.com/video/6409836999112"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Fox Business's own copy of the interview with Rep. Guthrie on a new AI committee."
+    }
+  ]
+}

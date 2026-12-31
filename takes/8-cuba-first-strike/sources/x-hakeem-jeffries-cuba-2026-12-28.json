@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "x-hakeem-jeffries-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "post",
+    "title": "Post on X",
+    "author": [
+      {
+        "literal": "Representative Hakeem Jeffries"
+      }
+    ],
+    "container-title": "X",
+    "URL": "https://x.com/RepJeffries/status/2137550896217362878",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Representative Hakeem Jeffries",
+    "kind": "elected"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://x.com/RepJeffries/status/2137550896217362878"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "No evidence to justify a military strike against Cuba has been presented to Congress or the American people.",
+      "restated": "Rep. Hakeem Jeffries (NY) posts on X on December 28, 2026 about the strike on Cuba.",
+      "keywords": [
+        "Hakeem Jeffries",
+        "evidence"
+      ]
+    }
+  ]
+}

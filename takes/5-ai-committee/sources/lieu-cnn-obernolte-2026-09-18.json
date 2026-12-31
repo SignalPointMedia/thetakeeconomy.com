@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "lieu-cnn-obernolte-2026-09-18",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "One lawmaker had a plan to tackle AI. House GOP leaders said no",
+    "author": [
+      {
+        "literal": "CNN"
+      }
+    ],
+    "publisher": "lieu.house.gov (reprint of CNN)",
+    "URL": "https://lieu.house.gov/media-center/in-the-news/one-lawmaker-had-plan-tackle-ai-house-gop-leaders-said-no",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CNN",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "lieu.house.gov (reprint of CNN)",
+    "url": "https://lieu.house.gov/media-center/in-the-news/one-lawmaker-had-plan-tackle-ai-house-gop-leaders-said-no"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Rep. Obernolte asked House Republican leaders for a special committee on AI, and they did not approve it. A senior leadership aide said leaders felt the task force had done its job and existing committees had its recommendations."
+    }
+  ]
+}

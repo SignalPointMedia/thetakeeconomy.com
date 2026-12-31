@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "wsj-tovima-weighing-strikes-cuba-2026-12-24",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution - The Wall Street Journal, on To Vima",
+    "author": [
+      {
+        "literal": "Alexander Ward, Vera Bergengruen and Philip Wegmann, The Wall Street Journal"
+      }
+    ],
+    "container-title": "To Vima",
+    "URL": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Wall Street Journal, on To Vima",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "But U.S. officials assess the country doesn't have many, and there is no clear intelligence indicating they intend to use them against the American homeland or troops stationed at the base in Guantanamo Bay.",
+      "restated": "Reports the view of unnamed U.S. officials before the strike.",
+      "keywords": [
+        "drones",
+        "U.S. officials",
+        "intent"
+      ]
+    }
+  ]
+}

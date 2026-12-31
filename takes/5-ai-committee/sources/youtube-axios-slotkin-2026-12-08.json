@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "youtube-axios-slotkin-2026-12-08",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "motion_picture",
+    "title": "Axios Live event with Sen. Elissa Slotkin",
+    "author": [
+      {
+        "literal": "Axios Live"
+      }
+    ],
+    "container-title": "Axios Live",
+    "publisher": "YouTube",
+    "URL": "https://www.youtube.com/watch?v=4ACPAgKH4X0",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Axios Live",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "video",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4ACPAgKH4X0",
+    "clips": [
+      {
+        "id": "C1",
+        "start": 2692,
+        "end": 2771,
+        "label": "Sen. Slotkin on a new AI committee"
+      }
+    ],
+    "duration_seconds": 5028
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "clip": "C1",
+      "restated": "Sen. Slotkin on a new AI committee, in the speaker’s own words.",
+      "verbatim": "we need to treat it as seriously as our predecessors treated nuclear energy and nuclear weapons back in the ’40s"
+    }
+  ]
+}

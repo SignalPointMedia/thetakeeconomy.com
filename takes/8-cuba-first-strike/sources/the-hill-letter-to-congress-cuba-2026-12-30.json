@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "the-hill-letter-to-congress-cuba-2026-12-30",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Trump formally informs Congress of Cuba strikes - The Hill",
+    "author": [
+      {
+        "literal": "Filip Timotija, The Hill"
+      }
+    ],
+    "container-title": "The Hill",
+    "URL": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Hill",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "he wrote in the letter dated Tuesday, which was obtained by The Hill",
+      "restated": "The Hill gives the letter's date, Tuesday, December 29, 2026.",
+      "keywords": [
+        "letter to Congress",
+        "date"
+      ]
+    }
+  ]
+}

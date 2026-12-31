@@ -40,6 +40,10 @@
       "id": "A1",
       "verbatim": "Joint committees of Congress are created by the enactment of law or the adoption of a concurrent resolution by both Houses.",
       "restated": "Riddick's Senate Procedure states that joint committees of Congress are created either by enacting a law or by both Houses adopting a concurrent resolution."
+    },
+    {
+      "id": "A2",
+      "restated": "Riddick's Senate Procedure states that a joint committee has no legislative authority unless the law or resolution that creates it gives it that authority."
     }
   ]
 }

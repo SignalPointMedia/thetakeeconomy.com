@@ -1,0 +1,44 @@
+{
+  "record_version": "0.1",
+  "id": "google-gemini-overview",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "What is Gemini and how it works",
+    "author": [
+      {
+        "literal": "Google"
+      }
+    ],
+    "publisher": "gemini.google",
+    "URL": "https://gemini.google/overview/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Google",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "gemini.google",
+    "url": "https://gemini.google/overview/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Google describes Gemini, says it launched it in March 2023 as an experiment then called Bard, and says it is powered by its own AI models."
+    }
+  ]
+}

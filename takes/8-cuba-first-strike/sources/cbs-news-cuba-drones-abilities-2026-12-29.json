@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "cbs-news-cuba-drones-abilities-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
+    "author": [
+      {
+        "literal": "Kerry Breen, CBS News"
+      }
+    ],
+    "container-title": "CBS News",
+    "URL": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Opened December 29, 2026, evening ET. The page was updated at 2:11 PM EST and now says \"to do substantial harm\"; an earlier version said \"to do any harm\"."
+  },
+  "deliverer": {
+    "name": "CBS News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "would not stand a chance of reaching the U.S.",
+      "restated": "Reports that military experts said this of the drones in the photos \"once loaded up with enough explosives to do substantial harm\".",
+      "keywords": [
+        "drone range",
+        "military experts"
+      ]
+    }
+  ]
+}

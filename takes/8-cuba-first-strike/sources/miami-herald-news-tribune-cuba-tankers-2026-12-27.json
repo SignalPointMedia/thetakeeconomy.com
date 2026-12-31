@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "miami-herald-news-tribune-cuba-tankers-2026-12-27",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Air Force tankers land in Florida as Trump weighs military action against Cuba - Miami Herald, on the Jefferson City News Tribune",
+    "author": [
+      {
+        "literal": "Nora Gámez Torres, Miami Herald"
+      }
+    ],
+    "container-title": "Jefferson City News Tribune",
+    "URL": "https://www.newstribune.com/news/2026/dec/27/air-force-tankers-land-in-florida-as-trump-weighs/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Miami Herald, on the News Tribune",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.newstribune.com/news/2026/dec/27/air-force-tankers-land-in-florida-as-trump-weighs/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "wouldn't take it lightly",
+      "restated": "Reports the President's remark on weapons or drones, from earlier in December.",
+      "keywords": [
+        "Donald Trump",
+        "drones"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Cuba is assessed to have few drones and no clear intent to use them against the United States, U.S. officials told the Journal.",
+      "restated": "Retells what U.S. officials told The Wall Street Journal.",
+      "keywords": [
+        "drones",
+        "U.S. officials",
+        "intent"
+      ]
+    }
+  ]
+}

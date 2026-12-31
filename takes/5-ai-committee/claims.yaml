@@ -547,3 +547,1324 @@ claims:
       Check specifically: whether a formal House resolution number has been introduced or scheduled for a vote.
       Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
       Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-012
+    topic_key: "signers/houlahan-letter-2026-12-15"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "The letter of December 15, 2026 to Rep. Hakeem Jeffries (NY) carries 66 names: Reps. Houlahan, Deluzio and Obernolte and Representative-elect Rutinel; Yassamin Ansari (AZ), Wesley Bell (MO), Janelle Bynum (OR), Salud Carbajal (CA), André Carson (IN), Gil Cisneros (CA), Luis Correa (CA), Don Davis (NC), Adelita Grijalva (AZ), Pablo José Hernández (PR), Jim Himes (CT), Val Hoyle (OR), Emily Randall (WA), Pat Ryan (NY), Brad Sherman (CA), Derek Tran (CA), Norma Torres (CA), Eugene Vindman (VA); and, elected and not yet sworn in, Jamie Ager (NC), Teresa Benitez-Thompson (NV), Mitchell Berman (WI), Daniel Biss (IL), Christina Bohannan (IA), Victoria Broderick (TN), Bob Brooks (PA), Jasmine Clark (GA), Paige Cognetti (PA), Rebecca Cooke (WI), Zach Dembo (KY), J. D. Ford (IN), Sam Forstag (MT), Patty García (IL), Bob Harvie (PA), Frederick Haynes III (TX), Christina Hines (MI), Lindsay James (IA), Cyril Jefferson (NC), Jake Johnson (MN), Jessica Killin (CO), Kristina Knickerbocker (OH), Dan Koh (MA), Nancy Lacore (SC), Brad Lander (NY), Eileen Laubacher (CO), William Lawrence (MI), Don Leonard (OH), Elaine Luria (VA), Ben McAdams (UT), Mike McGuire (CA), Richard Ojeda (NC), Katy Padilla Stout (TX), Brian Poindexter (OH), Janelle Sarauw (VI), Amish Shah (AZ), Stefany Shaheen (NH), Hilda Solis (CA), Shannon Taylor (VA), Randy Villegas (CA), Fred Wellman (MO), Robert White (DC), Scott Wiener (CA), LaKesha Womack (NC). Counted on the letter, 21 were in Congress then and 45 were taking office in January 2027."
+    dispute_note: ""
+    sources:
+      - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        title: "Joint Select Committee on AI Letter"
+        date: "2026-12-15"
+        tier: "primary"
+        note: ""
+      - url: "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281"
+        title: "Houlahan, Deluzio, Rutinel Urge Creation of AI Select Committee"
+        date: "2026-12-15"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee letter to Speaker-designate Jeffries December 15 2026'
+      search_scope: "Congress.gov, house.gov, senate.gov and govinfo.gov only (December 25, 2026)."
+      included_sources:
+        - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        - url: "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-012 from The Take Economy.
+      Claim: "The letter of December 15, 2026 to Rep. Hakeem Jeffries (NY) carries 66 names: Reps. Houlahan, Deluzio and Obernolte and Representative-elect Rutinel; Yassamin Ansari (AZ), Wesley Bell (MO), Janelle Bynum (OR), Salud Carbajal (CA), André Carson (IN), Gil Cisneros (CA), Luis Correa (CA), Don Davis (NC), Adelita Grijalva (AZ), Pablo José Hernández (PR), Jim Himes (CT), Val Hoyle (OR), Emily Randall (WA), Pat Ryan (NY), Brad Sherman (CA), Derek Tran (CA), Norma Torres (CA), Eugene Vindman (VA); and, elected and not yet sworn in, Jamie Ager (NC), Teresa Benitez-Thompson (NV), Mitchell Berman (WI), Daniel Biss (IL), Christina Bohannan (IA), Victoria Broderick (TN), Bob Brooks (PA), Jasmine Clark (GA), Paige Cognetti (PA), Rebecca Cooke (WI), Zach Dembo (KY), J. D. Ford (IN), Sam Forstag (MT), Patty García (IL), Bob Harvie (PA), Frederick Haynes III (TX), Christina Hines (MI), Lindsay James (IA), Cyril Jefferson (NC), Jake Johnson (MN), Jessica Killin (CO), Kristina Knickerbocker (OH), Dan Koh (MA), Nancy Lacore (SC), Brad Lander (NY), Eileen Laubacher (CO), William Lawrence (MI), Don Leonard (OH), Elaine Luria (VA), Ben McAdams (UT), Mike McGuire (CA), Richard Ojeda (NC), Katy Padilla Stout (TX), Brian Poindexter (OH), Janelle Sarauw (VI), Amish Shah (AZ), Stefany Shaheen (NH), Hilda Solis (CA), Shannon Taylor (VA), Randy Villegas (CA), Fred Wellman (MO), Robert White (DC), Scott Wiener (CA), LaKesha Womack (NC). Counted on the letter, 21 were in Congress then and 45 were taking office in January 2027."
+      Run these exact searches first: 'AI committee letter to Speaker-designate Jeffries December 15 2026'.
+      Scope: Congress.gov, house.gov, senate.gov and govinfo.gov only (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: every name and state against the letter, and the counts of 21 and 45.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-013
+    topic_key: "quote/gallego-letter"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Sen. Ruben Gallego (AZ) wrote in a letter dated September 9, 2026: \"Congress's current committee structure is not built for this.\""
+    dispute_note: ""
+    sources:
+      - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+        title: "9-9-2026 AI Select Committee Letter"
+        date: "2026-09-09"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee select committee'
+      search_scope: "Official sites only (December 25, 2026)."
+      included_sources:
+        - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-013 from The Take Economy.
+      Claim: "Sen. Ruben Gallego (AZ) wrote in a letter dated September 9, 2026: \"Congress's current committee structure is not built for this.\""
+      Run these exact searches first: 'AI committee select committee'.
+      Scope: Official sites only (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words in the letter.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-014
+    topic_key: "quote/lujan-letter"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "In a letter dated September 24, 2026 and released on September 28, 2026, Sen. Ben Ray Luján (NM) wrote: \"AI is accelerating faster than our existing legislative processes, committee structures, and technical capacity can consistently evaluate and respond.\""
+    dispute_note: ""
+    sources:
+      - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+        title: "Luján Calls on Senate Leadership to Establish Bipartisan Select Committee on AI"
+        date: "2026-09-28"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee select committee'
+      search_scope: "Official sites only (December 25, 2026). The release was opened again on December 29, 2026."
+      included_sources:
+        - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-014 from The Take Economy.
+      Claim: "In a letter dated September 24, 2026 and released on September 28, 2026, Sen. Ben Ray Luján (NM) wrote: \"AI is accelerating faster than our existing legislative processes, committee structures, and technical capacity can consistently evaluate and respond.\""
+      Run these exact searches first: 'AI committee select committee'.
+      Scope: Official sites only (December 25, 2026). The release was opened again on December 29, 2026.
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words, and both dates.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-015
+    topic_key: "position/hickenlooper"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Sen. John Hickenlooper (CO) proposed a select committee on AI in November 2026, the Associated Press reported. In a statement of December 10, 2026, Sen. Hickenlooper wrote that \"creating a select committee on AI is an important step toward catching up\"."
+    dispute_note: ""
+    sources:
+      - url: "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-welcomes-ai-select-committee-vote/"
+        title: "Hickenlooper Welcomes AI Select Committee Vote"
+        date: "2026-12-10"
+        tier: "primary"
+        note: ""
+      - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+        title: "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it"
+        date: "2026-11-20"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Senate Democrats'
+      search_scope: "Web search (December 25, 2026); both pages opened again on December 29, 2026."
+      included_sources:
+        - url: "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-welcomes-ai-select-committee-vote/"
+        - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-015 from The Take Economy.
+      Claim: "Sen. John Hickenlooper (CO) proposed a select committee on AI in November 2026, the Associated Press reported. In a statement of December 10, 2026, Sen. Hickenlooper wrote that \"creating a select committee on AI is an important step toward catching up\"."
+      Run these exact searches first: 'AI committee Senate Democrats'.
+      Scope: Web search (December 25, 2026); both pages opened again on December 29, 2026.
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words, and that the page does not call the November proposal a Senate committee.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-016
+    topic_key: "quote/slotkin-proposal"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Sen. Elissa Slotkin (MI) wrote in the proposal dated December 2, 2026 that \"the cross-jurisdictional nature of AI technology requires dedicated and targeted policymaking and oversight\", and asked for a committee \"with full legislative authority\"."
+    dispute_note: ""
+    sources:
+      - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        title: "Dear Colleague Letter & Proposed Rules Change (Joint Select Committee on AI)"
+        date: "2026-12-02"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Slotkin Joint Select Committee on Artificial Intelligence December 2026'
+      search_scope: "Official sites only (December 25, 2026)."
+      included_sources:
+        - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-016 from The Take Economy.
+      Claim: "Sen. Elissa Slotkin (MI) wrote in the proposal dated December 2, 2026 that \"the cross-jurisdictional nature of AI technology requires dedicated and targeted policymaking and oversight\", and asked for a committee \"with full legislative authority\"."
+      Run these exact searches first: 'AI committee Slotkin Joint Select Committee on Artificial Intelligence December 2026'.
+      Scope: Official sites only (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: both quotes, word for word, and what "full legislative authority" is attached to.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-017
+    topic_key: "quotes/houlahan-release"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "The December 15, 2026 release from Rep. Chrissy Houlahan (PA) quotes Rep. Houlahan: \"national security must be a central guiding principle throughout this work.\"; Rep. Chris Deluzio (PA): \"The American people are not interested in turf battles and business as usual\"; and Representative-elect Manny Rutinel (CO): \"Americans across party lines want meaningful safety guardrails\"."
+    dispute_note: ""
+    sources:
+      - url: "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281"
+        title: "Houlahan, Deluzio, Rutinel Urge Creation of AI Select Committee"
+        date: "2026-12-15"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee letter to Speaker-designate Jeffries December 15 2026'
+      search_scope: "Official sites only (December 25, 2026)."
+      included_sources:
+        - url: "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5281"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-017 from The Take Economy.
+      Claim: "The December 15, 2026 release from Rep. Chrissy Houlahan (PA) quotes Rep. Houlahan: \"national security must be a central guiding principle throughout this work.\"; Rep. Chris Deluzio (PA): \"The American people are not interested in turf battles and business as usual\"; and Representative-elect Manny Rutinel (CO): \"Americans across party lines want meaningful safety guardrails\"."
+      Run these exact searches first: 'AI committee letter to Speaker-designate Jeffries December 15 2026'.
+      Scope: Official sites only (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the three quotes, word for word.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-018
+    topic_key: "quotes/ap-2026-11-20"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "An Associated Press story carried by WSLS, dated November 20, 2026, reported these answers on an AI committee: Sen. Chris Van Hollen (MD), \"I do think we need a joint committee\"; Sen. Ted Cruz (TX), that moving AI out of the senator's committee and others \"makes no sense.\"; Sen. Bernie Sanders (VT), that AI is a priority \"no matter what particular way we end up approaching it.\"; and Sen. Ron Wyden (OR), who would \"want to see the specifics.\""
+    dispute_note: ""
+    sources:
+      - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+        title: "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it"
+        date: "2026-11-20"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Congress'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-018 from The Take Economy.
+      Claim: "An Associated Press story carried by WSLS, dated November 20, 2026, reported these answers on an AI committee: Sen. Chris Van Hollen (MD), \"I do think we need a joint committee\"; Sen. Ted Cruz (TX), that moving AI out of the senator's committee and others \"makes no sense.\"; Sen. Bernie Sanders (VT), that AI is a priority \"no matter what particular way we end up approaching it.\"; and Sen. Ron Wyden (OR), who would \"want to see the specifics.\""
+      Run these exact searches first: 'AI committee Congress'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the four quotes, who asked, and whether Sen. Cruz spoke against a committee or for keeping AI in existing ones.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-019
+    topic_key: "quotes/slotkin-support-page"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Sen. Elissa Slotkin's page of December 14, 2026 lists statements of support for the joint committee, among them Sen. Mark Kelly (AZ), \"If done right, this could be a venue to shine a light on all the issues with AI safety\"; Sen. Martin Heinrich (NM), \"a bipartisan Select Committee on AI is the obvious next step.\"; and Sen. Cory Booker (NJ), \"Increasingly capable AI models pose extraordinary risks\". Sen. Booker's quoted words do not name a committee."
+    dispute_note: ""
+    sources:
+      - url: "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/"
+        title: "WHAT THEY ARE SAYING: Support for Slotkin's Joint Select Committee on Artificial Intelligence"
+        date: "2026-12-14"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Elissa Slotkin'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-019 from The Take Economy.
+      Claim: "Sen. Elissa Slotkin's page of December 14, 2026 lists statements of support for the joint committee, among them Sen. Mark Kelly (AZ), \"If done right, this could be a venue to shine a light on all the issues with AI safety\"; Sen. Martin Heinrich (NM), \"a bipartisan Select Committee on AI is the obvious next step.\"; and Sen. Cory Booker (NJ), \"Increasingly capable AI models pose extraordinary risks\". Sen. Booker's quoted words do not name a committee."
+      Run these exact searches first: 'AI committee Elissa Slotkin'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the three quotes, and whether Sen. Booker's words name a committee.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-020
+    topic_key: "quote/obernolte-fedscoop"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "FedScoop, February 11, 2025, reported that Rep. Jay Obernolte (CA) was pushing for an AI select committee, and quoted the representative: \"I don't know if it's a working group or task force or a select committee, but I think it's really important that we have a group of people who are focused on this task.\""
+    dispute_note: ""
+    sources:
+      - url: "https://fedscoop.com/jay-obernolte-codify-nairr-establish-ai-committee/"
+        title: "FedScoop report on Rep. Jay Obernolte and an AI committee"
+        date: "2025-02-11"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Congress'
+      search_scope: "Web search (December 25, 2026); opened again on December 29, 2026."
+      included_sources:
+        - url: "https://fedscoop.com/jay-obernolte-codify-nairr-establish-ai-committee/"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-020 from The Take Economy.
+      Claim: "FedScoop, February 11, 2025, reported that Rep. Jay Obernolte (CA) was pushing for an AI select committee, and quoted the representative: \"I don't know if it's a working group or task force or a select committee, but I think it's really important that we have a group of people who are focused on this task.\""
+      Run these exact searches first: 'AI committee Congress'.
+      Scope: Web search (December 25, 2026); opened again on December 29, 2026.
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact sentence and the page date.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-021
+    topic_key: "quotes/guthrie-fox"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "In a Fox Business interview, by the transcript the House Energy and Commerce Committee posted on December 17, 2026, Rep. Brett Guthrie (KY) said, in this order: \"I'm not opposed to the objective we're trying to get to\"; that with a standalone select committee \"it'll take them a year to meet, to get reports, to report\"; and \"we don't oppose what they want to do. What we're saying is the proper way to do it, to get it done quicker and better, is through the committees of jurisdiction\"."
+    dispute_note: ""
+    sources:
+      - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21326"
+        title: "Chairman Guthrie interview transcript, Fox Business"
+        date: "2026-12-17"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Brett Guthrie'
+      search_scope: "Web search and official sites (December 25, 2026); the transcript was opened again on December 29, 2026."
+      included_sources:
+        - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21326"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-021 from The Take Economy.
+      Claim: "In a Fox Business interview, by the transcript the House Energy and Commerce Committee posted on December 17, 2026, Rep. Brett Guthrie (KY) said, in this order: \"I'm not opposed to the objective we're trying to get to\"; that with a standalone select committee \"it'll take them a year to meet, to get reports, to report\"; and \"we don't oppose what they want to do. What we're saying is the proper way to do it, to get it done quicker and better, is through the committees of jurisdiction\"."
+      Run these exact searches first: 'AI committee Brett Guthrie'.
+      Scope: Web search and official sites (December 25, 2026); the transcript was opened again on December 29, 2026.
+      Prioritize primary records over copies and summaries.
+      Check specifically: the words, their order, and that the page does not give a day for the interview itself.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-022
+    topic_key: "quote/hawley-tnw"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "The Next Web, December 11, 2026, quoted Sen. Josh Hawley (MO): \"What would be better would be a commitment from the incoming leader that he will put AI bills on the floor and vote on them\". The story says Sen. Hawley called the committee too bureaucratic."
+    dispute_note: ""
+    sources:
+      - url: "https://thenextweb.com/news/joint-ai-committee-senate-democrats-slotkin-house"
+        title: "The Next Web report on the joint AI committee vote"
+        date: "2026-12-11"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Congress'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://thenextweb.com/news/joint-ai-committee-senate-democrats-slotkin-house"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-022 from The Take Economy.
+      Claim: "The Next Web, December 11, 2026, quoted Sen. Josh Hawley (MO): \"What would be better would be a commitment from the incoming leader that he will put AI bills on the floor and vote on them\". The story says Sen. Hawley called the committee too bureaucratic."
+      Run these exact searches first: 'AI committee Congress'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words, and whether the story gives Sen. Hawley's view of the committee itself.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-023
+    topic_key: "quote/ruiz-axios"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Axios reported that Rep. Raul Ruiz (CA) said on December 14, 2026 that a select committee would not \"have the authority to put bills together\"."
+    dispute_note: ""
+    sources:
+      - url: "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+        title: "Scoop: House Dems lobby Jeffries for AI select committee"
+        date: "2026-12-14"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee joint select committee'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-023 from The Take Economy.
+      Claim: "Axios reported that Rep. Raul Ruiz (CA) said on December 14, 2026 that a select committee would not \"have the authority to put bills together\"."
+      Run these exact searches first: 'AI committee joint select committee'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words and the day.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-024
+    topic_key: "position/schumer"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Bloomberg Government reported in December 2026 that Sen. Chuck Schumer (NY), asked on December 15, repeatedly declined to say whether the senator supports an AI select committee, and said: \"We're going to pass strong guardrails.\""
+    dispute_note: ""
+    sources:
+      - url: "https://news.bgov.com/texas-brief/schumer-mum-as-calls-mount-for-an-ai-select-panel-in-the-senate"
+        title: "Schumer Mum as Calls Mount for an AI Select Panel in the Senate"
+        date: "2026-12-15"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Senate Democrats'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://news.bgov.com/texas-brief/schumer-mum-as-calls-mount-for-an-ai-select-panel-in-the-senate"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-024 from The Take Economy.
+      Claim: "Bloomberg Government reported in December 2026 that Sen. Chuck Schumer (NY), asked on December 15, repeatedly declined to say whether the senator supports an AI select committee, and said: \"We're going to pass strong guardrails.\""
+      Run these exact searches first: 'AI committee Senate Democrats'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words, the day, and the publication date.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-025
+    topic_key: "position/jeffries"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Rep. Hakeem Jeffries (NY), asked by reporters on December 11, 2026 about the Senate's joint AI committee plan, said: \"we'll have a conversation amongst ourselves about the best path forward\"."
+    dispute_note: ""
+    sources:
+      - url: "https://www.washingtonsun.com/congress/senate-democrats-ai-proposal-lands-with-a-thud"
+        title: "Senate Democrats’ AI Proposal Lands With a Thud"
+        date: "2026-12-11"
+        tier: "reporting"
+        note: ""
+      - url: "https://www.youtube.com/watch?v=fXD2Y1Hx2w4"
+        title: "Rep. Hakeem Jeffries press briefing"
+        date: "2026-12-11"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Hakeem Jeffries'
+      search_scope: "Web search, and a YouTube search for the date (December 25, 2026)."
+      included_sources:
+        - url: "https://www.washingtonsun.com/congress/senate-democrats-ai-proposal-lands-with-a-thud"
+        - url: "https://www.youtube.com/watch?v=fXD2Y1Hx2w4"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-025 from The Take Economy.
+      Claim: "Rep. Hakeem Jeffries (NY), asked by reporters on December 11, 2026 about the Senate's joint AI committee plan, said: \"we'll have a conversation amongst ourselves about the best path forward\"."
+      Run these exact searches first: 'AI committee Hakeem Jeffries'.
+      Scope: Web search, and a YouTube search for the date (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words against the recording, and the question asked.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-026
+    topic_key: "quotes/tnnd-2026-12-16"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "On an AI committee, the National News Desk, December 16, 2026, carried these words: Sen. Brian Schatz (HI), \"How we do that is inside baseball.\"; and Rep. Ted Lieu (CA), \"AI safety will largely be done in Energy and Commerce.\""
+    dispute_note: ""
+    sources:
+      - url: "https://wjla.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt"
+        title: "Congress split on whether it should have a bipartisan AI committee"
+        date: "2026-12-16"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Congress'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://wjla.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-026 from The Take Economy.
+      Claim: "On an AI committee, the National News Desk, December 16, 2026, carried these words: Sen. Brian Schatz (HI), \"How we do that is inside baseball.\"; and Rep. Ted Lieu (CA), \"AI safety will largely be done in Energy and Commerce.\""
+      Run these exact searches first: 'AI committee Congress'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the two quotes, and whether "took no side" is a fair reading of Sen. Schatz.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-027
+    topic_key: "position/warren"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "The Washington Sun, December 15, 2026, reported that Sen. Elizabeth Warren (MA) had no position yet on an AI committee, and quoted the senator that the committee Sen. Warren sits on is \"already in the middle of an AI investigation\"."
+    dispute_note: ""
+    sources:
+      - url: "https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee"
+        title: "Democrats Fight Internal War Over Regulating Artificial Intelligence"
+        date: "2026-12-15"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee Senate Democrats'
+      search_scope: "Web search (December 25, 2026)."
+      included_sources:
+        - url: "https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-027 from The Take Economy.
+      Claim: "The Washington Sun, December 15, 2026, reported that Sen. Elizabeth Warren (MA) had no position yet on an AI committee, and quoted the senator that the committee Sen. Warren sits on is \"already in the middle of an AI investigation\"."
+      Run these exact searches first: 'AI committee Senate Democrats'.
+      Scope: Web search (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the exact words and the reported position.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-028
+    topic_key: "record/science-ten-bills"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "On June 25, 2026 the House Science, Space, and Technology Committee passed ten AI bills, H.R. 2385 and H.R. 5584 among them."
+    dispute_note: ""
+    sources:
+      - url: "https://science.house.gov/2026/6/chairman-babin-applauds-committee-passage-of-bipartisan-ai-legislation"
+        title: "Chairman Babin Applauds Committee Passage of Bipartisan AI Legislation"
+        date: "2026-06-25"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee existing committee held hearing on AI voted on AI bill sent to the full House or Senate'
+      search_scope: "Official sites only (December 25, 2026). First found by a separate search the same day."
+      included_sources:
+        - url: "https://science.house.gov/2026/6/chairman-babin-applauds-committee-passage-of-bipartisan-ai-legislation"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-028 from The Take Economy.
+      Claim: "On June 25, 2026 the House Science, Space, and Technology Committee passed ten AI bills, H.R. 2385 and H.R. 5584 among them."
+      Run these exact searches first: 'AI committee existing committee held hearing on AI voted on AI bill sent to the full House or Senate'.
+      Scope: Official sites only (December 25, 2026). First found by a separate search the same day.
+      Prioritize primary records over copies and summaries.
+      Check specifically: the date, the count of ten, and that both bills are in it.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-029
+    topic_key: "record/sres-918"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "On September 29, 2026 Sen. Ruben Gallego (AZ) introduced S. Res. 918, to create a Senate select committee on AI. It was referred to the Senate Committee on Rules and Administration, whose list of legislation showed no later action as of December 29, 2026."
+    dispute_note: ""
+    sources:
+      - url: "https://www.govinfo.gov/app/details/BILLS-119sres918is"
+        title: "S. Res. 918, 119th Congress"
+        date: "2026-09-29"
+        tier: "primary"
+        note: ""
+      - url: "https://www.rules.senate.gov/hearings/legislation"
+        title: "Senate Committee on Rules and Administration, Legislation"
+        date: ""
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee select committee'
+      search_scope: "Official sites only (December 25, 2026)."
+      included_sources:
+        - url: "https://www.govinfo.gov/app/details/BILLS-119sres918is"
+        - url: "https://www.rules.senate.gov/hearings/legislation"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-029 from The Take Economy.
+      Claim: "On September 29, 2026 Sen. Ruben Gallego (AZ) introduced S. Res. 918, to create a Senate select committee on AI. It was referred to the Senate Committee on Rules and Administration, whose list of legislation showed no later action as of December 29, 2026."
+      Run these exact searches first: 'AI committee select committee'.
+      Scope: Official sites only (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the resolution's purpose and its latest action today.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-030
+    topic_key: "record/science-hearing"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "On December 1, 2026 the Research and Technology Subcommittee of the House Science, Space, and Technology Committee held a hearing on AI."
+    dispute_note: ""
+    sources:
+      - url: "https://science.house.gov/2026/12/research-and-technology-subcommittee-hearing-innovation-at-work"
+        title: "Research and Technology Subcommittee Hearing - Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery"
+        date: "2026-12-01"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee existing committee held hearing on AI voted on AI bill sent to the full House or Senate'
+      search_scope: "Official sites only (December 25, 2026). First found by a separate search the same day."
+      included_sources:
+        - url: "https://science.house.gov/2026/12/research-and-technology-subcommittee-hearing-innovation-at-work"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-030 from The Take Economy.
+      Claim: "On December 1, 2026 the Research and Technology Subcommittee of the House Science, Space, and Technology Committee held a hearing on AI."
+      Run these exact searches first: 'AI committee existing committee held hearing on AI voted on AI bill sent to the full House or Senate'.
+      Scope: Official sites only (December 25, 2026). First found by a separate search the same day.
+      Prioritize primary records over copies and summaries.
+      Check specifically: the date and the body that held it.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-031
+    topic_key: "record/hr-5584"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "The House passed H.R. 5584 on December 14, 2026. As of its last bill status record it was in the Senate and not law."
+    dispute_note: ""
+    sources:
+      - url: "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5584.xml"
+        title: "Bill status, H.R. 5584, 119th Congress"
+        date: ""
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee existing committee held hearing on AI voted on AI bill sent to the full House or Senate'
+      search_scope: "Official sites; the status record was opened by bill number (December 25, 2026)."
+      included_sources:
+        - url: "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5584.xml"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-031 from The Take Economy.
+      Claim: "The House passed H.R. 5584 on December 14, 2026. As of its last bill status record it was in the Senate and not law."
+      Run these exact searches first: 'AI committee existing committee held hearing on AI voted on AI bill sent to the full House or Senate'.
+      Scope: Official sites; the status record was opened by bill number (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the bill's latest action today.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-032
+    topic_key: "report/obernolte-cnn"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "CNN reported on September 18, 2026 that Rep. Jay Obernolte (CA) had asked the House's Republican leaders for a special AI committee and that they did not approve it. CNN also cited a senior leadership aide it did not name: they did not proceed because leaders felt the 2024 task force had done what it set out to do, and existing committees had its recommendations."
+    dispute_note: ""
+    sources:
+      - url: "https://lieu.house.gov/media-center/in-the-news/one-lawmaker-had-plan-tackle-ai-house-gop-leaders-said-no"
+        title: "One lawmaker had a plan to tackle AI. House GOP leaders said no"
+        date: "2026-09-18"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - '"One lawmaker had a plan to tackle AI. House GOP leaders said no" CNN'
+      search_scope: "Web search and official sites (December 25, 2026)."
+      included_sources:
+        - url: "https://lieu.house.gov/media-center/in-the-news/one-lawmaker-had-plan-tackle-ai-house-gop-leaders-said-no"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-032 from The Take Economy.
+      Claim: "CNN reported on September 18, 2026 that Rep. Jay Obernolte (CA) had asked the House's Republican leaders for a special AI committee and that they did not approve it. CNN also cited a senior leadership aide it did not name: they did not proceed because leaders felt the 2024 task force had done what it set out to do, and existing committees had its recommendations."
+      Run these exact searches first: '"One lawmaker had a plan to tackle AI. House GOP leaders said no" CNN'.
+      Scope: Web search and official sites (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: what CNN says was asked, who is quoted, and the aide's reason.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-033
+    topic_key: "list/positions"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "These people are on the record on creating a congressional committee whose main job is AI, in searches run on December 25 and 29, 2026. For one: the 66 signers of the December 15 letter; Sens. Gallego, Luján, Hickenlooper, Slotkin, Van Hollen, Kelly, Heinrich and Booker; and Reps. Bill Foster (IL), reported on September 9 as \"advocating for the new select committee\", Nathaniel Moran (TX), who would \"fully support an AI select committee\", and Don Beyer (VA), who joined the push and said \"We don't absolutely have to have a select committee\". Against one: Reps. Guthrie, Pallone and Ruiz and Sens. Cruz and Hawley. No side taken in the words found: Sens. Schumer, Sanders, Wyden, Warren and Schatz and Rep. Jeffries, and Rep. Zoe Lofgren (CA), who said \"The subject matter jurisdiction of the committees can't be changed\" and who, Punchbowl reported, \"left room for combining AI oversight responsibilities but said duties to legislate should stay where they are\". Rep. Ted Lieu (CA) was pushing for one in September and by December 15 had \"backed away from the idea\", Punchbowl reported. The lists are the people found, not a count of Congress."
+    dispute_note: ""
+    sources:
+      - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        title: "Joint Select Committee on AI Letter"
+        date: "2026-12-15"
+        tier: "primary"
+        note: ""
+      - url: "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/"
+        title: "WHAT THEY ARE SAYING: Support for Slotkin's Joint Select Committee on Artificial Intelligence"
+        date: "2026-12-14"
+        tier: "primary"
+        note: ""
+      - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+        title: "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it"
+        date: "2026-11-20"
+        tier: "reporting"
+        note: ""
+      - url: "https://www.nextgov.com/artificial-intelligence/2026/09/democrats-mull-creating-select-ai-committee-if-they-win-house/415885/"
+        title: "Democrats mull creating a select AI committee if they win the House"
+        date: "2026-09-09"
+        tier: "reporting"
+        note: ""
+      - url: "https://www.washingtonsun.com/technology/house-new-ai-caucus"
+        title: "The House’s New AI Caucus Has Big Ambitions — And Divisions"
+        date: "2026-11-23"
+        tier: "reporting"
+        note: ""
+      - url: "https://punchbowl.news/article/tech/house-ai-january-plans/"
+        title: "Punchbowl News on House AI plans for January"
+        date: "2026-12-15"
+        tier: "reporting"
+        note: ""
+      - url: "https://punchbowl.news/article/tech/mistrust-hill-ai-leaders-grows/"
+        title: "Punchbowl News on mistrust of AI leaders on the Hill"
+        date: "2026-12-16"
+        tier: "reporting"
+        note: ""
+      - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
+        title: "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI"
+        date: "2026-12-14"
+        tier: "primary"
+        note: ""
+      - url: "https://thenextweb.com/news/joint-ai-committee-senate-democrats-slotkin-house"
+        title: "The Next Web report on the joint AI committee vote"
+        date: "2026-12-11"
+        tier: "reporting"
+        note: ""
+      - url: "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+        title: "Scoop: House Dems lobby Jeffries for AI select committee"
+        date: "2026-12-14"
+        tier: "reporting"
+        note: ""
+      - url: "https://news.bgov.com/texas-brief/schumer-mum-as-calls-mount-for-an-ai-select-panel-in-the-senate"
+        title: "Schumer Mum as Calls Mount for an AI Select Panel in the Senate"
+        date: "2026-12-15"
+        tier: "reporting"
+        note: ""
+      - url: "https://wjla.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt"
+        title: "Congress split on whether it should have a bipartisan AI committee"
+        date: "2026-12-16"
+        tier: "reporting"
+        note: ""
+      - url: "https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee"
+        title: "Democrats Fight Internal War Over Regulating Artificial Intelligence"
+        date: "2026-12-15"
+        tier: "reporting"
+        note: ""
+      - url: "https://www.washingtonsun.com/congress/senate-democrats-ai-proposal-lands-with-a-thud"
+        title: "Senate Democrats’ AI Proposal Lands With a Thud"
+        date: "2026-12-11"
+        tier: "reporting"
+        note: ""
+      - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+        title: "9-9-2026 AI Select Committee Letter"
+        date: "2026-09-09"
+        tier: "primary"
+        note: ""
+      - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+        title: "Luján Calls on Senate Leadership to Establish Bipartisan Select Committee on AI"
+        date: "2026-09-28"
+        tier: "primary"
+        note: ""
+      - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        title: "Dear Colleague Letter & Proposed Rules Change (Joint Select Committee on AI)"
+        date: "2026-12-02"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'Congress has been asked for an AI committee and has not created one.'
+        - 'Congress does not need a new AI committee, because existing committees can do the work.'
+        - 'AI committee Congress'
+      search_scope: "Web search and official sites (December 25, 2026), and a second search by the fact-check session (December 29, 2026)."
+      included_sources:
+        - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        - url: "https://www.slotkin.senate.gov/2026/12/14/what-they-are-saying-support-for-slotkins-joint-select-committee-on-artificial-intelligence/"
+        - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+        - url: "https://www.nextgov.com/artificial-intelligence/2026/09/democrats-mull-creating-select-ai-committee-if-they-win-house/415885/"
+        - url: "https://www.washingtonsun.com/technology/house-new-ai-caucus"
+        - url: "https://punchbowl.news/article/tech/house-ai-january-plans/"
+        - url: "https://punchbowl.news/article/tech/mistrust-hill-ai-leaders-grows/"
+        - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21315"
+        - url: "https://thenextweb.com/news/joint-ai-committee-senate-democrats-slotkin-house"
+        - url: "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+        - url: "https://news.bgov.com/texas-brief/schumer-mum-as-calls-mount-for-an-ai-select-panel-in-the-senate"
+        - url: "https://wjla.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt"
+        - url: "https://www.washingtonsun.com/congress/democrats-struggle-artificial-intelligence-plan-legislation-committee"
+        - url: "https://www.washingtonsun.com/congress/senate-democrats-ai-proposal-lands-with-a-thud"
+        - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+        - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+        - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-033 from The Take Economy.
+      Claim: "These people are on the record on creating a congressional committee whose main job is AI, in searches run on December 25 and 29, 2026. For one: the 66 signers of the December 15 letter; Sens. Gallego, Luján, Hickenlooper, Slotkin, Van Hollen, Kelly, Heinrich and Booker; and Reps. Bill Foster (IL), reported on September 9 as \"advocating for the new select committee\", Nathaniel Moran (TX), who would \"fully support an AI select committee\", and Don Beyer (VA), who joined the push and said \"We don't absolutely have to have a select committee\". Against one: Reps. Guthrie, Pallone and Ruiz and Sens. Cruz and Hawley. No side taken in the words found: Sens. Schumer, Sanders, Wyden, Warren and Schatz and Rep. Jeffries, and Rep. Zoe Lofgren (CA), who said \"The subject matter jurisdiction of the committees can't be changed\" and who, Punchbowl reported, \"left room for combining AI oversight responsibilities but said duties to legislate should stay where they are\". Rep. Ted Lieu (CA) was pushing for one in September and by December 15 had \"backed away from the idea\", Punchbowl reported. The lists are the people found, not a count of Congress."
+      Run these exact searches first: 'Congress has been asked for an AI committee and has not created one.', 'Congress does not need a new AI committee, because existing committees can do the work.', 'AI committee Congress'.
+      Scope: Web search and official sites (December 25, 2026), and a second search by the fact-check session (December 29, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: each name's placement, and the entry for Rep. Lofgren.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-034
+    topic_key: "count/formal-requests"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Members of Congress formally asked for an AI committee at least five times between September 9 and December 15, 2026: the letters of Sens. Gallego and Luján, S. Res. 918, Sen. Slotkin's proposal, and the House letter of December 15."
+    dispute_note: ""
+    sources:
+      - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+        title: "9-9-2026 AI Select Committee Letter"
+        date: "2026-09-09"
+        tier: "primary"
+        note: ""
+      - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+        title: "Luján Calls on Senate Leadership to Establish Bipartisan Select Committee on AI"
+        date: "2026-09-28"
+        tier: "primary"
+        note: ""
+      - url: "https://www.govinfo.gov/app/details/BILLS-119sres918is"
+        title: "S. Res. 918, 119th Congress"
+        date: "2026-09-29"
+        tier: "primary"
+        note: ""
+      - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        title: "Dear Colleague Letter & Proposed Rules Change (Joint Select Committee on AI)"
+        date: "2026-12-02"
+        tier: "primary"
+        note: ""
+      - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        title: "Joint Select Committee on AI Letter"
+        date: "2026-12-15"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee asked Congress for an AI committee refused or not answered or not created'
+      search_scope: "Official sites only (December 25, 2026)."
+      included_sources:
+        - url: "https://www.gallego.senate.gov/wp-content/uploads/2026/09/9-9-2026-AI-Select-Committee-Letter.pdf"
+        - url: "https://www.lujan.senate.gov/newsroom/press-releases/lujan-calls-on-senate-leadership-to-establish-bipartisan-select-committee-on-ai/"
+        - url: "https://www.govinfo.gov/app/details/BILLS-119sres918is"
+        - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-034 from The Take Economy.
+      Claim: "Members of Congress formally asked for an AI committee at least five times between September 9 and December 15, 2026: the letters of Sens. Gallego and Luján, S. Res. 918, Sen. Slotkin's proposal, and the House letter of December 15."
+      Run these exact searches first: 'AI committee asked Congress for an AI committee refused or not answered or not created'.
+      Scope: Official sites only (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: that the five are separate requests.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-035
+    topic_key: "search/none-found"
+    type: "search_result"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Searches run on December 25 and again on December 29, 2026 found no vote by the full House, the full Senate or a committee of either on creating an AI committee, no record of one being created, no answer by Senate leaders to the September letters, no answer to the December 15 House letter, no statement by Sen. John Thune (SD) on the question, and no number for the December 9 caucus vote. Punchbowl says Sen. Slotkin got \"most Senate Democrats\" to endorse the idea. It gives no number. Politico, The Hill and Semafor could not be opened on December 29, and some pages are behind paywalls."
+    dispute_note: ""
+    sources:
+      - url: "https://www.govinfo.gov/app/details/BILLS-119sres918is"
+        title: "S. Res. 918, 119th Congress"
+        date: "2026-09-29"
+        tier: "primary"
+        note: ""
+      - url: "https://www.rules.senate.gov/hearings/legislation"
+        title: "Senate Committee on Rules and Administration, Legislation"
+        date: ""
+        tier: "primary"
+        note: ""
+      - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+        title: "Slotkin Statement on the Advancement of her Joint Select Committee on AI"
+        date: "2026-12-10"
+        tier: "primary"
+        note: ""
+      - url: "https://punchbowl.news/article/tech/mistrust-hill-ai-leaders-grows/"
+        title: "Punchbowl News on mistrust of AI leaders on the Hill"
+        date: "2026-12-16"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'AI committee asked Congress for an AI committee refused or not answered or not created'
+        - 'AI committee leaders backing a committee scheduled vote rules change'
+      search_scope: "Official sites, and web search for the names (December 25 and 29, 2026). A result of \"none found\" does not show that none exists."
+      included_sources:
+        - url: "https://www.govinfo.gov/app/details/BILLS-119sres918is"
+        - url: "https://www.rules.senate.gov/hearings/legislation"
+        - url: "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+        - url: "https://punchbowl.news/article/tech/mistrust-hill-ai-leaders-grows/"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-035 from The Take Economy.
+      Claim: "Searches run on December 25 and again on December 29, 2026 found no vote by the full House, the full Senate or a committee of either on creating an AI committee, no record of one being created, no answer by Senate leaders to the September letters, no answer to the December 15 House letter, no statement by Sen. John Thune (SD) on the question, and no number for the December 9 caucus vote. Punchbowl says Sen. Slotkin got \"most Senate Democrats\" to endorse the idea. It gives no number. Politico, The Hill and Semafor could not be opened on December 29, and some pages are behind paywalls."
+      Run these exact searches first: 'AI committee asked Congress for an AI committee refused or not answered or not created', 'AI committee leaders backing a committee scheduled vote rules change'.
+      Scope: Official sites, and web search for the names (December 25 and 29, 2026). A result of "none found" does not show that none exists.
+      Prioritize primary records over copies and summaries.
+      Check specifically: each of the six again today, and the word on the vote.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-036
+    topic_key: "clip/slotkin"
+    type: "factual_check"
+    status: verified
+    checked_by: Claude, fact-check session, 2026-12-30
+    disputed_by: []
+    text: "At an Axios Live event on December 8, 2026, from 44:52 to 46:11 of the recording, Sen. Elissa Slotkin (MI) said of an AI committee: \"we need to treat it as seriously as our predecessors treated nuclear energy and nuclear weapons back in the '40s\". Sen. Slotkin answered the objections of committee chairs in an Axios interview of December 20, 2026, from 10:00 to 12:14. The first recording runs 1:23:48. Just before the clip Sen. Slotkin says \"we're moving forward. It's good.\"; just after, the interviewer asks \"What committee chairs who are pretty jealous in guarding their turf are going to be the most opposed to this?\""
+    dispute_note: ""
+    sources:
+      - url: "https://www.youtube.com/watch?v=4ACPAgKH4X0"
+        title: "Axios Live event with Sen. Elissa Slotkin"
+        date: "2026-12-08"
+        tier: "primary"
+        note: ""
+      - url: "https://www.youtube.com/watch?v=eTgipIsUErc"
+        title: "Axios interview with Sen. Elissa Slotkin"
+        date: "2026-12-20"
+        tier: "primary"
+        note: ""
+      - url: "https://www.axios.com/2026/12/09/axios-live-sen-elissa-slotkin-pushes-for-immediate-congressional-action-on-ai-safety"
+        title: "Axios Live: Sen. Elissa Slotkin pushes for immediate congressional action on AI safety"
+        date: "2026-12-09"
+        tier: "reporting"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'Slotkin AI committee interview video'
+      search_scope: "Web search (December 25, 2026). The second recording is linked from an Axios story."
+      included_sources:
+        - url: "https://www.youtube.com/watch?v=4ACPAgKH4X0"
+        - url: "https://www.youtube.com/watch?v=eTgipIsUErc"
+        - url: "https://www.axios.com/2026/12/09/axios-live-sen-elissa-slotkin-pushes-for-immediate-congressional-action-on-ai-safety"
+      excluded_noise: ""
+      verified_date: '2026-12-30'
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-036 from The Take Economy.
+      Claim: "At an Axios Live event on December 8, 2026, from 44:52 to 46:11 of the recording, Sen. Elissa Slotkin (MI) said of an AI committee: \"we need to treat it as seriously as our predecessors treated nuclear energy and nuclear weapons back in the '40s\". Sen. Slotkin answered the objections of committee chairs in an Axios interview of December 20, 2026, from 10:00 to 12:14. The first recording runs 1:23:48. Just before the clip Sen. Slotkin says \"we're moving forward. It's good.\"; just after, the interviewer asks \"What committee chairs who are pretty jealous in guarding their turf are going to be the most opposed to this?\""
+      Run these exact searches first: 'Slotkin AI committee interview video'.
+      Scope: Web search (December 25, 2026). The second recording is linked from an Axios story.
+      Prioritize primary records over copies and summaries.
+      Check specifically: a person listens: the words, the lines before and after, the start and the end.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-037
+    topic_key: "clip/guthrie"
+    type: "factual_check"
+    status: verified
+    checked_by: Claude, fact-check session, 2026-12-30
+    disputed_by: []
+    text: "In a Fox Business interview posted by the House Energy and Commerce Committee on December 17, 2026, from 0:17 to 1:16, Rep. Brett Guthrie (KY) said of a new AI committee: \"I'm not opposed to the objective we're trying to get to\", \"it'll take them a year to meet, to get reports, to report\" and \"the proper way to do it, to get it done quicker and better, is through the committees of jurisdiction\". At 3:36 Rep. Guthrie said: \"if you just create another structure that sounds good, and you have meetings, it's just more for publicity.\" The recording runs 4:12, and Fox Business's own copy runs 4:35. Just before the clip the host says \"Joining me now is someone who is opposing that committee, House Energy and Commerce Committee Chairman Brett Guthrie.\"; just after, \"Well, can I ask you about at least some of what they want to do though?\""
+    dispute_note: ""
+    sources:
+      - url: "https://www.youtube.com/watch?v=3Ef2XjTLVJw"
+        title: "Rep. Brett Guthrie on Fox Business"
+        date: "2026-12-17"
+        tier: "primary"
+        note: ""
+      - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21326"
+        title: "Chairman Guthrie interview transcript, Fox Business"
+        date: "2026-12-17"
+        tier: "primary"
+        note: ""
+      - url: "https://www.foxbusiness.com/video/6409836999112"
+        title: "Fox Business interview with Rep. Brett Guthrie"
+        date: "2026-12-17"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'Guthrie AI committee interview video'
+      search_scope: "The recording is on the committee's own release (December 25, 2026)."
+      included_sources:
+        - url: "https://www.youtube.com/watch?v=3Ef2XjTLVJw"
+        - url: "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21326"
+        - url: "https://www.foxbusiness.com/video/6409836999112"
+      excluded_noise: ""
+      verified_date: '2026-12-30'
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-037 from The Take Economy.
+      Claim: "In a Fox Business interview posted by the House Energy and Commerce Committee on December 17, 2026, from 0:17 to 1:16, Rep. Brett Guthrie (KY) said of a new AI committee: \"I'm not opposed to the objective we're trying to get to\", \"it'll take them a year to meet, to get reports, to report\" and \"the proper way to do it, to get it done quicker and better, is through the committees of jurisdiction\". At 3:36 Rep. Guthrie said: \"if you just create another structure that sounds good, and you have meetings, it's just more for publicity.\" The recording runs 4:12, and Fox Business's own copy runs 4:35. Just before the clip the host says \"Joining me now is someone who is opposing that committee, House Energy and Commerce Committee Chairman Brett Guthrie.\"; just after, \"Well, can I ask you about at least some of what they want to do though?\""
+      Run these exact searches first: 'Guthrie AI committee interview video'.
+      Scope: The recording is on the committee's own release (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: a person listens: the words, the lines before and after, the start and the end.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-038
+    topic_key: "clip/jeffries"
+    type: "factual_check"
+    status: verified
+    checked_by: Claude, fact-check session, 2026-12-30
+    disputed_by: []
+    text: "At a press briefing on December 11, 2026, from 20:27 to 21:56, Rep. Hakeem Jeffries (NY) said: \"we'll have a conversation amongst ourselves about the best path forward\". On September 14, 2026, asked about supporting an AI committee, Rep. Jeffries said: \"We're focused on the substance, not the process\", from 0:30 to 1:04 of that recording. The December 11 recording runs 22:46. Just before the clip Rep. Jeffries says \"our commitment to end the reckless and costly war of choice in Iran.\"; just after, \"I look forward to having a conversation with leader Schumer about the path forward that the Senate plans to pursue\"."
+    dispute_note: ""
+    sources:
+      - url: "https://www.youtube.com/watch?v=fXD2Y1Hx2w4"
+        title: "Rep. Hakeem Jeffries press briefing"
+        date: "2026-12-11"
+        tier: "primary"
+        note: ""
+      - url: "https://www.youtube.com/watch?v=eAiQf0tjjME"
+        title: "Rep. Hakeem Jeffries, posted by Forbes"
+        date: "2026-09-14"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'Hakeem Jeffries press conference December 11 2026'
+      search_scope: "YouTube search by date (December 25, 2026)."
+      included_sources:
+        - url: "https://www.youtube.com/watch?v=fXD2Y1Hx2w4"
+        - url: "https://www.youtube.com/watch?v=eAiQf0tjjME"
+      excluded_noise: ""
+      verified_date: '2026-12-30'
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-038 from The Take Economy.
+      Claim: "At a press briefing on December 11, 2026, from 20:27 to 21:56, Rep. Hakeem Jeffries (NY) said: \"we'll have a conversation amongst ourselves about the best path forward\". On September 14, 2026, asked about supporting an AI committee, Rep. Jeffries said: \"We're focused on the substance, not the process\", from 0:30 to 1:04 of that recording. The December 11 recording runs 22:46. Just before the clip Rep. Jeffries says \"our commitment to end the reckless and costly war of choice in Iran.\"; just after, \"I look forward to having a conversation with leader Schumer about the path forward that the Senate plans to pursue\"."
+      Run these exact searches first: 'Hakeem Jeffries press conference December 11 2026'.
+      Scope: YouTube search by date (December 25, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: a person listens: the words, the lines before and after, the start, the end and the question.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-039
+    topic_key: "disclosure/anthropic"
+    type: "factual_check"
+    status: verified
+    checked_by: "Colin Mattis (the gifts, and who makes Claude); Claude, fact-check session (who did what), 2026-12-30"
+    disputed_by: []
+    text: "Anthropic announced gifts of $20 million on February 12, 2026 and another $20 million on July 21, 2026 to Public First Action, a group that spends on AI politics. Anthropic makes Claude. For this take, Gemini and Claude each ran a search; Gemini built the first 11 claims, and separate Claude sessions checked them; Claude searched the official records and wrote the page and its other claims, and a separate Claude session checks those."
+    dispute_note: ""
+    sources:
+      - url: "https://www.anthropic.com/news/donate-public-first-action"
+        title: "Anthropic is donating $20 million to Public First Action"
+        date: "2026-02-12"
+        tier: "primary"
+        note: ""
+      - url: "https://www.anthropic.com/news/donation-public-first-action"
+        title: "Anthropic is donating another $20 million to Public First Action"
+        date: "2026-07-21"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'Anthropic Public First Action donation'
+      search_scope: "The two announcements were found through a tracker of election reports, not by this search (December 25, 2026). Who did what comes from this take's own work records."
+      included_sources:
+        - url: "https://www.anthropic.com/news/donate-public-first-action"
+        - url: "https://www.anthropic.com/news/donation-public-first-action"
+      excluded_noise: ""
+      verified_date: '2026-12-30'
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-039 from The Take Economy.
+      Claim: "Anthropic announced gifts of $20 million on February 12, 2026 and another $20 million on July 21, 2026 to Public First Action, a group that spends on AI politics. Anthropic makes Claude. For this take, Gemini and Claude each ran a search; Gemini built the first 11 claims, and separate Claude sessions checked them; Claude searched the official records and wrote the page and its other claims, and a separate Claude session checks those."
+      Run these exact searches first: 'Anthropic Public First Action donation'.
+      Scope: The two announcements were found through a tracker of election reports, not by this search (December 25, 2026). Who did what comes from this take's own work records.
+      Prioritize primary records over copies and summaries.
+      Check specifically: both amounts, both dates, and that each link opens the announcement it names; someone other than Claude reads this one.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-040
+    topic_key: "disclosure/ai-makers"
+    type: "factual_check"
+    status: verified
+    checked_by: "Colin Mattis (who makes each tool); Claude, fact-check session (that both were used), 2026-12-30"
+    disputed_by: []
+    text: "Google makes Gemini, and Anthropic makes Claude. Both tools were used in the research for this take."
+    dispute_note: ""
+    sources:
+      - url: "https://gemini.google/overview/"
+        title: "What is Gemini and how it works"
+        date: ""
+        tier: "primary"
+        note: ""
+      - url: "https://www.anthropic.com/news/introducing-claude"
+        title: "Introducing Claude"
+        date: "2023-03-14"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'Google Gemini overview'
+        - 'Anthropic company page Claude AI built by Anthropic'
+      search_scope: "Each maker's own pages (December 29, 2026)."
+      included_sources:
+        - url: "https://gemini.google/overview/"
+        - url: "https://www.anthropic.com/news/introducing-claude"
+      excluded_noise: ""
+      verified_date: '2026-12-30'
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-040 from The Take Economy.
+      Claim: "Google makes Gemini, and Anthropic makes Claude. Both tools were used in the research for this take."
+      Run these exact searches first: 'Google Gemini overview', 'Anthropic company page Claude AI built by Anthropic'.
+      Scope: Each maker's own pages (December 29, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: that each page shows its company makes the tool; someone other than Claude reads this one.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-041
+    topic_key: "record/committee-powers"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "Three of the formal requests for an AI committee ask for one with power over legislation: S. Res. 918 (September 29, 2026) lets its select committee \"report legislation\" referred to it; Sen. Elissa Slotkin's proposal (December 2) asks for a joint select committee \"with full legislative authority\"; and the House letter (December 15), which backs that proposal, describes a committee \"with legislative power\". Axios reported that on December 14 Rep. Raul Ruiz (CA) said \"Energy & Commerce is going to keep the AI jurisdiction\" and argued that a select committee would not \"have the authority to put bills together\". Axios doesn't say which proposal the remark was about. These three requests ask for a committee that would have that authority. The power has to be granted: Riddick's Senate Procedure says a joint committee \"has no legislative authority\" unless the law or resolution that creates it gives it that authority, and House Practice says most of the select committees created to study matters with a view toward legislative action \"lacked authority to report legislation\", though several were given it. As of December 29, 2026 no AI committee had been created."
+    dispute_note: ""
+    sources:
+      - url: "https://www.govinfo.gov/content/pkg/BILLS-119sres918is/html/BILLS-119sres918is.htm"
+        title: "S. Res. 918, 119th Congress, full text"
+        date: "2026-09-29"
+        tier: "primary"
+        note: ""
+      - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        title: "Dear Colleague Letter & Proposed Rules Change (Joint Select Committee on AI)"
+        date: "2026-12-02"
+        tier: "primary"
+        note: "The rule text attached to the letter spells the power out: \"authority to develop legislation for expedited consideration by relevant committees or for expedited consideration by the full bodies\"."
+      - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        title: "Joint Select Committee on AI Letter"
+        date: "2026-12-15"
+        tier: "primary"
+        note: ""
+      - url: "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+        title: "Scoop: House Dems lobby Jeffries for AI select committee"
+        date: "2026-12-14"
+        tier: "reporting"
+        note: ""
+      - url: "https://riddick.gpo.gov/documents/Joint%20Committees.pdf"
+        title: "Joint Committees"
+        date: ""
+        tier: "primary"
+        note: ""
+      - url: "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-118/pdf/GPO-HPRACTICE-118-12.pdf"
+        title: "House Practice, chapter 11, Committees"
+        date: ""
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'joint committee legislative authority Riddick Senate Procedure'
+        - 'House Practice select committees authority to report legislation'
+        - 'S. Res. 918 select committee artificial intelligence report legislation'
+      search_scope: "The text of the resolution, the proposal, the House letter, the Axios story and the official House and Senate procedure books, read on December 29, 2026. For the last sentence, web searches on December 29, 2026 for any AI committee created by either chamber."
+      included_sources:
+        - url: "https://www.govinfo.gov/content/pkg/BILLS-119sres918is/html/BILLS-119sres918is.htm"
+        - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        - url: "https://axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+        - url: "https://riddick.gpo.gov/documents/Joint%20Committees.pdf"
+        - url: "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-118/pdf/GPO-HPRACTICE-118-12.pdf"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-041 from The Take Economy.
+      Claim: "Three of the formal requests for an AI committee ask for one with power over legislation: S. Res. 918 (September 29, 2026) lets its select committee \"report legislation\" referred to it; Sen. Elissa Slotkin's proposal (December 2) asks for a joint select committee \"with full legislative authority\"; and the House letter (December 15), which backs that proposal, describes a committee \"with legislative power\". Axios reported that on December 14 Rep. Raul Ruiz (CA) said \"Energy & Commerce is going to keep the AI jurisdiction\" and argued that a select committee would not \"have the authority to put bills together\". Axios doesn't say which proposal the remark was about. These three requests ask for a committee that would have that authority. The power has to be granted: Riddick's Senate Procedure says a joint committee \"has no legislative authority\" unless the law or resolution that creates it gives it that authority, and House Practice says most of the select committees created to study matters with a view toward legislative action \"lacked authority to report legislation\", though several were given it. As of December 29, 2026 no AI committee had been created."
+      Run these exact searches first: 'joint committee legislative authority Riddick Senate Procedure', 'House Practice select committees authority to report legislation', 'S. Res. 918 select committee artificial intelligence report legislation'.
+      Scope: The text of the resolution, the proposal, the House letter, the Axios story and the official House and Senate procedure books, read on December 29, 2026. For the last sentence, web searches on December 29, 2026 for any AI committee created by either chamber.
+      Prioritize primary records over copies and summaries.
+      Check specifically: sections 4(b) and 5(a)(9) of the resolution; the words in the letter and the proposal; what Axios says Rep. Ruiz was talking about; and whether S. Res. 918 was adopted before the 119th Congress ended on January 3, 2027.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-042
+    topic_key: "record/committee-jurisdiction"
+    type: "factual_check"
+    status: verified
+    checked_by: "Claude, fact-check session, 2026-12-29"
+    disputed_by: []
+    text: "The Associated Press reported on November 20, 2026, in a story on Sen. John Hickenlooper's (CO) proposal for an AI select committee, that Sen. Ted Cruz (TX) said a plan to take the AI issue out of the senator's committee and others \"makes no sense.\" Sen. Hickenlooper's letter of November 19 says the committee \"could complement the work of our other relevant committees\". S. Res. 918 says nothing in it takes away any standing committee's existing jurisdiction. The House letter of December 15 says the committee would work \"in tandem with, not in competition with, the other committees with jurisdiction over AI\". Sen. Elissa Slotkin's proposal of December 2 does not say whether existing committees would keep theirs."
+    dispute_note: ""
+    sources:
+      - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+        title: "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it"
+        date: "2026-11-20"
+        tier: "reporting"
+        note: ""
+      - url: "https://www.hickenlooper.senate.gov/wp-content/uploads/2026/11/Hickenlooper-AI-Leadership-Letter.pdf"
+        title: "Letter from Sen. John Hickenlooper to Sens. Schumer and Van Hollen on a Select Committee on AI"
+        date: "2026-11-19"
+        tier: "primary"
+        note: ""
+      - url: "https://www.govinfo.gov/content/pkg/BILLS-119sres918is/html/BILLS-119sres918is.htm"
+        title: "S. Res. 918, 119th Congress, full text"
+        date: "2026-09-29"
+        tier: "primary"
+        note: ""
+      - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        title: "Joint Select Committee on AI Letter"
+        date: "2026-12-15"
+        tier: "primary"
+        note: ""
+      - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+        title: "Dear Colleague Letter & Proposed Rules Change (Joint Select Committee on AI)"
+        date: "2026-12-02"
+        tier: "primary"
+        note: ""
+    repro_search:
+      exact_queries:
+        - 'S. Res. 918 select committee artificial intelligence jurisdiction standing committee'
+        - 'Hickenlooper letter select committee AI November 19 2026'
+      search_scope: "The text of the letters, the resolution and the proposal, and the AP story, read on December 29, 2026."
+      included_sources:
+        - url: "https://www.wsls.com/news/politics/2026/11/20/senator-proposes-select-committee-on-ai-as-democrats-hope-to-move-quickly-to-regulate-it/"
+        - url: "https://www.hickenlooper.senate.gov/wp-content/uploads/2026/11/Hickenlooper-AI-Leadership-Letter.pdf"
+        - url: "https://www.govinfo.gov/content/pkg/BILLS-119sres918is/html/BILLS-119sres918is.htm"
+        - url: "https://houlahan.house.gov/uploadedfiles/joint_select_committee_on_ai_letter.pdf"
+        - url: "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf"
+      excluded_noise: ""
+      verified_date: "2026-12-29"
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-042 from The Take Economy.
+      Claim: "The Associated Press reported on November 20, 2026, in a story on Sen. John Hickenlooper's (CO) proposal for an AI select committee, that Sen. Ted Cruz (TX) said a plan to take the AI issue out of the senator's committee and others \"makes no sense.\" Sen. Hickenlooper's letter of November 19 says the committee \"could complement the work of our other relevant committees\". S. Res. 918 says nothing in it takes away any standing committee's existing jurisdiction. The House letter of December 15 says the committee would work \"in tandem with, not in competition with, the other committees with jurisdiction over AI\". Sen. Elissa Slotkin's proposal of December 2 does not say whether existing committees would keep theirs."
+      Run these exact searches first: 'S. Res. 918 select committee artificial intelligence jurisdiction standing committee', 'Hickenlooper letter select committee AI November 19 2026'.
+      Scope: The text of the letters, the resolution and the proposal, and the AP story, read on December 29, 2026.
+      Prioritize primary records over copies and summaries.
+      Check specifically: section 4(b)(2) of the resolution word for word; the words in both letters; which proposal the AP story is about; and whether Sen. Slotkin's proposal says anything about jurisdiction.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-043
+    topic_key: "disclosure/anthropic-ceo"
+    type: "factual_check"
+    status: verified
+    checked_by: "Colin Mattis (the gift in the amended filing); Claude, fact-check session (filing versions and wording), 2026-12-30"
+    disputed_by: []
+    text: "A Federal Election Commission filing by the super PAC Public First lists a contribution of $1,000,000 from Dario Amodei, CEO of Anthropic PBC, received on May 4, 2026."
+    dispute_note: ""
+    sources:
+      - url: "https://docquery.fec.gov/cgi-bin/forms/C00930503/2020830/"
+        title: "Public First, FEC Form 3X, April 1 to June 30, 2026, amended"
+        date: "2026-10-13"
+        tier: "primary"
+        note: "Schedule A. Amends the report filed July 15, 2026, which shows the same entry on page 6."
+    repro_search:
+      exact_queries:
+        - 'Public First super PAC FEC Dario Amodei contribution May 2026'
+      search_scope: "The filing was found through a link in a Washington Examiner report of July 16, 2026, and the amended version in the FEC's list of filings (December 30, 2026)."
+      included_sources:
+        - url: "https://docquery.fec.gov/cgi-bin/forms/C00930503/2020830/"
+      excluded_noise: ""
+      verified_date: '2026-12-30'
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-043 from The Take Economy.
+      Claim: "A Federal Election Commission filing by the super PAC Public First lists a contribution of $1,000,000 from Dario Amodei, CEO of Anthropic PBC, received on May 4, 2026."
+      Run these exact searches first: 'Public First super PAC FEC Dario Amodei contribution May 2026'.
+      Scope: The filing was found through a link in a Washington Examiner report of July 16, 2026, and the amended version in the FEC's list of filings (December 30, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the name, employer, amount and date in Schedule A, and whether a later filing changes them; someone other than Claude reads this one.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.
+
+  - id: CLM-AI-044
+    topic_key: "disclosure/ai-company-staff"
+    type: "factual_check"
+    status: verified
+    checked_by: "Colin Mattis (the six amounts and employers); Claude, fact-check session (the sum, the dates and the wording), 2026-12-30"
+    disputed_by: []
+    text: "Public First's amended Federal Election Commission filing for April to June 2026 lists contributions totaling $2,154,900 from five people, other than Anthropic's chief executive, who list Anthropic PBC as their employer, and one of $250,000 from a person who lists Google DeepMind."
+    dispute_note: ""
+    sources:
+      - url: "https://docquery.fec.gov/cgi-bin/forms/C00930503/2020830/"
+        title: "Public First, FEC Form 3X, April 1 to June 30, 2026, amended"
+        date: "2026-10-13"
+        tier: "primary"
+        note: "Schedule A. The five amounts: $5,000, $250,000, $500,000, $400,000 and $999,900. Amends the report filed July 15, 2026."
+    repro_search:
+      exact_queries:
+        - 'Public First super PAC FEC Schedule A Anthropic Google DeepMind employer contributions 2026'
+      search_scope: "The filing was found through a link in a Washington Examiner report of July 16, 2026, and the amended version in the FEC's list of filings (December 30, 2026)."
+      included_sources:
+        - url: "https://docquery.fec.gov/cgi-bin/forms/C00930503/2020830/"
+      excluded_noise: ""
+      verified_date: '2026-12-30'
+    challenge_prompt: |
+      Independently fact-check claim CLM-AI-044 from The Take Economy.
+      Claim: "Public First's amended Federal Election Commission filing for April to June 2026 lists contributions totaling $2,154,900 from five people, other than Anthropic's chief executive, who list Anthropic PBC as their employer, and one of $250,000 from a person who lists Google DeepMind."
+      Run these exact searches first: 'Public First super PAC FEC Schedule A Anthropic Google DeepMind employer contributions 2026'.
+      Scope: The filing was found through a link in a Washington Examiner report of July 16, 2026, and the amended version in the FEC's list of filings (December 30, 2026).
+      Prioritize primary records over copies and summaries.
+      Check specifically: the employers and amounts in Schedule A, the sum of the five, and whether a later filing changes them; someone other than Claude reads this one.
+      Return: (1) evidence for the claim, with URLs and dates, (2) evidence against it or missing context, with URLs and dates, and (3) your own verdict in neutral wording.
+      Then compare. The Take Economy marks this claim: verified. Say whether your evidence supports that, and where it does not.

@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "x-jerry-moran-cuba-2026-12-22",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "post",
+    "title": "Post on X",
+    "author": [
+      {
+        "literal": "Senator Jerry Moran"
+      }
+    ],
+    "container-title": "X",
+    "URL": "https://x.com/JerryMoran/status/2135566012325961835",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Senator Jerry Moran",
+    "kind": "elected"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://x.com/JerryMoran/status/2135566012325961835"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "There is no indication that Cuba poses an imminent threat to the U.S. Until a case has been made that Cuba directly threatens the safety of Americans, military action should not occur (without Congressional authorization).",
+      "restated": "Sen. Jerry Moran (KS) posts on X on December 22, 2026, before the strike, about military action in Cuba.",
+      "keywords": [
+        "Jerry Moran",
+        "imminent"
+      ]
+    }
+  ]
+}

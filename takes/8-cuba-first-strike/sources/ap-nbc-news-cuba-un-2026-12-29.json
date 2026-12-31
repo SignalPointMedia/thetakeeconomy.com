@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "ap-nbc-news-cuba-un-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "AP story on the US and Cuba at the United Nations, on NBC News",
+    "author": [
+      {
+        "literal": "The Associated Press"
+      }
+    ],
+    "container-title": "NBC News",
+    "URL": "https://www.nbcnews.com/news/us-news/us-cuba-spar-air-strikes-united-nations-rcna616973",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Associated Press, on NBC News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.nbcnews.com/news/us-news/us-cuba-spar-air-strikes-united-nations-rcna616973"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Cuba has denied the allegations, and the U.S. has not provided evidence that the island nation posed an imminent threat.",
+      "restated": "AP writes this about the President's words on drones.",
+      "keywords": [
+        "imminent threat",
+        "evidence"
+      ]
+    }
+  ]
+}

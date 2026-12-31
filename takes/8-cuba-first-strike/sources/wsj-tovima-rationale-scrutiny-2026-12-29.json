@@ -1,0 +1,66 @@
+{
+  "record_version": "0.1",
+  "id": "wsj-tovima-rationale-scrutiny-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Trump's Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny - The Wall Street Journal, on To Vima",
+    "author": [
+      {
+        "literal": "Alexander Ward, Vera Bergengruen and Ian Lovett, The Wall Street Journal"
+      }
+    ],
+    "container-title": "To Vima",
+    "URL": "https://www.tovima.com/wsj/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Wall Street Journal, on To Vima",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.tovima.com/wsj/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Some pieces of U.S. intelligence suggest Cuba acquired hundreds of fully assembled drones from Russia and Iran, but that information—as well as concrete details about their capabilities—wasn't conclusive, other officials said.",
+      "restated": "Reports what some U.S. intelligence suggests, and that unnamed officials call it not conclusive.",
+      "keywords": [
+        "drones",
+        "Russia",
+        "Iran"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "A U.S. official said the drones-and-missiles case was the core of certain White House memos in recent weeks, providing a legal justification for why the president needed to use his Article II constitutional powers to launch an attack without congressional authorization.",
+      "restated": "Reports, from an unnamed U.S. official, the legal ground in White House memos.",
+      "keywords": [
+        "Article II",
+        "White House memos",
+        "Congress"
+      ]
+    }
+  ]
+}

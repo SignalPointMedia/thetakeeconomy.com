@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "upi-yahoo-cuba-self-defense-2026-05-18",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Cuba defends self-defense right amid report it obtained military drones - UPI, on Yahoo News Canada",
+    "author": [
+      {
+        "literal": "Macarena Hermosilla, UPI"
+      }
+    ],
+    "container-title": "UPI, on Yahoo News Canada",
+    "URL": "https://ca.news.yahoo.com/cuba-defends-self-defense-amid-170535818.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          18
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "UPI, on Yahoo News Canada",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://ca.news.yahoo.com/cuba-defends-self-defense-amid-170535818.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The Cuban government has not explicitly denied acquiring military equipment.",
+      "restated": "UPI states this in its own words after the May 2026 Axios report.",
+      "keywords": [
+        "Cuba",
+        "drones"
+      ]
+    }
+  ]
+}

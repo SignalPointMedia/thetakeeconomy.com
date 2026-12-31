@@ -1,0 +1,112 @@
+{
+  "record_version": "0.1",
+  "id": "reuters-wtvb-israeli-intelligence-cuba-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Exclusive-Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters, on WTVB",
+    "author": [
+      {
+        "literal": "Erin Banco, Gram Slattery, Reuters"
+      }
+    ],
+    "container-title": "Reuters, on WTVB",
+    "URL": "https://wtvbam.com/2026/12/29/exclusive-trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Reuters, on WTVB",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://wtvbam.com/2026/12/29/exclusive-trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people with direct knowledge of the matter.",
+      "restated": "Reuters reports this of President Donald Trump.",
+      "keywords": [
+        "Israeli intelligence",
+        "Iran",
+        "drones"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "Two of the people said that the intelligence suggested that one of the targets could be Trump's Mar-a-Lago residence in Florida.",
+      "restated": "Reuters reports this, citing two unnamed people.",
+      "keywords": [
+        "Mar-a-Lago",
+        "Israeli intelligence"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "US intelligence reporting over the last year has not corroborated the original Israeli report",
+      "restated": "Reuters reports this, citing two other unnamed people.",
+      "keywords": [
+        "US intelligence",
+        "corroborated"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "US intelligence indicates that Cuba has attempted to acquire technology from Iran but it does not confirm drone delivery or that Iran planned to use those drones to attack the US.",
+      "restated": "Reuters reports this of US intelligence.",
+      "keywords": [
+        "US intelligence",
+        "Iran",
+        "drones"
+      ]
+    },
+    {
+      "id": "A5",
+      "verbatim": "Reuters could not determine what role, if any, the Israeli intelligence played in Trump's decision to attack an alleged drone factory in Havana on Monday.",
+      "restated": "Reuters states the limit of its report.",
+      "keywords": [
+        "Israeli intelligence",
+        "decision"
+      ]
+    },
+    {
+      "id": "A6",
+      "verbatim": "intelligence reports suggest that Cuba has acquired attack drones from Iran and that Cuban military officials have consulted with Iranian advisers on asymmetrical drone warfare for a potential conflict with the United States.",
+      "restated": "Reuters quotes a July 2026 State Department report.",
+      "keywords": [
+        "State Department",
+        "Iran",
+        "drones"
+      ]
+    },
+    {
+      "id": "A7",
+      "verbatim": "never spoke to President Trump about any threat from Cuba, nor was any such threat known to Prime Minister Netanyahu",
+      "restated": "Reuters quotes the office of Benjamin Netanyahu, Israel's prime minister in 2025.",
+      "keywords": [
+        "Netanyahu",
+        "Israeli intelligence"
+      ]
+    }
+  ]
+}

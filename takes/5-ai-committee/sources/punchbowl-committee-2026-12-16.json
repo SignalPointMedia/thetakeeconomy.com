@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "punchbowl-committee-2026-12-16",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Punchbowl News on mistrust of AI leaders on the Hill",
+    "author": [
+      {
+        "literal": "Punchbowl News"
+      }
+    ],
+    "publisher": "Punchbowl News",
+    "URL": "https://punchbowl.news/article/tech/mistrust-hill-ai-leaders-grows/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Punchbowl News",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Punchbowl News",
+    "url": "https://punchbowl.news/article/tech/mistrust-hill-ai-leaders-grows/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Sen. Slotkin got most Senate Democrats to endorse a joint committee. Rep. Lofgren left room to combine AI oversight, and said duties to legislate should stay where they are."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "anthropic-donation-2026-07-21",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Anthropic is donating another $20 million to Public First Action",
+    "author": [
+      {
+        "literal": "Anthropic"
+      }
+    ],
+    "publisher": "anthropic.com",
+    "URL": "https://www.anthropic.com/news/donation-public-first-action",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Anthropic",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "anthropic.com",
+    "url": "https://www.anthropic.com/news/donation-public-first-action"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Anthropic says it is giving an additional $20 million to Public First Action, for a total of $40 million."
+    }
+  ]
+}

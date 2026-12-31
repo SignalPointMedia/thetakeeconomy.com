@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "kmuw-kansas-delegation-cuba-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Kansas delegation demands accountability from Trump about Cuba decisions - KMUW (Kansas Reflector, by Morgan Chilson)",
+    "author": [
+      {
+        "literal": "Morgan Chilson, Kansas Reflector"
+      }
+    ],
+    "container-title": "KMUW",
+    "URL": "https://www.kmuw.org/politics/2026-12-29/kansas-delegation-demands-accountability-from-trump-about-cuba-decisions",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "KMUW",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.kmuw.org/politics/2026-12-29/kansas-delegation-demands-accountability-from-trump-about-cuba-decisions"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "it’s important for the president, for the administration, to present to Congress the evidence of an imminent threat",
+      "restated": "Quotes Sen. Jerry Moran (KS), who spoke to reporters in Topeka on December 28, 2026.",
+      "keywords": [
+        "Jerry Moran",
+        "evidence"
+      ]
+    }
+  ]
+}

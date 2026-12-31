@@ -1,0 +1,57 @@
+{
+  "record_version": "0.1",
+  "id": "fec-public-first-2026-10-13",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "report",
+    "title": "Public First, FEC Form 3X, April 1 to June 30, 2026, amended",
+    "author": [
+      {
+        "literal": "Public First"
+      }
+    ],
+    "publisher": "Federal Election Commission",
+    "URL": "https://docquery.fec.gov/cgi-bin/forms/C00930503/2020830/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          13
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Public First",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "fec.gov",
+    "url": "https://docquery.fec.gov/cgi-bin/forms/C00930503/2020830/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Schedule A lists $1,000,000 received on May 4, 2026 from Dario Amodei, CEO of Anthropic PBC."
+    },
+    {
+      "id": "A2",
+      "restated": "Schedule A lists five other people with Anthropic PBC as employer ($5,000, $250,000, $500,000, $400,000 and $999,900; $2,154,900 in all) and one with Google DeepMind ($250,000)."
+    }
+  ]
+}

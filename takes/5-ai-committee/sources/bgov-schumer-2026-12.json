@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "bgov-schumer-2026-12",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Schumer Mum as Calls Mount for an AI Select Panel in the Senate",
+    "author": [
+      {
+        "literal": "Bloomberg Government"
+      }
+    ],
+    "publisher": "Bloomberg Government",
+    "URL": "https://news.bgov.com/texas-brief/schumer-mum-as-calls-mount-for-an-ai-select-panel-in-the-senate",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Bloomberg Government",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Bloomberg Government",
+    "url": "https://news.bgov.com/texas-brief/schumer-mum-as-calls-mount-for-an-ai-select-panel-in-the-senate"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Asked where he stands on an AI select committee, Sen. Schumer repeatedly declined to say."
+    }
+  ]
+}

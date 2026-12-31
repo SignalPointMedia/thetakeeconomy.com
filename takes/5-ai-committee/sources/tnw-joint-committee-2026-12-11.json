@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "tnw-joint-committee-2026-12-11",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "The Next Web report on the joint AI committee vote",
+    "author": [
+      {
+        "literal": "The Next Web"
+      }
+    ],
+    "publisher": "The Next Web",
+    "URL": "https://thenextweb.com/news/joint-ai-committee-senate-democrats-slotkin-house",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Next Web",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "The Next Web",
+    "url": "https://thenextweb.com/news/joint-ai-committee-senate-democrats-slotkin-house"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Incoming Senate Democrats voted for a joint AI committee. Sen. Hawley called it too bureaucratic and would prefer a commitment to vote on AI bills."
+    }
+  ]
+}

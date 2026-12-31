@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "turkiye-today-cuba-drone-experts-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Experts say drones in Trump's Cuba photos small, crude, unlikely to reach US",
+    "author": [
+      {
+        "literal": "Türkiye Today newsroom"
+      }
+    ],
+    "container-title": "Türkiye Today",
+    "URL": "https://www.turkiyetoday.com/world/experts-say-drones-in-trumps-cuba-photos-small-crude-unlikely-to-reach-us-3235466",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Türkiye Today",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.turkiyetoday.com/world/experts-say-drones-in-trumps-cuba-photos-small-crude-unlikely-to-reach-us-3235466"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Experts say drones in Trump's Cuba photos small, crude, unlikely to reach US",
+      "restated": "Headline of a story that collects what experts said about the drone photos.",
+      "keywords": [
+        "drone range",
+        "experts"
+      ]
+    }
+  ]
+}

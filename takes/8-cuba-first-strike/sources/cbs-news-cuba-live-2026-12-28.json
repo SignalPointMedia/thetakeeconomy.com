@@ -58,6 +58,24 @@
       "keywords": [
         "State Department"
       ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "President Trump explained in his press conference this morning that last night's action was a one-time strike to eliminate the imminent threat of an attack drone manufacturing facility in Cuba, just 90 miles from the U.S.,",
+      "restated": "Quotes Speaker of the House Mike Johnson (LA).",
+      "keywords": [
+        "Mike Johnson",
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "said he had a missed call from Rubio at 2:05 a.m. and a text from him at 1:53 a.m.",
+      "restated": "CBS News retells Sen. Mark Warner (VA), interviewed on CNN.",
+      "keywords": [
+        "Mark Warner",
+        "Marco Rubio"
+      ]
     }
   ]
 }

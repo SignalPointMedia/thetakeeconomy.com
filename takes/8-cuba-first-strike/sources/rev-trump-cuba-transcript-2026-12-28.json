@@ -147,6 +147,103 @@
         "Congress",
         "Marco Rubio"
       ]
+    },
+    {
+      "id": "A13",
+      "verbatim": "what evidence do you have that A, this was an imminent threat and that these weapons were sophisticated?",
+      "restated": "At 1:10:08, a reporter asks President Donald Trump this.",
+      "keywords": [
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A14",
+      "verbatim": "It was large. Very large and the weapons were highly sophisticated",
+      "restated": "At 56:19, President Donald Trump speaks of the amount and kind of weapons.",
+      "keywords": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "A15",
+      "verbatim": "Why not go all the way?",
+      "restated": "At 1:01:50, a reporter asks Secretary of State Marco Rubio this, and then says \"Regime change.\"",
+      "keywords": [
+        "Marco Rubio",
+        "regime change"
+      ]
+    },
+    {
+      "id": "A16",
+      "verbatim": "The fact that they would possess weapons capable of threatening the United States and American citizens of the nature of these weapons was unacceptable.",
+      "restated": "At 41:20, Secretary of State Marco Rubio says this.",
+      "keywords": [
+        "Marco Rubio",
+        "weapons"
+      ]
+    },
+    {
+      "id": "A17",
+      "verbatim": "The president doesn't just have the power. He has the obligation to protect this country from any threats that it faces against its national interest or its national security.",
+      "restated": "At 40:28, Secretary of State Marco Rubio says this.",
+      "keywords": [
+        "Marco Rubio",
+        "authority"
+      ]
+    },
+    {
+      "id": "A18",
+      "verbatim": "This is a separate branch, as you know, and we can do what we have to do to protect our country.",
+      "restated": "At 1:03:41, President Donald Trump says this when asked about Congress.",
+      "keywords": [
+        "Congress",
+        "authority"
+      ]
+    },
+    {
+      "id": "A19",
+      "verbatim": "You're using them to knock out ships going down the sea lanes.",
+      "restated": "At 56:19, President Donald Trump says this right after naming torpedoes.",
+      "keywords": [
+        "torpedoes",
+        "sea lanes"
+      ]
+    },
+    {
+      "id": "A20",
+      "verbatim": "It was a direct threat to our homeland under the principles of our renewed and strengthened Monroe Doctrine.",
+      "restated": "At 34:32, President Donald Trump says this.",
+      "keywords": [
+        "Monroe Doctrine",
+        "threat"
+      ]
+    },
+    {
+      "id": "A21",
+      "verbatim": "Did you feel any pressure to get this done before Democrats take control of Congress and potentially limit your authority?",
+      "restated": "At 1:03:37, a reporter asks President Donald Trump this.",
+      "keywords": [
+        "Congress",
+        "authority"
+      ]
+    },
+    {
+      "id": "A22",
+      "verbatim": "struck the weapons facility at 01:57 Eastern Time.",
+      "restated": "At 49:51, Gen. Dan Caine gives the time of the strike.",
+      "keywords": [
+        "Dan Caine",
+        "time of the strike"
+      ]
+    },
+    {
+      "id": "A23",
+      "verbatim": "No, it had no impact on us. This is a separate branch, as you know, and we can do what we have to do to protect our country.",
+      "restated": "President Donald Trump answers a question on timing and control of Congress.",
+      "keywords": [
+        "Donald Trump",
+        "Congress"
+      ]
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "axios-live-slotkin-2026-12-09",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Axios Live: Sen. Elissa Slotkin pushes for immediate congressional action on AI safety",
+    "author": [
+      {
+        "literal": "Axios"
+      }
+    ],
+    "publisher": "Axios",
+    "URL": "https://www.axios.com/2026/12/09/axios-live-sen-elissa-slotkin-pushes-for-immediate-congressional-action-on-ai-safety",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Axios",
+    "kind": "news-outlet",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "Axios",
+    "url": "https://www.axios.com/2026/12/09/axios-live-sen-elissa-slotkin-pushes-for-immediate-congressional-action-on-ai-safety"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "At an Axios event on December 8, Sen. Slotkin called on Congress to treat AI \"as seriously as our predecessors treated nuclear energy and nuclear weapons back in the '40s\"."
+    }
+  ]
+}

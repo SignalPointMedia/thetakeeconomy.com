@@ -1,0 +1,65 @@
+{
+  "record_version": "0.1",
+  "id": "youtube-ec-guthrie-2026-12-17",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "motion_picture",
+    "title": "Rep. Brett Guthrie on Fox Business",
+    "author": [
+      {
+        "literal": "House Energy and Commerce Committee"
+      }
+    ],
+    "container-title": "House Energy and Commerce Committee",
+    "publisher": "YouTube",
+    "URL": "https://www.youtube.com/watch?v=3Ef2XjTLVJw",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "House Energy and Commerce Committee",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "video",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=3Ef2XjTLVJw",
+    "clips": [
+      {
+        "id": "C1",
+        "start": 17,
+        "end": 76,
+        "label": "Rep. Guthrie on a new AI committee"
+      }
+    ],
+    "duration_seconds": 252
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "clip": "C1",
+      "restated": "Rep. Guthrie on a new AI committee, in the speaker’s own words.",
+      "verbatim": "it’ll take them a year to meet, to get reports, to report"
+    }
+  ]
+}

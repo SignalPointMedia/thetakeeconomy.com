@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "energycommerce-guthrie-fox-2026-12-17",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Chairman Guthrie interview transcript, Fox Business",
+    "author": [
+      {
+        "literal": "House Committee on Energy and Commerce"
+      }
+    ],
+    "publisher": "energycommerce.house.gov",
+    "URL": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21326",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Representative Brett Guthrie (KY)",
+    "kind": "elected",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "energycommerce.house.gov",
+    "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21326"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "Rep. Guthrie says a standalone select committee would take \"a year to meet, to get reports, to report\", and that the better way is through the committees of jurisdiction."
+    }
+  ]
+}

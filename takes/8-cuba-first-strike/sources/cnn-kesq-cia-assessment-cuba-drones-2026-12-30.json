@@ -1,0 +1,82 @@
+{
+  "record_version": "0.1",
+  "id": "cnn-kesq-cia-assessment-cuba-drones-2026-12-30",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump's justification for strikes - CNN, on KESQ",
+    "author": [
+      {
+        "literal": "Kylie Atwood, Natasha Bertrand, Zachary Cohen, CNN"
+      }
+    ],
+    "container-title": "CNN, on KESQ",
+    "URL": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/30/exclusive-recent-cia-assessment-about-cuban-drone-capability-calls-into-question-trumps-justification-for-strikes/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CNN, on KESQ",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/30/exclusive-recent-cia-assessment-about-cuban-drone-capability-calls-into-question-trumps-justification-for-strikes/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US and that some within the Cuban government were wary of trying to develop long-range drone capability, three sources familiar with the intelligence told CNN.",
+      "restated": "CNN reports this, citing three unnamed sources.",
+      "keywords": [
+        "CIA",
+        "range",
+        "drones"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "President Trump’s decisive action against Cuba’s offensive drone program swiftly removed a looming threat to the American homeland and our people.",
+      "restated": "Quotes an unnamed US official answering CNN.",
+      "keywords": [
+        "US official",
+        "threat"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "The CIA declined to comment.",
+      "restated": "CNN states this.",
+      "keywords": [
+        "CIA"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "While Russia has previously sent some attack drones to the Cubans",
+      "restated": "CNN reports this, citing two unnamed sources.",
+      "keywords": [
+        "Russia",
+        "drones"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "govinfo-sres918",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "S. Res. 918, 119th Congress",
+    "author": [
+      {
+        "literal": "U.S. Senate"
+      }
+    ],
+    "publisher": "govinfo.gov",
+    "URL": "https://www.govinfo.gov/app/details/BILLS-119sres918is",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "U.S. Senate",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "govinfo.gov",
+    "url": "https://www.govinfo.gov/app/details/BILLS-119sres918is"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "The text and record of S. Res. 918, a Senate resolution to create a select committee on AI."
+    }
+  ]
+}

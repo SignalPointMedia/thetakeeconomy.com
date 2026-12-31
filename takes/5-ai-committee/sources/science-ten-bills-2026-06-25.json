@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "science-ten-bills-2026-06-25",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Chairman Babin Applauds Committee Passage of Bipartisan AI Legislation",
+    "author": [
+      {
+        "literal": "House Committee on Science, Space, and Technology"
+      }
+    ],
+    "publisher": "science.house.gov",
+    "URL": "https://science.house.gov/2026/6/chairman-babin-applauds-committee-passage-of-bipartisan-ai-legislation",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          25
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "House Committee on Science, Space, and Technology",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "science.house.gov",
+    "url": "https://science.house.gov/2026/6/chairman-babin-applauds-committee-passage-of-bipartisan-ai-legislation"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "The committee passed ten AI bills on June 25, 2026, H.R. 2385 and H.R. 5584 among them."
+    }
+  ]
+}

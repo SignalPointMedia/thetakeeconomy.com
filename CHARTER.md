@@ -1,6 +1,6 @@
 # The Take Economy — Editorial Charter
 
-**Status:** CANONICAL (approved 2026-11-04 by Colin Mattis; amended 2026-11-10, C-06)
+**Status:** CANONICAL (approved 2026-11-04 by Colin Mattis; amended 2026-11-10, C-06; amended 2026-12-30, C-22 and C-34)
 **Owner (root composer):** Colin Mattis
 **Steward (Voice I):** the webmaster — any session running `ops/tte-webmaster`
 **Source of the promises:** the public landing page at https://thetakeeconomy.com (repo `SignalPointMedia/thetakeeconomy.com`) and `ARCHITECTURE.md` in this repo.
@@ -51,7 +51,7 @@ If an item here conflicts with `ARCHITECTURE.md`, the charter wins on what reade
 |---|---|---|---|
 | C-20 | Read, watch, or listen, chosen per box. | Each box offers only the modes it can actually deliver. Mode switching is per box, not site-wide. | P2 (read-only boxes are acceptable before P2) |
 | C-21 | Scroll turns the page. | Scroll down = next page, up = previous; pages are live HTML with real links. | P1 (in progress) |
-| C-22 | Issues worth collecting. | Each issue publishes complete, with a volume/number and a permanent URL. Issues are not drip-fed as a feed. | now |
+| C-22 | Magazines worth collecting. A magazine covers one topic and has a number and a permanent URL. It holds Dossiers, and each Dossier covers one take. A magazine or a Dossier can go up before it is finished, as long as the page says plainly what is still to come. Everything that is up has passed the checks that apply to it, and each addition is dated. | The magazine page shows its number, sits at its permanent URL, and lists its Dossiers. Each unfinished page carries a visible line naming what is still to come. Everything shown passes every other `now` item. Each addition shows the date it went up. | now |
 | C-23 | Fast and findable. | Issue pages are static HTML with title, description, Open Graph, and JSON-LD per issue and per box. | now |
 | C-24 | The page doesn't jump around while you read. | Cumulative Layout Shift < 0.1 on issue pages. Nothing reflows mid-visit unless the reader triggers it (`ARCHITECTURE.md` §5.2). | now |
 
@@ -63,7 +63,7 @@ If an item here conflicts with `ARCHITECTURE.md`, the charter wins on what reade
 | C-31 | The algorithm is a box you can see. | An algorithm box on the index lists the signals and how sizes are computed. | P3 (read-only) |
 | C-32 | You can adjust it. | Reader-tunable controls in the algorithm box. | P5 |
 | C-33 | We list every signal we collect. | Collected signals are exactly the ones listed publicly: time on story, mode choice, zoom interactions, issue completion. Until P3, the site collects none of them. | now |
-| C-34 | No third-party trackers, no cross-site tracking. | No third-party analytics, ad, or tracking scripts on any page. Every third-party embed (YouTube, Spotify, Instagram, TikTok) is click-to-load: a static thumbnail until the reader presses play, with no third-party request before then. YouTube uses `youtube-nocookie.com` (ruling O-1). | now |
+| C-34 | No third-party trackers, no cross-site tracking. | No third-party analytics, ad, or tracking scripts on any page. Every third-party embed (YouTube, Spotify, Instagram, TikTok, Facebook) is click-to-load: a static thumbnail, or for a post its quoted words and link, until the reader presses, with no third-party request before then. The page says which site the press loads from. YouTube uses `youtube-nocookie.com` (ruling O-1). | now |
 | C-35 | Reader-facing AI generation is off. | AI authoring is for editors only. Readers never trigger generation (`ARCHITECTURE.md` §6). | now |
 
 ---
@@ -86,3 +86,5 @@ This charter is CANONICAL once approved. Voices (agents, Claude, Perplexity) res
 |---|---|---|
 | 2026-11-04 | Initial charter approved with rulings O-1 to O-3 as recommended | Colin Mattis |
 | 2026-11-10 | Added C-06 (neutral voice), enforced by `scripts/tte_cite.py` and the `tte-check` workflow. Requested by Colin. | Colin Mattis, by merging the amendment PR |
+| 2026-12-30 | Added Facebook posts to the click-to-load embeds in C-34. | Colin Mattis, by merging the amendment PR |
+| 2026-12-30 | Changed C-22: a magazine or a Dossier can go up before it is finished, if the page says what is still to come. It used to say each issue publishes complete. Requested by Colin on 2026-12-29. | Colin Mattis, by merging the amendment PR |

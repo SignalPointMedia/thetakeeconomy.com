@@ -1,0 +1,125 @@
+{
+  "record_version": "0.1",
+  "id": "cbs-news-cuba-live-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Cuba Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes - CBS News",
+    "author": [
+      {
+        "literal": "Caroline Linton, Joe Walsh, Kaia Hubbard, CBS News"
+      }
+    ],
+    "container-title": "CBS News",
+    "URL": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CBS News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The president was clear during his press conference. He didn't have a red-hot letter of something being done in the next hour. He was going to take action to prevent that from happening",
+      "restated": "Quotes Mike Waltz, US ambassador to the United Nations, speaking to CNN.",
+      "keywords": [
+        "Mike Waltz",
+        "imminent"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "the regime refused to stop.",
+      "restated": "Quotes Mike Waltz saying this after saying that the US asked Cuba to stop expanding its drone program.",
+      "keywords": [
+        "Mike Waltz",
+        "warning"
+      ]
+    },
+    {
+      "id": "A3",
+      "verbatim": "The White House has not provided proof of an imminent threat from Cuba.",
+      "restated": "CBS News states this in its own words, December 29, 1:41 PM.",
+      "keywords": [
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A4",
+      "verbatim": "acquired nor developed offensive weapons to attack United States territory, nor will it do so in the future.",
+      "restated": "Quotes Ernesto Soberón Guzmán, Cuba's representative to the United Nations.",
+      "keywords": [
+        "Cuba",
+        "United Nations"
+      ]
+    },
+    {
+      "id": "A5",
+      "verbatim": "utterly groundless.",
+      "restated": "Quotes Fu Cong, China's representative to the United Nations, on the US charge that China uses Cuba for intelligence operations.",
+      "keywords": [
+        "China",
+        "listening posts"
+      ]
+    },
+    {
+      "id": "A6",
+      "verbatim": "no negotiation or structured dialogue",
+      "restated": "Quotes Carlos Fernández de Cossío, Cuba's deputy foreign minister, on X.",
+      "keywords": [
+        "Fernández de Cossío",
+        "talks"
+      ]
+    },
+    {
+      "id": "A7",
+      "verbatim": "There has been communication between the two sides, as there always has been and as is natural, since Cuba is willing to resolve differences through dialogue.",
+      "restated": "Quotes the same post.",
+      "keywords": [
+        "Fernández de Cossío",
+        "communication"
+      ]
+    },
+    {
+      "id": "A8",
+      "verbatim": "on Monday after the U.S. military strike on Havana, according to a U.S. official and a source familiar.",
+      "restated": "CBS News reports the time of Secretary Marco Rubio's call with Raúl Guillermo Rodríguez Castro.",
+      "keywords": [
+        "Marco Rubio",
+        "call"
+      ]
+    },
+    {
+      "id": "A9",
+      "verbatim": "remain postured to defend U.S. Naval Station Guantanamo Bay and the U.S. Embassy should the Government of Cuba escalate the situation.",
+      "restated": "Quotes President Donald Trump's letter to Congress.",
+      "keywords": [
+        "letter to Congress"
+      ]
+    }
+  ]
+}

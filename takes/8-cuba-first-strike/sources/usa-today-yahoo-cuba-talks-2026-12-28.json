@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "usa-today-yahoo-cuba-talks-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Trump wanted Cuba's billions. When talks failed, he sent F-35s - USA TODAY, on Yahoo News Canada",
+    "author": [
+      {
+        "literal": "Michael Collins, Kim Hjelmgaard, USA TODAY"
+      }
+    ],
+    "container-title": "USA TODAY, on Yahoo News Canada",
+    "URL": "https://ca.news.yahoo.com/trump-wanted-cubas-billions-talks-221540237.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "USA TODAY, on Yahoo News Canada",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://ca.news.yahoo.com/trump-wanted-cubas-billions-talks-221540237.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The discussions collapsed when Cuba refused to yield to their demands.",
+      "restated": "Reports this of talks earlier in 2026 on an economic deal involving ports, energy, mining and tourism.",
+      "keywords": [
+        "talks",
+        "economic demands"
+      ]
+    }
+  ]
+}

@@ -19,6 +19,20 @@
 <link rel="stylesheet" href="../fonts.css" />
 <link rel="stylesheet" href="../prospectus.css" />
 <link rel="stylesheet" href="./trust.css" />
+<style>
+/* "Replace this image": only on pictures made with AI. It takes no space of its own, so nothing on a page moves. */
+.rti{box-sizing:border-box;font-family:'IBM Plex Mono','Jost',ui-monospace,monospace;font-size:11px;line-height:14px;font-weight:500;letter-spacing:.04em;text-transform:none;text-decoration:none;white-space:nowrap;background:#14110F;color:#F6F1E7!important;border:1px solid #F6F1E7}
+.rti:hover{background:#F6F1E7;color:#14110F!important}
+.rti:focus-visible{outline:2px solid #E2B552;outline-offset:2px}
+/* a cover: in the empty margin beside the ruler */
+.cover>.rti{position:absolute;right:20px;bottom:14px;writing-mode:vertical-rl;padding:10px 9px}
+@media (max-width:719px){.cover>.rti{right:0;border-right:0}}
+/* a framed picture: in its corner */
+.tte-plate{position:relative}
+.tte-plate>.rti{position:absolute;right:0;bottom:0;padding:8px 10px;border-width:1px 0 0 1px}
+/* an ordinary page: under the picture */
+.fig-rti{display:inline-block;padding:14px 16px;margin-top:10px}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -87,7 +101,7 @@
         <div class="stat"><b>100&ndash;1000T</b><span>Estimated total effective stock of public text</span></div>
       </div>
       <figure class="fig">
-        <a href="./digital-shadow.jpg"><img src="./digital-shadow.jpg" width="1600" height="893" loading="lazy" alt="Your Digital Shadow: The Trillion-Token AI Scale infographic" /></a>
+        <a href="./digital-shadow.jpg"><img src="./digital-shadow.jpg" width="1600" height="893" loading="lazy" alt="Your Digital Shadow: The Trillion-Token AI Scale infographic" /></a><a class="rti fig-rti" href="../../replace-this-image/#digital-shadow">Replace this image</a>
         <figcaption class="note">A figure illustrating the massive scale of human data behind modern AI, not a measurable individual &ldquo;contribution.&rdquo;</figcaption>
       </figure>
 
@@ -124,7 +138,7 @@
         <div class="ruling"><h3>U.S. Copyright Office</h3><span class="tag tag--alt">Fact-dependent</span><p>Noncommercial research is likely fair use; pirated commercial use is not.</p></div>
       </div>
       <figure class="fig fig--narrow">
-        <a href="./fair-use-framework.jpg"><img src="./fair-use-framework.jpg" width="900" height="1613" loading="lazy" alt="The AI Fair Use Framework: 2025 Legal and Regulatory Landscape infographic" /></a>
+        <a href="./fair-use-framework.jpg"><img src="./fair-use-framework.jpg" width="900" height="1613" loading="lazy" alt="The AI Fair Use Framework: 2025 Legal and Regulatory Landscape infographic" /></a><a class="rti fig-rti" href="../../replace-this-image/#fair-use">Replace this image</a>
         <figcaption class="note note--ink">The framework as a three-tier structure: judicial outcomes, the four-factor analysis, and data provenance.</figcaption>
       </figure>
       <div class="split split--even">

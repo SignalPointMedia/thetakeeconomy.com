@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "cibercuba-russia-denies-axios-2026-05-21",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "The Kremlin denies that Cuba has purchased 300 military drones from Russia and Iran - CiberCuba",
+    "author": [
+      {
+        "literal": "CiberCuba Editorial Team"
+      }
+    ],
+    "container-title": "CiberCuba",
+    "URL": "https://en.cibercuba.com/noticias/2026-05-21-u1-e199370-s27061-nid329918-kremlin-niega-cuba-comprado-300-drones-militares",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "CiberCuba",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://en.cibercuba.com/noticias/2026-05-21-u1-e199370-s27061-nid329918-kremlin-niega-cuba-comprado-300-drones-militares"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "The Russian Ministry of Foreign Affairs denied on Thursday the report from the American media",
+      "restated": "Reports the ministry's answer to Axios.",
+      "keywords": [
+        "Russia",
+        "Axios",
+        "denial"
+      ]
+    }
+  ]
+}

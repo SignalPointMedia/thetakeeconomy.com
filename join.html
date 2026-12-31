@@ -11,7 +11,7 @@
 <meta property="og:title" content="The roadmap back to reality">
 <meta property="og:description" content="A free membership in a site that holds one issue still long enough to judge it. Notifications now; calm, moderated talk next; your own takes later.">
 <meta property="og:url" content="https://thetakeeconomy.com/join.html">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&amp;display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0;background:#14110F}
 a{color:#14110F}a:hover{color:#7A5A0E}
@@ -83,6 +83,18 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 .form .field input{font:16px 'IBM Plex Sans',system-ui,sans-serif;padding:9px 10px;border:1.5px solid #14110F;background:#fff;color:#14110F}
 .form .note{font-size:13.5px;line-height:1.45;color:#3F3A33}
 .form button{align-self:flex-start}
+/* "Replace this image": only on pictures made with AI. It takes no space of its own, so nothing on a page moves. */
+.rti{box-sizing:border-box;font-family:'IBM Plex Mono','Jost',ui-monospace,monospace;font-size:11px;line-height:14px;font-weight:500;letter-spacing:.04em;text-transform:none;text-decoration:none;white-space:nowrap;background:#14110F;color:#F6F1E7!important;border:1px solid #F6F1E7}
+.rti:hover{background:#F6F1E7;color:#14110F!important}
+.rti:focus-visible{outline:2px solid #E2B552;outline-offset:2px}
+/* a cover: in the empty margin beside the ruler */
+.cover>.rti{position:absolute;right:20px;bottom:14px;writing-mode:vertical-rl;padding:10px 9px}
+@media (max-width:719px){.cover>.rti{right:0;border-right:0}}
+/* a framed picture: in its corner */
+.tte-plate{position:relative}
+.tte-plate>.rti{position:absolute;right:0;bottom:0;padding:8px 10px;border-width:1px 0 0 1px}
+/* an ordinary page: under the picture */
+.fig-rti{display:inline-block;padding:14px 16px;margin-top:10px}
 </style>
 </head>
 <body>
@@ -108,6 +120,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <p>One site that holds an issue still long enough to judge it. Free to join. No ads, no sponsors, no trackers.</p>
 <a class="btn mono" href="#signup">Sign up</a>
 </div>
+<a class="rti" href="replace-this-image/#join">Replace this image</a>
 </aside>
 
 <main class="reader">
@@ -129,7 +142,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <p>On 22 January 2017, asked on <em>Meet the Press</em> why the new White House press secretary, Sean Spicer, had given false figures for the inauguration crowd, Kellyanne Conway answered that he had given <strong>&ldquo;alternative facts.&rdquo;</strong></p>
 <p>In September 2024 the U.S. Justice Department unsealed an indictment of two employees of RT, the Russian state broadcaster. According to the indictment, they moved nearly ten million dollars through shell companies to a Tennessee media company that paid well-known right-wing streamers for videos, and <strong>never told the audience where the money came from</strong>. News reports matched the company to Tenet Media, which closed days later. The streamers said they did not know, and the indictment does not accuse them of a crime.</p>
 <p>On the other side of the aisle, several of the largest left-leaning political podcasts are made by people who worked in a Democratic White House. Pod Save America, the flagship of Crooked Media, <strong>is hosted by four former Obama staffers</strong>, among them a former White House communications director. That is disclosed and legal. It is also a take from inside the building.</p>
-<p>Put those together and you have the take economy: a market in which being believed pays, where some of the loudest voices are paid to say what they say, and where the rest of us cannot tell a paid narrative from an honest one at the speed it arrives. The volume itself does the work. When everything is contested, nothing can be checked, and a voter who cannot check anything cannot tell which party or which representative is actually on their side.</p>
+<p>These are a few examples from the Take Economy: a market in which being believed by a large enough audience is the only qualification to &ldquo;set up shop.&rdquo; The market for paid influence has existed for centuries. Algorithmic placement and targeting have changed what is possible. Because voters indicate their preferences through what they watch, read, or listen to, it is now possible to &ldquo;surround them&rdquo; with messaging that starts as simple bias confirmation and evolves into radicalization. Reality for those in an algorithmic media ecosystem can look nothing like what those outside that &ldquo;bubble&rdquo; experience. Sadly, once radicalized, civil discourse is lost. TheTakeEconomy.com will present both sides of the Takes offered by Politicians and media personalities. There will be no effort to spin the narrative. The facts will be verified; statements will include citations and links so you can see for yourself. A moderated chat will allow people who recognize the clear and present danger of a political class that is no longer responsive to the electorate who &ldquo;hired them&rdquo; to coalesce around shared values and common-sense legislative agendas. No coercion, full transparency.</p>
 <p class="srcs">Sources: <a href="https://www.nytimes.com/2004/10/17/magazine/faith-certainty-and-the-presidency-of-george-w-bush.html">Ron Suskind, &ldquo;Faith, Certainty and the Presidency of George W. Bush,&rdquo; The New York Times Magazine, 17 October 2004</a> &middot; <a href="https://www.nbcnews.com/meet-the-press/video/kellyanne-conway-sean-spice-shared-alternative-facts-in-trump-s-crowd-size-149455941738">NBC News, Meet the Press, 22 January 2017</a> &middot; <a href="https://www.justice.gov/usao-sdny/pr/two-rt-employees-indicted-covertly-funding-and-directing-us-company-published">U.S. Department of Justice press release, 4 September 2024</a> and <a href="https://www.npr.org/2024/09/05/nx-s1-5100829/russia-election-influencers-youtube">NPR, 5 September 2024</a> &middot; <a href="https://www.cjr.org/politics/crooked_media_trump.php">Columbia Journalism Review, 13 January 2017</a>.</p>
 
 <hr class="rule">
@@ -141,24 +154,26 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <h2 id="what-join-means">What &ldquo;join&rdquo; means</h2>
 <p>Membership is free and always will be. It grows in steps, and we say which step is real today.</p>
 <div class="ladder">
-<div class="rung"><span class="when">Now</span><div><b>You hear when something changes</b><p>A note when a new magazine opens, and when a take you have read is updated or corrected. That is all a membership does today, and we will not use your address for anything else.</p><span class="st">Available</span></div></div>
+<div class="rung"><span class="when">Now</span><div><b>You hear when something changes</b><p>You pick what we send: a note when the chat opens, a note for each new take, or everything, which adds corrections and new magazines. That is all a membership does today, and we will not use your address for anything else.</p><span class="st">Available</span></div></div>
 <div class="rung"><span class="when">Next</span><div><b>A calm place to talk it through</b><p>A moderated, nonpartisan chat tied to each take, for the moment a finding or an opinion on this site challenges what you thought. Ask, be answered with sources, and leave with whatever you came for. Kind by rule, not by luck.</p><span class="st">Under development</span></div></div>
 <div class="rung"><span class="when">Later</span><div><b>Your own takes, and a hand on the moderation</b><p>Members who have taken part, posted with sources and been straight with others will be able to publish their own takes here and, in time, help moderate the chats. Standing is earned by what you post, never bought.</p><span class="st">Planned</span></div></div>
 </div>
 
 <hr class="rule">
 <h2 id="signup">Sign up</h2>
-<p>Fill in what you like and press the button. It opens an email in your own email app, addressed to the publisher, for you to read and send. This page sends and stores nothing by itself: no sign-in, no cookies, no trackers.</p>
+<p>Fill in what you like and press the button. It opens an email in your own email app, addressed to the publisher, for you to read and send. This page sends and stores nothing by itself: no sign-in, no cookies, no trackers. We use your address only to send what you picked.</p>
 <form class="form" id="join-form" novalidate>
 <fieldset>
-<legend>I&rsquo;d like to</legend>
-<label class="opt"><input type="radio" name="want" value="hear when a new magazine opens or a take is updated" checked> Hear when a new magazine opens or a take is updated</label>
-<label class="opt"><input type="radio" name="want" value="hear about updates and help build the site"> Hear about updates, and help build the site</label>
+<legend>Pick one</legend>
+<label class="opt"><input type="radio" name="want" id="chat" value="Please tell me when the chat opens." data-subject="tell me when the chat opens"> Tell me when the chat opens</label>
+<label class="opt"><input type="radio" name="want" value="Please send me new takes." data-subject="send me new takes" checked> Send me new takes</label>
+<label class="opt"><input type="radio" name="want" value="Please send me everything: new takes, corrections, new magazines and the chat opening." data-subject="send me everything"> Send me everything: new takes, corrections, new magazines and the chat opening</label>
 </fieldset>
+<label class="opt"><input type="checkbox" name="help" value="I’d also like to help build the site."> I&rsquo;d also like to help build the site</label>
 <label class="field">Name (optional)<input type="text" name="name" autocomplete="name"></label>
 <label class="field">City and state (optional)<input type="text" name="place" autocomplete="address-level2"></label>
 <button type="submit" class="btn mono">Write my sign-up email</button>
-<p class="note">No email app? Write to <a href="mailto:cmattis@signalpointmedia.com">cmattis@signalpointmedia.com</a> with the subject &ldquo;The Take Economy: keep me posted.&rdquo;</p>
+<p class="note">No email app? Write to <a id="to" href="mailto:participate@thetakeeconomy.com">participate@thetakeeconomy.com</a> and say which one you picked.</p>
 </form>
 
 <hr class="rule">
@@ -184,6 +199,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 </div>
 <div class="card">
 <span class="k mono">What has been done</span>
+<div class="log"><span class="d">30 DEC</span><span>Sign-up now has three choices, each with its own subject line. The last paragraph of &ldquo;How we got here&rdquo; is new.</span></div>
 <div class="log"><span class="d">12 DEC</span><span>Join page written; four claims in the introduction checked at their sources.</span></div>
 </div>
 <div class="card">
@@ -196,15 +212,18 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 
 </div>
 <script>
+if (location.hash === '#chat') document.getElementById('chat').checked = true;
 document.getElementById('join-form').addEventListener('submit', function (e) {
   e.preventDefault();
   var f = e.target;
-  var want = f.querySelector('input[name="want"]:checked').value;
-  var lines = ['Hi,', '', 'I’d like to ' + want + '.', ''];
-  if (f.name.value.trim()) lines.push('Name: ' + f.name.value.trim());
-  if (f.place.value.trim()) lines.push('City and state: ' + f.place.value.trim());
-  var subject = want.indexOf('help') > -1 ? 'The Take Economy: keep me posted, and I’d like to help' : 'The Take Economy: keep me posted';
-  window.location.href = 'mailto:cmattis@signalpointmedia.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+  var want = f.querySelector('input[name="want"]:checked');
+  var lines = ['Hi,', '', want.value];
+  if (f.elements.help.checked) lines.push(f.elements.help.value);
+  lines.push('');
+  if (f.elements.name.value.trim()) lines.push('Name: ' + f.elements.name.value.trim());
+  if (f.elements.place.value.trim()) lines.push('City and state: ' + f.elements.place.value.trim());
+  var subject = 'The Take Economy: ' + want.dataset.subject;
+  window.location.href = document.getElementById('to').href + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
 });
 </script>
 </body>

@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "usa-today-yahoo-rubio-call-2026-12-29",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Rubio tells Castro's grandson US wants deal, warns of more strikes",
+    "author": [
+      {
+        "literal": "Francesca Chambers, USA TODAY"
+      }
+    ],
+    "container-title": "USA TODAY, on Yahoo News",
+    "URL": "https://www.yahoo.com/news/politics/articles/rubio-tells-castros-grandson-us-232027867.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "USA TODAY, on Yahoo News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.yahoo.com/news/politics/articles/rubio-tells-castros-grandson-us-232027867.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Rubio tells Castro's grandson US wants deal, warns of more strikes",
+      "restated": "Headline of a report, citing an unnamed source, on a brief December 28, 2026 call between Secretary of State Marco Rubio and Raúl Guillermo Rodríguez Castro.",
+      "keywords": [
+        "Marco Rubio",
+        "Raúl Guillermo Rodríguez Castro"
+      ]
+    }
+  ]
+}

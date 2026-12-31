@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "miami-herald-yahoo-imminent-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Military leaders and experts say it's unlikely Cuba weapons posed imminent threat - Miami Herald, on Yahoo News",
+    "author": [
+      {
+        "literal": "Claire Healy, Ana Claudia Chacin, Miami Herald"
+      }
+    ],
+    "container-title": "Miami Herald, on Yahoo News",
+    "URL": "https://www.yahoo.com/news/politics/articles/military-leaders-experts-unlikely-cuba-004245036.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Miami Herald, on Yahoo News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.yahoo.com/news/politics/articles/military-leaders-experts-unlikely-cuba-004245036.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "that an imminent threat is not the standard required for the president to launch an attack against another country,",
+      "restated": "Quotes Rep. Jim Himes (CT), in a MeidasTouch interview, on what Secretary of State Marco Rubio said on the December 28 call with leaders of Congress.",
+      "keywords": [
+        "Jim Himes",
+        "Marco Rubio",
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "public evidence that Cuba was about to attack the U.S.",
+      "restated": "Quotes David Deptula, a retired Air Force lieutenant general, who saw none.",
+      "keywords": [
+        "David Deptula"
+      ]
+    }
+  ]
+}

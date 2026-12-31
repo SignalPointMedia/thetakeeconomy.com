@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "id": "crs-lsb11232-aumf-2024-09-30",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "report",
+    "title": "The Declare War Clause, Part 3: Authorizations for Use of Military Force and Debate over Initiating Military Action",
+    "author": [
+      {
+        "literal": "Steve P. Mulligan, Congressional Research Service"
+      }
+    ],
+    "container-title": "Congressional Research Service",
+    "URL": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11232/LSB11232.2.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Read through a page reader, as a saved copy, December 29, 2026. Colin Mattis opened the PDF on December 30, 2026 and confirmed that it supports the claim."
+  },
+  "deliverer": {
+    "name": "Congressional Research Service",
+    "kind": "other"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.congress.gov/crs_external_products/LSB/PDF/LSB11232/LSB11232.2.pdf"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Congress has, on various occasions, enacted what have become known as authorizations for the use of military force, which permit the President to use United States military forces in pursuit of set objectives",
+      "restated": "Says that Congress enacts authorizations for the use of military force and that they permit the President to use U.S. military forces.",
+      "keywords": [
+        "AUMF",
+        "Congress"
+      ]
+    }
+  ]
+}

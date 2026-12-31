@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "x-mike-lee-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "post",
+    "title": "Post on X",
+    "author": [
+      {
+        "literal": "Senator Mike Lee"
+      }
+    ],
+    "container-title": "X",
+    "URL": "https://x.com/BasedMikeLee/status/2137452304794288635",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Senator Mike Lee",
+    "kind": "elected"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://x.com/BasedMikeLee/status/2137452304794288635"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Looking forward to being briefed soon on why these airstrikes were necessary, how long they’re likely to continue, and why no AUMF or declaration of war was sought from Congress.",
+      "restated": "Sen. Mike Lee (UT) posts on X on December 28, 2026 about being briefed on the airstrikes.",
+      "keywords": [
+        "Mike Lee",
+        "briefed"
+      ]
+    }
+  ]
+}

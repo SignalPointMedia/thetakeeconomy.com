@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "the-hill-yahoo-cuba-drones-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "Experts divided on Trump claims about Cuban drones",
+    "author": [
+      {
+        "literal": "Filip Timotija, The Hill"
+      }
+    ],
+    "container-title": "The Hill, on Yahoo News",
+    "URL": "https://www.yahoo.com/news/politics/articles/experts-divided-trump-claims-cuban-235442384.html",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "The Hill, on Yahoo News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://www.yahoo.com/news/politics/articles/experts-divided-trump-claims-cuban-235442384.html"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "it can easily reach the U.S.",
+      "restated": "Quotes Darin Gaub, a retired Army lieutenant colonel, on the drones in the photos.",
+      "keywords": [
+        "Darin Gaub",
+        "drone range"
+      ]
+    }
+  ]
+}

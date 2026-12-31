@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "x-chuck-schumer-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "post",
+    "title": "Post on X",
+    "author": [
+      {
+        "literal": "Senator Chuck Schumer"
+      }
+    ],
+    "container-title": "X",
+    "URL": "https://x.com/SenSchumer/status/2137642248988729779",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Senator Chuck Schumer",
+    "kind": "elected"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://x.com/SenSchumer/status/2137642248988729779"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "In a one-hour call, no one from the Trump Administration could point to a shred of any direct or imminent threat to the US or our interests",
+      "restated": "Sen. Chuck Schumer (NY) posts this on X.",
+      "keywords": [
+        "Chuck Schumer",
+        "imminent threat"
+      ]
+    }
+  ]
+}

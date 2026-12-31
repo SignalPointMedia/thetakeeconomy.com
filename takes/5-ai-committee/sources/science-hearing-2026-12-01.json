@@ -1,0 +1,53 @@
+{
+  "record_version": "0.1",
+  "id": "science-hearing-2026-12-01",
+  "take": {
+    "issue": 5,
+    "phase": "claim"
+  },
+  "csl": {
+    "type": "hearing",
+    "title": "Research and Technology Subcommittee Hearing - Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery",
+    "author": [
+      {
+        "literal": "House Committee on Science, Space, and Technology"
+      }
+    ],
+    "publisher": "science.house.gov",
+    "URL": "https://science.house.gov/2026/12/research-and-technology-subcommittee-hearing-innovation-at-work",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "House Committee on Science, Space, and Technology",
+    "kind": "other",
+    "paid_delivery": false
+  },
+  "appearance": {
+    "format": "text",
+    "platform": "science.house.gov",
+    "url": "https://science.house.gov/2026/12/research-and-technology-subcommittee-hearing-innovation-at-work"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "restated": "The Subcommittee on Research and Technology lists its hearing on AI, held December 1, 2026."
+    }
+  ]
+}

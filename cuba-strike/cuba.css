@@ -1,0 +1,46 @@
+/* Cuba only: the whole poster on the cover, the longer title, and tighter text on the smallest phones. Everything else is /dossier/dossier.css. */
+q{quotes:none}q::before,q::after{content:none}
+.tte-plate.poster>img{object-fit:contain;object-position:center;aspect-ratio:auto}
+.tte-plate.poster{min-height:0}
+.show.cv .tte-plate a{color:inherit}
+.tell h1.long{font-size:calc(clamp(32px,3.5vw,54px)*var(--fs,1));line-height:1}
+.view .tte-box__statement.sm{font-size:21px;line-height:1.24}
+.tte-cover.type .tte-cover__body{justify-content:center}
+.tte-cover.type .tte-coverline.big7{display:block!important;font-size:clamp(72px,11vw,150px)}
+.ppl .qt{margin:0;font-size:16.5px;line-height:1.4}
+.ttl{font-size:14.5px!important}
+.flag{border-left:3px solid var(--miltos);padding-left:8px}
+@media (max-width:879px),(max-aspect-ratio:11/10){
+.tell h1.long{font-size:calc(31px*var(--fs,1))}
+.view .tte-box__statement.sm{font-size:18px;line-height:1.2}
+.tte-plate.poster>figcaption{display:none}
+.show.cv .tte-cover.type .tte-cover__words{display:flex}.tte-cover.type .tte-coverline.big7{font-size:64px}
+}
+@media (max-width:879px) and (max-height:699px){.tte-cover.type .tte-deck{display:none}}
+/* the smallest screens: set tighter before anything more is left out */
+.view.c4 .ev:not(.fk){gap:5px}.view.c4 .ev:not(.fk)>.ld{font-size:14.5px;line-height:1.28}
+.view.c4 .ev .tte-box{padding:4px 10px;gap:2px}.view.c4 .ev .tte-box p{font-size:14px;line-height:1.28}
+.view.c4 .e5>:not(.kx){display:none!important}
+.view.c4>.mid>.tte-box .tte-facts{display:none}
+.view.c4>.mid>.tte-box .tte-box__statement{font-size:17px;line-height:1.2}
+.view.c4>.mid>.tte-box p:not(.tte-box__statement):not(.src){font-size:15px;line-height:1.3}
+.view.c4>.mid>.tte-box .src{font-size:13.5px;line-height:1.3}
+.view.c4 .tte-take{padding:3px 10px;gap:4px}.view.c4 .tte-take__claim{font-size:14.5px;line-height:1.28}
+
+.view.c4 .tte-take__claim.lng{font-size:13.5px;line-height:1.22}
+.view.c4 .tte-take:has(.lng){padding:1px 10px;gap:2px}
+/* the fact that answers a statement, right under it */
+.ans{margin:0;padding-left:9px;border-left:3px solid var(--miltos);font-size:15.5px;line-height:1.38}
+.view.c4>.mid>.tte-box p.ans{font-size:13px;line-height:1.24}.view.c4>.mid>.tte-box:has(.ans){gap:4px;padding-top:6px;padding-bottom:6px}.view.c4>.mid>.tte-box:has(.ans) .tte-box__statement{font-size:15px;line-height:1.18}
+/* short texts on the smallest phones: a touch tighter. The long one is cut there and its button stays, as the fact-check says */
+.view.c4 .mid>p.kx{font-size:14.5px;line-height:1.3}
+@media (max-width:879px) and (max-height:699px){.view.c4 .mid>p.kx.tall{display:none!important}}
+/* the short answer on a clip card: shown where the whole one has to go */
+.ans.sh{display:none}.view.c3 .ans.sh{display:block;font-size:14px;line-height:1.3}
+@media (max-width:879px) and (max-height:699px){.view .ans.sh{display:none!important}}
+/* a few pixels of room for the lower half of pages 3 to 5 on the smallest phones */
+@media (max-width:879px) and (max-height:699px){.tell h2{line-height:1.02}}
+#over .ans.sh{display:none!important}
+/* page 2: the line that started the take, larger than a clip's words where there is room */
+.view .tte-take.first .say{font-size:clamp(26px,2.3vw,38px);line-height:1.12}
+@media (max-width:879px),(max-aspect-ratio:11/10){.view .tte-take.first .say{font-size:20px;line-height:1.15}.view.c4 .tte-take.first .say{font-size:16px;line-height:1.15}.view.c4 .tte-take.first .ans{font-size:13px;line-height:1.24}}

@@ -1,0 +1,55 @@
+{
+  "record_version": "0.1",
+  "id": "townhall-trump-iranian-drones-2026-07-13",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "webpage",
+    "title": "Iranian Drones in Cuba? Here's What Trump Knows. - Townhall",
+    "author": [
+      {
+        "literal": "Cameron Arcand"
+      }
+    ],
+    "container-title": "Townhall",
+    "URL": "https://townhall.com/news/cameron-arcand/2026/07/13/trump-reveals-hes-looking-into-reports-of-iranian-drones-in-cuba-n2679367",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          13
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "Townhall",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://townhall.com/news/cameron-arcand/2026/07/13/trump-reveals-hes-looking-into-reports-of-iranian-drones-in-cuba-n2679367"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Well, if they do have that, and they might very well have that, we'll take care of it",
+      "restated": "Quotes President Donald Trump, asked about Iranian drones in Cuba.",
+      "keywords": [
+        "Donald Trump",
+        "Iranian drones"
+      ]
+    }
+  ]
+}

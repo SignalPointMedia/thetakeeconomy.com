@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "id": "abc-news-congress-reaction-cuba-2026-12-28",
+  "take": {
+    "issue": 8
+  },
+  "csl": {
+    "type": "article-newspaper",
+    "title": "'Reckless warmongering': Congress demands answers on Cuba strikes - ABC News",
+    "author": [
+      {
+        "literal": "Meredith Deliso, ABC News"
+      }
+    ],
+    "container-title": "ABC News",
+    "URL": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  "deliverer": {
+    "name": "ABC News",
+    "kind": "news-outlet"
+  },
+  "appearance": {
+    "format": "text",
+    "url": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370"
+  },
+  "assertions": [
+    {
+      "id": "A1",
+      "verbatim": "Congress did not authorize this. No imminent threat existed, and now it appears from this statement that the goal is regime change,",
+      "restated": "Quotes Rep. Thomas Massie of Kentucky, on X.",
+      "keywords": [
+        "Thomas Massie",
+        "imminent threat"
+      ]
+    },
+    {
+      "id": "A2",
+      "verbatim": "In a one-hour call, no one from the Trump Administration could point to a shred of any direct or imminent threat to the US or our interests.",
+      "restated": "Quotes Sen. Chuck Schumer of New York, on X.",
+      "keywords": [
+        "Chuck Schumer",
+        "imminent threat"
+      ]
+    }
+  ]
+}

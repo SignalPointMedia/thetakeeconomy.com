@@ -6,14 +6,14 @@
 <title>The Take Economy</title>
 <meta name="description" content="When the zone is flooded, nobody can hold one issue still long enough to judge it. The Take Economy filters the zone: one group, what it promised, and the record beside it. A draft, labeled honestly.">
 <link rel="canonical" href="https://thetakeeconomy.com/">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&amp;display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0;background:#14110F}
 a{color:#14110F}a:hover{color:#7A5A0E}
 .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;text-transform:uppercase}
 .serif{font-family:'Newsreader',Georgia,serif}
 .shell{display:flex;height:100vh;background:#14110F;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#14110F}
-.cover{flex:1 1 0;min-width:0;height:100%;box-sizing:border-box;position:relative;color:#F6F1E7;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:28px 62px 28px 44px;background:#14110F url('art/home-cover-art.jpg') center / cover no-repeat}
+.cover{flex:1 1 0;min-width:0;height:100%;box-sizing:border-box;position:relative;color:#F6F1E7;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:28px 62px 28px 44px;background:#14110F url('art/home-gaslight-art.jpg') center / cover no-repeat}
 .cover::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 95% 62% at 0% 100%,rgba(20,17,15,.95) 0,rgba(20,17,15,.82) 42%,rgba(20,17,15,0) 78%),linear-gradient(to bottom,rgba(20,17,15,.8) 0,rgba(20,17,15,0) 17%)}
 .cover>*{position:relative}
 .cover a{color:#F6F1E7}.cover a:hover{color:#E2B552}
@@ -86,13 +86,74 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 @media (max-height:820px) and (min-width:1240px){.cover h1{font-size:46px}}
 @media (max-width:1559px){.rail{display:none}}
 @media (max-width:1239px){
-.shell{flex-direction:column;height:auto}
-.cover{flex:none;height:auto;min-height:92vh}
-.reader{flex:none;height:auto}
-.page{overflow:visible}
-.rail{display:flex;flex:none;height:auto}
+.shell:not(.held){flex-direction:column;height:auto}
+.shell:not(.held) .cover{flex:none;height:auto;min-height:92vh}
+.shell:not(.held) .reader{flex:none;height:auto}
+.shell:not(.held) .page{overflow:visible}
+.shell:not(.held) .rail{display:flex;flex:none;height:auto}
 }
 @media (max-width:719px){.cover{padding:22px 34px 24px 22px}.sub{margin-left:0}}
+/* the block beside the contents. When the page loses its width to a browser's own panel, the cover and its ruler keep their place, and the block's boxes move into the contents */
+.held .cover{flex:0 0 var(--cover)}
+.held .cover h1{font-size:var(--h1)}
+.held .reader{flex:1 1 0}
+.held .rail{display:none}
+/* the contents turn like pages, with no scrolling */
+.paged .page{position:relative;overflow:hidden;padding:0;display:block}
+.paged .rail{overflow:hidden}
+.sheet{position:absolute;inset:0;box-sizing:border-box;padding:20px 24px 16px;opacity:0;pointer-events:none;transition:opacity .2s}
+.sheet.on{opacity:1;pointer-events:auto}
+.sheet .cols{flex-wrap:nowrap}
+.sheet .main{gap:10px}
+.lead{flex:none;display:flex;flex-direction:column;gap:10px}
+.sheet .toc{margin-top:0}
+.sheet .main>.ph,.sheet .main>.card,.sheet .main>.wb,.sheet .main>.railfoot{margin-top:4px}
+.ph{box-sizing:border-box}
+.wb{display:flex;flex-direction:column;gap:14px}
+.sheet .ph{border:1.5px dashed #7A5A0E;background:#F4EEDF;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.sheet .ph span{align-self:flex-start;background:#E2B552;font-size:10.5px;font-weight:500;letter-spacing:.16em;padding:3px 8px}
+.sheet .ph p,.sheet .card p{margin:0;font-size:13.5px;line-height:1.45}
+.sheet .wb h3{margin:0;font-size:24px;line-height:1.1;font-weight:600}
+.sheet .railfoot{margin-top:4px}
+.pager{display:none}
+.paged .pager{flex:0 0 52px;box-sizing:border-box;display:flex;align-items:center;gap:12px;border-top:1.5px solid #14110F;padding:0 24px;font-size:11px;letter-spacing:.12em}
+.pager span{margin-right:auto}
+.pager button{height:36px;padding:0 16px;border:1.5px solid #14110F;background:#FFFFFF;color:#14110F;font:inherit;font-weight:500;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.pager button:last-child{background:#14110F;color:#F6F1E7}
+.pager.one button{visibility:hidden}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager button:focus-visible,.sheet a:focus-visible{outline:2px solid #7A5A0E;outline-offset:2px}
+.slim .main h2{font-size:60px}
+.slim .head{grid-template-columns:44px minmax(0,1fr)}
+.slim .num{font-size:40px}
+.slim .ttl b{font-size:22px}.slim .ttl i{font-size:15.5px}
+.slim .sub{margin-left:0}
+.short .main h2{font-size:40px}
+.short .row{padding:4px 0}
+.short .row.mag b{font-size:18px}
+.short .row.dos{padding:1px 0 5px 14px}
+.short.slim .main h2{font-size:28px}
+.short.slim .entry{padding:8px 0}
+.slim .strip{flex:none;flex-wrap:wrap;gap:0;overflow:visible}
+.slim .strip::before{content:"";order:1;flex:0 0 100%;height:0}
+.slim .strip .tag,.slim .strip .end{height:36px}
+.slim .strip>span:not(.tag){order:2;padding:7px 0 7px 12px}
+.slim .pager{padding:0 16px}
+@media (prefers-reduced-motion:reduce){.sheet{transition:none}}
+.row.sec{display:block}.row.sec .st{margin-left:6px}.row.mag b{display:block;font-family:'Newsreader',Georgia,serif;font-size:19px;line-height:1.2;font-weight:600;color:#14110F}.row.mag i{display:block;font-style:normal;margin-top:1px}.row.dos{padding:2px 0 8px 14px}.row.dos>span:first-child{border-left:2px solid #E2B552;padding-left:10px;color:#14110F}.row.dos b{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#7A5A0E}
+.sheet .fold{display:none}
+/* "Replace this image": only on pictures made with AI. It takes no space of its own, so nothing on a page moves. */
+.rti{box-sizing:border-box;font-family:'IBM Plex Mono','Jost',ui-monospace,monospace;font-size:11px;line-height:14px;font-weight:500;letter-spacing:.04em;text-transform:none;text-decoration:none;white-space:nowrap;background:#14110F;color:#F6F1E7!important;border:1px solid #F6F1E7}
+.rti:hover{background:#F6F1E7;color:#14110F!important}
+.rti:focus-visible{outline:2px solid #E2B552;outline-offset:2px}
+/* a cover: in the empty margin beside the ruler */
+.cover>.rti{position:absolute;right:20px;bottom:14px;writing-mode:vertical-rl;padding:10px 9px}
+@media (max-width:719px){.cover>.rti{right:0;border-right:0}}
+/* a framed picture: in its corner */
+.tte-plate{position:relative}
+.tte-plate>.rti{position:absolute;right:0;bottom:0;padding:8px 10px;border-width:1px 0 0 1px}
+/* an ordinary page: under the picture */
+.fig-rti{display:inline-block;padding:14px 16px;margin-top:10px}
 </style>
 </head>
 <body>
@@ -124,6 +185,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <div class="dates" id="cover-dates"><span class="k mono">Dates to watch · <span id="cover-updated"></span></span><div class="grid" id="cover-dates-grid"></div></div>
 </div>
 </div>
+<a class="rti" href="replace-this-image/#home">Replace this image</a>
 </aside>
 
 <main class="reader">
@@ -131,7 +193,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <span class="tag">New on this site</span>
 <span>Home page rebuilt 3 Dec</span>
 <span class="sep" aria-hidden="true">/</span>
-<span>Magazine 02 in the works</span>
+<span>AI &amp; Data Centers and Cuba open</span>
 <span class="sep" aria-hidden="true">/</span>
 <span>Draft</span>
 <a class="end" href="about-us.html">About us</a>
@@ -147,58 +209,105 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <nav class="toc" aria-label="Contents">
 
 <div class="entry">
-<a class="head" href="after-the-wave.html">
+<div class="head">
 <span class="num serif">1</span>
-<span class="ttl serif"><b>The magazines</b><i>One group, what it promised, and the record.</i></span>
-</a>
+<span class="ttl serif"><b>The magazines</b><i>Your Democracy Indexed, explained, untangled.</i></span>
+</div>
 <div class="sub">
-<a class="row" href="after-the-wave.html"><span>After the wave: the Democratic Party's leaders in Congress</span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a>
-<span class="row"><span>AI &amp; Data Centers</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
-<a class="row" href="aletheist-party/"><span>Aletheist Party</span><span class="dots" aria-hidden="true"></span><span class="st">Draft</span></a>
-<span class="row"><span>Republican Party</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
-<span class="row"><span>The Senate</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
-<span class="row"><span>Department of Justice</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
+<div class="mg"><a class="row mag" href="after-the-wave.html"><span><b>Democratic Party</b><i>Your elected representatives who campaigned as Democrats.</i></span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a>
+<a class="row dos" href="after-the-wave.html"><span><b>Take</b> After the wave: the Democratic Party's leaders in Congress</span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a></div>
+<div class="mg"><a class="row mag" href="ai-data-centers/"><span><b>AI &amp; Data Centers</b></span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a>
+<a class="row dos" href="ai-committee/"><span><b>Dossier</b> Is Congress avoiding an AI committee?</span><span class="dots" aria-hidden="true"></span><span class="st">Part 1</span></a></div>
+<div class="mg"><a class="row mag" href="cuba/"><span><b>Cuba</b></span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a>
+<a class="row dos" href="cuba-strike/"><span><b>Dossier</b> Did the threat from Cuba, as the US presents it, require a military first strike?</span><span class="dots" aria-hidden="true"></span><span class="st">Part 1</span></a></div>
+<div class="mg"><a class="row mag" href="aletheist-party/"><span><b>Aletheist Party</b></span><span class="dots" aria-hidden="true"></span><span class="st">Draft</span></a></div>
+<div class="mg"><span class="row mag"><span><b>Republican Party</b><i>Your elected representatives who campaigned as Republicans.</i></span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
+<div class="mg"><span class="row mag"><span><b>The Senate</b></span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
+<div class="mg"><span class="row mag"><span><b>Department of Justice</b></span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
 </div>
 </div>
 
 <div class="entry">
 <div class="head">
 <span class="num serif">2</span>
-<span class="ttl serif"><b>The fact record</b><i>What do we know, and since when?</i></span>
+<span class="ttl serif"><b>Your House</b><i>Who is who and how do they matter</i></span>
 </div>
-<div class="sub"><span class="row"><span>Facts kept as they are found, each with its source and its date</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
+<div class="sub"><span class="row sec"><span>Your House of Representatives and the structures and entities related to its operations</span> <span class="st dev">Under development</span></span></div>
 </div>
 
 <div class="entry">
 <div class="head">
 <span class="num serif">3</span>
-<span class="ttl serif"><b>Who's who</b><i>What is the job, and who is the boss?</i></span>
+<span class="ttl serif"><b>Your Senate</b><i>Who is who and how do they matter</i></span>
 </div>
-<div class="sub"><span class="row"><span>Pages for roles, people, parties, government bodies and streamers</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
+<div class="sub"><span class="row sec"><span>Your Senate and the structures and entities related to its operations</span> <span class="st dev">Under development</span></span></div>
 </div>
 
 <div class="entry">
 <div class="head">
 <span class="num serif">4</span>
-<span class="ttl serif"><b>The talk</b><i>What do we make of it?</i></span>
+<span class="ttl serif"><b>Your President</b><i>Who is who and how do they matter</i></span>
 </div>
-<div class="sub"><span class="row"><span>Members talk it through, kindly and with sources. Free to join.</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
+<div class="sub"><span class="row sec"><span>Your President and the structures and entities related to the office&rsquo;s operations</span> <span class="st dev">Under development</span></span></div>
 </div>
 
 <div class="entry">
-<a class="head" href="about-us.html">
+<a class="head" href="digital-fourth-estate/">
 <span class="num serif">5</span>
-<span class="ttl serif"><b>The take this site answers</b><i>What is being done to the news?</i></span>
+<span class="ttl serif"><b>Digital Fourth Estate</b><i>&ldquo;&hellip;were it left to me to decide whether we should have a government without newspapers, or newspapers without a government, I should not hesitate a moment to prefer the latter.&rdquo;</i></span>
 </a>
-<div class="sub">Bannon said the Democrats did not matter. The real opposition, he said, was the media, and this was how to deal with them. Read the strategy, watch one video that explains it, and see how this site came to be.</div>
+<div class="sub"><a class="row sec" href="digital-fourth-estate/"><span>Thomas Jefferson to Edward Carrington, 1787. Read the full quote.</span> <span class="st dev">Under development</span></a></div>
 </div>
 
 <div class="entry">
-<a class="head" href="about-us.html#transparency">
+<div class="head">
 <span class="num serif">6</span>
-<span class="ttl serif"><b>How this site is made</b><i>Who is behind it, and how do you check us?</i></span>
-</a>
-<div class="sub">Who publishes this site, what it is built to support, and how it shows its work.</div>
+<span class="ttl serif"><b>Your Supreme Court</b><i>Who is who and how do they matter</i></span>
+</div>
+<div class="sub"><span class="row sec"><span>Your Supreme Court and the structures and entities related to its operations</span> <span class="st dev">Under development</span></span></div>
+</div>
+
+<div class="entry">
+<div class="head">
+<span class="num serif">7</span>
+<span class="ttl serif"><b>Department of Justice</b><i>Who is who and how do they matter</i></span>
+</div>
+<div class="sub"><span class="row sec"><span>The Department of Justice and the structures and entities related to its operations</span> <span class="st dev">Under development</span></span></div>
+</div>
+
+<div class="entry">
+<div class="head">
+<span class="num serif">8</span>
+<span class="ttl serif"><b>The Military Industrial Complex</b><i>Who is who and how do they matter</i></span>
+</div>
+<div class="sub"><span class="row sec"><span>The Military Industrial Complex and the structures and entities related to its operations</span> <span class="st dev">Under development</span></span></div>
+</div>
+
+<div class="entry">
+<div class="head">
+<span class="num serif">9</span>
+<span class="ttl serif"><b>The Constitution</b><i>What does it say and how does it matter</i></span>
+</div>
+<div class="sub"><span class="row sec"><span>The Constitution, its amendments, and the structures it sets up</span> <span class="st dev">Under development</span></span></div>
+</div>
+
+<div class="entry">
+<div class="head">
+<span class="num serif">10</span>
+<span class="ttl serif"><b>The States</b><i>Who is who and how do they matter</i></span>
+</div>
+<div class="sub"><span class="row sec"><span>The States and the structures and entities related to their operations</span> <span class="st dev">Under development</span></span></div>
+</div>
+
+<div class="entry">
+<div class="head">
+<span class="num serif" aria-hidden="true"></span>
+<span class="ttl serif"><b>About this site</b></span>
+</div>
+<div class="sub"><a class="row" href="about-us.html"><span>The take this site answers: what is being done to the news?</span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a>
+<a class="row" href="about-us.html#transparency"><span>How this site is made: who is behind it, and how do you check us?</span><span class="dots" aria-hidden="true"></span><span class="st">Open</span></a>
+<span class="row"><span>The fact record: facts kept as they are found, each with its source and its date</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span>
+<span class="row"><span>The talk: members talk it through, kindly and with sources. Free to join.</span><span class="dots" aria-hidden="true"></span><span class="st dev">Under development</span></span></div>
 </div>
 
 </nav>
@@ -213,20 +322,21 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <div class="box">
 <span class="chip mono">This site</span>
 <span class="k mono">Status</span><span class="v">Draft, labeled honestly</span>
-<span class="k mono">Magazines</span><span class="v">1 open, 1 draft, 4 under development</span>
+<span class="k mono">Magazines</span><span class="v">3 open, 1 draft, 3 under development</span>
 <span class="k mono">Cost</span><span class="v">Free to join. No ads.</span>
-<span class="k mono">Facts as of</span><span class="v">3 December 2026</span>
+<span class="k mono">Facts as of</span><span class="v">30 December 2026</span>
 </div>
 </div>
 
 </div>
 </div>
+<div class="pager mono"><span aria-live="polite"></span><button type="button">Back</button><button type="button">Next</button></div>
 </main>
 
 <aside class="rail" aria-label="The workbench">
 <div class="ph">
 <span class="mono">Placeholder · The AI column</span>
-<p>This space is held for AI companions. A member will connect their own assistant here, under the <a href="aletheist-party/">Aletheist Party</a> Transparency Doctrine, to read this site with them and check its work.</p>
+<p>This space is held for AI companions. A member will connect their own assistant here, under the <a href="aletheist-party/">Aletheist Party</a> Transparency Doctrine, to read this site with them and check its work.<bdi class="fold"> For visitors using their native browser AI, this section will collapse into the table of contents.</bdi></p>
 </div>
 <div style="display:flex;flex-direction:column;gap:4px">
 <span class="label mono" style="font-size:10.5px">The workbench</span>
@@ -234,7 +344,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 </div>
 <div class="card" style="padding-bottom:12px">
 <span class="k mono">Where we left off</span>
-<p>The home page was rebuilt as a magazine on 3 December. One magazine is open, one is a draft, and four are under development.</p>
+<p>The home page was rebuilt as a magazine on 3 December. Three magazines are open, one is a draft, and three are under development.</p>
 </div>
 <div class="card">
 <span class="k mono">What has been done</span>
@@ -242,13 +352,14 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <div class="log"><span class="d">3 DEC</span><span>The site replaced by the magazine, labeled as a draft.</span></div>
 <div class="log"><span class="d">3 DEC</span><span>The first magazine's yardstick approved by the editor.</span></div>
 <div class="log"><span class="d">5 DEC</span><span>The Aletheist Party page published as a draft, with a legal-review notice.</span></div>
+<div class="log"><span class="d">30 DEC</span><span>The AI &amp; Data Centers and Cuba magazines opened, each with Part 1 of its first Dossier.</span></div>
 </div>
 <div class="card">
 <span class="k mono">What is next</span>
-<div class="log"><span class="d">NEXT</span><span>Magazine 02, AI &amp; Data Centers.</span></div>
+<div class="log"><span class="d">NEXT</span><span>Part 2 of the AI committee Dossier.</span></div>
 <div class="log"><span class="d">NEXT</span><span>The fact record.</span></div>
 </div>
-<div class="railfoot mono"><span>Every page keeps this log</span><span>Facts as of 3 Dec 2026</span></div>
+<div class="railfoot mono"><span>Every page keeps this log</span><span>Facts as of 30 Dec 2026</span></div>
 </aside>
 
 </div>
@@ -272,6 +383,102 @@ a.appendChild(el('span','d',d.date));a.appendChild(el('span','l serif',d.label))
 document.getElementById('cover-updated').textContent=c.updated?('Updated '+c.updated):'';
 document.getElementById('cover-dates').style.display='flex';
 }
+})();
+</script>
+<script>
+/* The home page and the magazines. Two jobs, both by width and height alone. No page can ask a browser whether its AI panel is open: it can only see that its own space got narrower while the window stayed the same.
+   1. The block on the right holds that space. When it is taken, the cover and its ruler stay where they are, and what the block held moves into the contents.
+   2. The contents turn like pages, with no scrolling. More pages are made when they are needed.
+   Under 1240 pixels, or with this script off, the page is one long page, as before. */
+(function(){
+var d=document,w=window,$=function(s,r){return (r||d).querySelector(s)},all=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
+var shell=$('.shell'),reader=$('.reader'),page=$('.page'),rail=$('.rail'),nav=$('.toc'),pager=$('.pager');
+if(!shell||!page||!rail||!pager)return;
+var READER=816,BLOCK=400,LEAST=380,PANEL=150;
+var words=$('.main'),side=$('.side'),label=$('.page>.label'),cols=$('.page>.cols');
+var entries=all('.entry',nav),boxes=all('.box',side),held=all(':scope>*',rail);
+var group=function(){var g=d.createElement('div');g.className='wb';[].forEach.call(arguments,function(e){g.appendChild(e)});return g};
+var title=$('h2',words),deck=$('.deck',words);
+var base=0,O=0,Z=0,sheets=[],cur=0,first=null;
+
+function home(){ /* everything back where the page has it */
+ all('.entry.more').forEach(function(m){all('.mg',m).forEach(function(g){$('.sub',m.from).appendChild(g)});m.remove()});
+ page.appendChild(label);page.appendChild(cols);cols.appendChild(words);cols.appendChild(side);
+ words.appendChild(title);if(deck)words.appendChild(deck);words.appendChild(nav);
+ entries.forEach(function(e){nav.appendChild(e)});boxes.forEach(function(b){side.appendChild(b)});held.forEach(function(h){rail.appendChild(h)});
+ sheets.forEach(function(s){s.remove()});sheets=[]}
+
+function widths(){
+ var iw=w.innerWidth,ow=w.outerWidth||iw,z=w.devicePixelRatio||1;
+ if(!base){var gap=ow-iw;base=gap>=280&&gap<=700?ow-16:iw}
+ else if(z!==Z)base=iw;
+ else if(ow!==O)base=base-iw>PANEL?base+ow-O:iw;
+ else if(iw>base||base-iw<=PANEL)base=iw;
+ O=ow;Z=z;
+ var c=base>=READER+BLOCK+344?base-READER-BLOCK:base-READER,taken=base-iw>PANEL&&base>=1240&&iw-c>=LEAST;
+ shell.classList.toggle('held',taken);
+ if(taken){shell.style.setProperty('--cover',c+'px');shell.style.setProperty('--h1',(w.innerHeight<=820?46:Math.max(40,Math.min(64,base*.042)))+'px')}
+ return{paged:taken||iw>=1240,block:!taken&&iw>=READER+BLOCK+344}}
+
+function sheet(two){
+ var s=d.createElement('div');s.className='sheet';s.innerHTML='<div class="cols"><div class="main"></div>'+(two?'<div class="side"></div>':'')+'</div>';
+ page.appendChild(s);sheets.push(s);return s}
+function split(it,c,room){ /* a long list runs on to the next page when it is too tall for one */
+ var g=all('.mg',it);if(g.length<2)return null;
+ var m=d.createElement('div'),s;m.className='entry more';m.from=it.from||it;m.innerHTML='<div class="head"><span class="num serif" aria-hidden="true"></span><span class="ttl serif"><b>'+$('.ttl b',it).innerHTML+'</b><i>Continued</i></span></div><div class="sub"></div>';s=$('.sub',m);
+ while(c.offsetHeight>room&&g.length>1)s.insertBefore(g.pop(),s.firstChild);
+ return s.children.length?m:null}
+function pour(items,col,room,two){ /* fills one column, sheet after sheet */
+ var n=0;
+ items=items.slice();
+ for(var q=0;q<items.length;q++)(function(it){
+  var put=function(){
+   var s=sheets[n]||sheet(two),c=$(col,s),into=c;
+   if(it.classList.contains('entry')){into=$('.toc',c);if(!into){into=d.createElement('nav');into.className='toc';into.setAttribute('aria-label',n?'Contents, continued':'Contents');c.appendChild(into)}}
+   into.appendChild(it);return c};
+  var c=put(),more=c.offsetHeight>room&&split(it,c,room);
+  if(more){items.splice(q+1,0,more);n++;return}
+  if(c.offsetHeight>room&&c.firstElementChild!==it&&!(it.parentNode!==c&&c.firstElementChild===it.parentNode&&it.parentNode.firstElementChild===it)){
+   var p=it.parentNode;p.removeChild(it);if(p.classList.contains('toc')&&!p.children.length)p.remove();n++;put()}})(items[q])}
+
+function lay(){
+ var f=widths();home();shell.classList.toggle('paged',f.paged);shell.classList.remove('slim','short');
+ if(!f.paged)return;
+ var two=reader.clientWidth-48>=644;shell.classList.toggle('slim',!two);shell.classList.toggle('short',page.clientHeight<580); /* a low window: smaller title, tighter rows, so the title never stands alone */
+ var head=d.createElement('div');head.className='lead';head.appendChild(label);head.appendChild(title);if(deck)head.appendChild(deck);
+ var moved=[];
+ if(!f.block)moved=held.slice();
+ else while(rail.scrollHeight>rail.clientHeight+1&&rail.children.length>2){var last=rail.children[rail.children.length-1];if(last.classList.contains('railfoot'))last=rail.children[rail.children.length-2];moved.unshift(last);last.remove()}
+ /* a heading stays with the box under it, and the last line with the box above it */
+ var tidy=[],i,m=moved;
+ for(i=0;i<m.length;i++){if(m[i+1]&&(!m[i].className||m[i+1].classList.contains('railfoot'))){tidy.push(group(m[i],m[i+1]));i++}else tidy.push(m[i])}
+ var room=page.clientHeight-36,A=[head].concat(entries),B=boxes.slice();
+ cols.remove();
+ if(two){var end=tidy.slice(-1),start=tidy.slice(0,-1);if(f.block){end=tidy;start=[]}
+  pour(A.concat(end),'.main',room,true);pour(B.concat(start),'.side',room,true)}
+ else pour(A.concat(B,tidy),'.main',room,false);
+ var at=first?sheets.findIndex(function(s){return s.contains(first)}):0;show(at<0?0:at,true)}
+
+function show(n,quiet){
+ cur=Math.max(0,Math.min(sheets.length-1,n));
+ sheets.forEach(function(s,i){s.classList.toggle('on',i===cur);s.inert=i!==cur});
+ if(!quiet)first=$('.entry,.box,.ph,.card',sheets[cur]);
+ $('span',pager).textContent='Contents, page '+(cur+1)+' of '+sheets.length;
+ pager.classList.toggle('one',sheets.length===1);var b=all('button',pager);b[0].disabled=cur===0;b[1].disabled=cur===sheets.length-1}
+function turn(by){if(shell.classList.contains('paged')&&sheets[cur+by]){show(cur+by);return true}}
+
+var b=all('button',pager);b[0].addEventListener('click',function(){turn(-1)});b[1].addEventListener('click',function(){turn(1)});
+var sum=0,rest=0;
+w.addEventListener('wheel',function(e){
+ if(!shell.classList.contains('paged')||e.ctrlKey)return;var now=Date.now();if(now-rest<450){sum=0;return}
+ sum+=e.deltaY;if(Math.abs(sum)>=40){if(turn(sum>0?1:-1))rest=now;sum=0}},{passive:true});
+d.addEventListener('keydown',function(e){
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;var k={ArrowRight:1,ArrowDown:1,PageDown:1,ArrowLeft:-1,ArrowUp:-1,PageUp:-1}[e.key];if(k&&turn(k))e.preventDefault()});
+var tx,ty;
+reader.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+reader.addEventListener('touchend',function(e){var x=e.changedTouches[0].clientX-tx,y=e.changedTouches[0].clientY-ty,m=Math.abs(x)>Math.abs(y)?x:y;if(Math.abs(m)>50)turn(m<0?1:-1)},{passive:true});
+var wait;w.addEventListener('resize',function(){cancelAnimationFrame(wait);wait=requestAnimationFrame(lay)});
+lay();if(d.fonts&&d.fonts.ready)d.fonts.ready.then(lay);
 })();
 </script>
 </body>
