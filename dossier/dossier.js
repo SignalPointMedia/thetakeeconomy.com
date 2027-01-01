@@ -1,4 +1,4 @@
-/* The Dossier: how its pages turn, fit and open. Shared by every Dossier and magazine page. No storage. No network, but for one case: a button marked data-a="embed" loads another site's own embed, and only when a reader presses it (Charter C-34). */
+/* The Dossier: how its pages turn, fit and open. Shared by every Dossier and magazine page. No storage. No network, but for two cases: a button marked data-a="embed" loads another site's own embed, and a clip card loads YouTube's player. Both load only when a reader presses (Charter C-34). */
 /* The Take Economy: helpers. One classic script; assigns window.TTE. No imports, no network.
    TTE.cells(text, cols)      the cells of a stoichedon grid, as an array of strings ("" is an empty cell)
    TTE.markup(text, cols)     the same as the inner HTML of a .tte-nameplate
@@ -172,6 +172,17 @@ function embed(b){const d=b.dataset,box=$('#o-view'),[w0,w1]=d.w.split(',').map(
  $('.top span',box).textContent='From '+d.from;$('h2',box).textContent=d.title;const l=$('a',box);l.href=d.link;l.textContent='Open it on '+d.from;
  sheet('o-view',b);const e=$('.emb',box),room=e.clientWidth||w1,w=Math.max(w0,Math.min(w1,Math.floor(room))),h=Math.round(h0+(h1-h0)*(w-w0)/(w1-w0||1)),z=Math.min(1,room/w);
  e.style.height=Math.ceil(h*z)+'px';const f=document.createElement('iframe');f.title=d.title;f.width=w;f.height=h;f.style.transform='scale('+z+')';f.referrerPolicy='strict-origin-when-cross-origin';f.src=d.src.replace('{w}',w);e.append(f)}
+/* a clip plays on this page, in YouTube's own player, once it is pressed. The link still opens YouTube with scripts off, or with a key held down */
+function clip(a){const m=a.href.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/);if(!m)return false;
+ const t=+(a.href.match(/[?&]t=(\d+)/)||[0,0])[1],go=a.matches('.clipbox__card')?$('.clipbox__go a',a.closest('.clipbox')):a,n=+((go.getAttribute('aria-label')||'').match(/(\d+) seconds/)||[0,0])[1],
+  mm=s=>(s>=3600?Math.floor(s/3600)+':'+String(Math.floor(s%3600/60)).padStart(2,'0'):Math.floor(s/60))+':'+String(s%60).padStart(2,'0'),
+  card=a.closest('.tte-take'),claim=card&&$('.tte-take__claim',card),by=over.contains(a)?from:a,title=$('.clipbox img',card||a.closest('.view')).alt.replace(/^.*portrait of /,''),box=$('#o-view');
+ box.innerHTML='<div class="top"><span class="tte-label tte-label--sm">From YouTube</span><button class="tte-btn tte-btn--line" type="button" data-a="close">Close</button></div><h2></h2><div class="tube"></div><p class="src"></p><p class="src">If nothing plays here, <a class="tte-link" target="_blank" rel="noopener">open it on YouTube</a>.</p>';
+ $('h2',box).textContent=title;$('.src',box).textContent=$('.clipbox__words b',a.closest('.clipbox')).textContent+'. '+(n?'This clip runs from '+mm(t)+' to '+mm(t+n)+'.':t?'Starts at '+mm(t)+'.':'The full recording.');
+ $('.src a',box).href=a.href;if(claim&&t){const q=claim.cloneNode(true);q.className='tte-take__claim';box.insertBefore(q,box.lastChild)}
+ sheet('o-view',by);const f=document.createElement('iframe');f.title=title+', on YouTube';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+ f.src='https://www.youtube-nocookie.com/embed/'+m[1]+'?autoplay=1&playsinline=1&rel=0'+(t?'&start='+t:'')+(n?'&end='+(t+n):'');$('.tube',box).append(f);return true}
+stage.addEventListener('click',e=>{const a=e.target.closest('.clipbox a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;if(clip(a))e.preventDefault()});
 /* Home and a magazine have a cover in Show, so their button opens the whole of Tell */
 function rest(by){const t=T[cur],box=$('#o-view');box.innerHTML='<div class="top"><span class="tte-label tte-label--sm"></span><button class="tte-btn tte-btn--line" type="button" data-a="close">Close</button></div><h2></h2>';$('.top span',box).textContent=$('.foot .tte-label',t).textContent;$('h2',box).textContent=$('h1',t).textContent;
  [...gone(t),...t.firstElementChild.children].forEach(e=>{if(e.matches('.tte-label,h1,.row,.foot'))return;const c=e.cloneNode(true);[c,...$$('*',c)].forEach(x=>x.classList.remove('t1','t2','t3'));box.append(c)});sheet('o-view',by)}
