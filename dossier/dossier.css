@@ -685,6 +685,9 @@ a.pick,a.tte-row,a.tte-btn{text-decoration:none!important}a.pick{color:inherit;b
 .found{display:flex;flex-direction:column;gap:8px}.found:empty{display:none}.found .tte-label{margin-top:4px}
 /* a post from another site, opened by a press */
 .ask{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.emb{overflow:hidden;background:var(--marble-raised)}.emb iframe{display:block;border:0;transform-origin:0 0;max-width:none}
+/* a clip, in YouTube's own player. On a phone it runs edge to edge, so that it is at least 200px tall */
+.tube{aspect-ratio:16/9;min-height:200px;background:var(--slate)}.tube iframe{display:block;width:100%;height:100%;min-height:200px;border:0}
+@media (max-width:599px){.tube{margin:0 -18px}}
 /* the smallest screens: set tighter before anything more is left out */
 .view.c4 .tte-take{padding:3px 10px;gap:4px}.view.c4 .tte-take__claim{font-size:14.5px;line-height:1.28}
 .tell.c3 .home .tte-contents__title{font-size:17px;line-height:1.15}.tell.c3 .home .tte-contents__num{font-size:26px}.tell.c3 .home .tte-contents__head{grid-template-columns:28px minmax(0,1fr)}
