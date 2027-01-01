@@ -117,6 +117,11 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 .tte-plate>.rti{position:absolute;right:0;bottom:0;padding:8px 10px;border-width:1px 0 0 1px}
 /* an ordinary page: under the picture */
 .fig-rti{display:inline-block;padding:14px 16px;margin-top:10px}
+.video .still{flex:0 0 auto;width:270px;max-width:100%}
+.video .still .play{position:relative;height:auto;justify-content:flex-start;gap:2px;padding:490px 12px 14px;background:#14110F url("art/flood-the-zone-art.jpg") top/100% auto no-repeat}
+.video .still .play svg{position:absolute;left:50%;top:240px;margin:-36px 0 0 -36px;background:rgba(20,17,15,.72);border-radius:50%}
+.video .still iframe{display:block;max-width:100%}
+.video .still iframe+.rti{display:none}
 </style>
 </head>
 <body>
@@ -163,7 +168,7 @@ a{color:#14110F}a:hover{color:#7A5A0E}
 <p style="font-size:13px">Source: <a href="https://www.bloomberg.com/view/articles/2018-02-09/has-anyone-seen-the-president">Michael Lewis, &ldquo;Has Anyone Seen the President?&rdquo;, Bloomberg, 9 February 2018</a>. Figure: <a href="https://www.congress.gov/crs-product/IF12899">Congressional Research Service, report IF12899, 16 November 2026</a>, citing BCG.</p>
 
 <div class="video">
-<a class="play" id="play" href="https://www.youtube.com/watch?v=M15hFLbTPCo" data-v="M15hFLbTPCo" data-t="Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works"><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#FFFFFF" stroke-width="2"/><path d="M26 20l20 12-20 12z" fill="#FFFFFF"/></svg><b>Play the video</b><span>It loads from YouTube when you press.</span></a>
+<div class="still"><a class="play" id="play" href="https://www.youtube.com/watch?v=M15hFLbTPCo" data-v="M15hFLbTPCo" data-t="Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works"><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#FFFFFF" stroke-width="2"/><path d="M26 20l20 12-20 12z" fill="#FFFFFF"/></svg><b>Play the video</b><span>It loads from YouTube when you press.</span></a><a class="rti fig-rti" href="replace-this-image/#flood-the-zone">Replace this image</a></div>
 <div class="cap">
 <span class="label mono">One take on the strategy</span>
 <b>Why Bannon&rsquo;s &lsquo;Flood the Zone&rsquo; Strategy Works</b>
