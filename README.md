@@ -13,7 +13,8 @@ in `CNAME`.
 - `index.html`: the landing page.
 - `about-us.html`: who publishes The Take Economy and how it shows its work.
 - `after-the-wave.html`: Magazine 01, "After the wave", a draft.
-- `aletheist-party/`: the Aletheist Party page about the Transparency Pledge.
+- `aletheist-party/`: the Aletheist Party home page, how the platform supports independent representatives.
+- `aletheist-party/why-it-works/`: the page for members of Congress about the Transparency Pledge.
 - `prospectus/`: the Alethecratic Initiative capital prospectus.
 - `prospectus/join/`: the sign-up page.
 - `prospectus/workforce-ai-trust/`: the Workforce AI Trust draft charter.
