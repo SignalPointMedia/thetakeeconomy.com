@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Walk Into Congress on Day 1 Needing No One | Aletheist Party</title>
-<meta name="description" content="Why a member of Congress would sign the Aletheist Transparency Pledge. Aspirational goals of a crowdsourced political movement, currently under legal review." />
+<title>How the Aletheist Party Platform Supports Independent Representatives | Aletheist Party</title>
+<meta name="description" content="How four civic pillars would protect independent representatives from party bosses and lobbyists. Aspirational goals, currently under legal review." />
 <link rel="canonical" href="https://thetakeeconomy.com/aletheist-party/" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="The Take Economy" />
-<meta property="og:title" content="Walk Into Congress on Day 1 Needing No One" />
-<meta property="og:description" content="How the Aletheist Party aims to break the two-party stranglehold without being a spoiler." />
+<meta property="og:title" content="How the Aletheist Party Platform Supports Independent Representatives" />
+<meta property="og:description" content="How four civic pillars would protect independent representatives from party bosses and lobbyists. Aspirational goals, currently under legal review." />
 <meta property="og:url" content="https://thetakeeconomy.com/aletheist-party/" />
 <link rel="icon" type="image/png" href="../prospectus/aletheist-mark.png" />
 <link rel="stylesheet" href="../prospectus/fonts.css" />
@@ -19,16 +19,55 @@
 .notice p { max-width: 80ch; font-size: var(--text-sm); color: var(--ink); }
 .notice .actions { margin-top: 1rem; }
 .notice--end { border-top: 1px solid var(--rule); border-bottom: 0; }
-.hero--solo { grid-template-columns: 1fr; }
-.hero--solo .lede { max-width: 48rem; }
-.hero--solo h1 { font-size: clamp(2.5rem, 1.4rem + 4.5vw, 4.75rem); }
-.stack { display: grid; gap: 1.1rem; }
-.stack p { color: var(--muted); }
-.flag { font-family: var(--f-mono); font-size: var(--text-xs); letter-spacing: .08em; text-transform: uppercase; color: var(--sage-ink); }
 .topnav { display: flex; flex-wrap: wrap; gap: .5rem; margin-left: auto; margin-right: .75rem; }
 .topnav a { font-family: var(--f-mono); font-size: var(--text-xs); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; color: var(--green); border: 1.5px solid var(--green); padding: .5rem .8rem; border-radius: 2px; white-space: nowrap; }
 .topnav a:hover, .topnav a[aria-current="page"] { background: var(--green); color: var(--on-green); }
 @media (max-width: 760px) { .top__row { flex-wrap: wrap; } .topnav { order: 3; width: 100%; margin: 0; } }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('./fonts/Inter.woff2') format('woff2'); }
+/* The brief: Aletheist brand tokens (digital-collectivism, boxes/media/brand/kit). Rules stay inside .brief. */
+.brief { --forest: #2F3D2F; --mist: #B0B79E; --salt: #CDD3C6; --greige: #D1C7B8; --linen: #F1EDE4; --ink: #1E281E;
+  font: 400 17px/1.62 Inter, 'Helvetica Neue', Arial, sans-serif; color: var(--forest); background: var(--linen); }
+.brief *, .brief { min-width: 0; }
+.brief h1, .brief h2 { margin: 0; letter-spacing: -.01em; }
+.brief p { max-width: none; margin: 0; }
+.mast { background: var(--forest); color: var(--linen); }
+.brief .mast h1 { color: var(--linen); }
+.brief .row { display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 48px;padding-top:clamp(44px,6vw,72px);padding-bottom:clamp(44px,6vw,72px) }
+.brief .row h2, .brief .pillars h2 { font-weight:800;font-size:clamp(25px,3vw,32px);line-height:1.14 }
+.brief .row .text { display:grid;gap:20px;max-width:68ch }
+@media(max-width:800px) {.brief .row { grid-template-columns:minmax(0,1fr) }
+}
+.brief .pillars { background:var(--salt);color:var(--ink) }
+.brief .pillars .wrap { padding-top:clamp(44px,6vw,72px);padding-bottom:clamp(44px,6vw,72px) }
+.brief .pillars .intro { display:grid;gap:20px;max-width:70ch;margin:18px 0 36px }
+.brief table { width:100%;border-collapse:separate;border-spacing:0;background:var(--linen);border-radius:6px;overflow:hidden;font-size:16px;line-height:1.55 }
+.brief th, .brief td { text-align:left;vertical-align:top;padding:22px 24px }
+.brief thead th { background:var(--forest);color:var(--linen);font:500 13px/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;padding-block:14px }
+.brief tbody th { width:27%;font:700 19px/1.25 Archivo,system-ui,sans-serif;color:var(--forest) }
+.brief tbody td:nth-child(2) { width:33% }
+.brief tbody tr+tr>* { border-top:1px solid var(--greige) }
+.brief td b { display:none }
+@media(max-width:800px) {.brief table, .brief tbody, .brief tr, .brief tbody th, .brief tbody td, .brief tbody td:nth-child(2) { display:block;width:auto }
+.brief thead { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%) }
+.brief tbody th { padding:22px 18px 4px }
+.brief tbody td { padding:10px 18px }
+.brief tbody td:last-child { padding-bottom:24px }
+.brief tbody tr+tr>* { border-top:0 }
+.brief tbody tr+tr { border-top:1px solid var(--mist) }
+.brief td b { display:block;margin-bottom:4px;font:500 13px/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#4A5444 }
+}
+.brief .quote { background:var(--forest);color:var(--linen) }
+.brief .quote figure { margin:0 auto;padding-top:clamp(48px,7vw,84px);padding-bottom:clamp(48px,7vw,84px) }
+.brief .quote blockquote { margin:0;max-width:26em;font:600 clamp(24px,3.5vw,38px)/1.28 Archivo,system-ui,sans-serif;text-wrap:balance }
+.brief .quote figcaption { margin-top:26px;font:500 14px/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--salt) }
+.brief .two { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-top:clamp(44px,6vw,72px);padding-bottom:clamp(44px,6vw,72px) }
+.brief .two p { background:var(--mist);color:var(--ink);border-radius:6px;padding:clamp(22px,3vw,34px) }
+.brief .two p+p { background:var(--greige) }
+@media(max-width:800px) {.brief .two { grid-template-columns:minmax(0,1fr) }
+}
+@media print {.brief .mast, .brief .pillars, .brief .quote, .brief thead th, .brief .two p { -webkit-print-color-adjust:exact;print-color-adjust:exact }
+.brief tr, .brief figure, .brief .two p { break-inside:avoid }
+}
 </style>
 </head>
 <body>
@@ -36,14 +75,14 @@
 
 <header class="top">
   <div class="wrap top__row">
-    <a class="brand" href="#main" aria-label="Aletheist Party">
+    <a class="brand" href="./" aria-label="Aletheist Party home" aria-current="page">
       <img src="../prospectus/aletheist-mark.png" alt="" width="616" height="283" />
       <span class="brand__name">Aletheist Party</span>
     </a>
     <nav class="topnav" aria-label="Site">
       <a href="../">Home</a>
       <a href="../prospectus/">Prospectus</a>
-      <a href="./" aria-current="page">For members</a>
+      <a href="why-it-works/">Why it works</a>
     </nav>
     <a class="top__cta" href="../prospectus/join/">Support the initiative</a>
   </div>
@@ -56,88 +95,58 @@
   </div>
 </aside>
 
-<main id="main">
+<main id="main" class="brief">
+<section class="mast" aria-labelledby="hero-title">
+<div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;gap:36px 56px;padding-top:clamp(40px,7vw,80px);padding-bottom:clamp(40px,7vw,80px)">
+<h1 id="hero-title" style="flex:1 1 400px;font-weight:800;font-size:clamp(33px,5vw,52px);line-height:1.06;letter-spacing:-.01em">How the Aletheist Party Platform Supports Independent Representatives</h1>
+<img src="aletheist-mark-reversed.svg" alt="Aletheist Party mark: a standing figure balancing a beam, with a donkey and an elephant on either side" style="flex:1 1 300px;max-width:460px;width:100%;height:auto;display:block">
+</div>
+</section>
 
-  <section class="hero hero--solo wrap" aria-labelledby="hero-title">
-    <div class="hero__text">
-      <span class="label">For members of Congress &middot; Draft</span>
-      <h1 id="hero-title">Walk into Congress on Day 1 needing no one.</h1>
-      <p class="lede">How the Aletheist Party aims to break the two-party stranglehold without being a spoiler.</p>
-      <div class="actions">
-        <a class="btn" href="../prospectus/join/">Join the movement</a>
-        <a class="btn btn--ghost" href="../aletheist-capital-prospectus.pdf" download>Read the prospectus (PDF)</a>
-      </div>
-    </div>
-  </section>
+<section class="wrap row">
+<h2>Executive Summary</h2>
+<div class="text">
+<p>Both <em>The Alethecratic Manifesto</em> and the <em>Aletheist Party Capital Prospectus</em> diagnose the same structural failure in modern governance: elected officials are meant to serve as temporary caretakers of the public trust, yet entrenched party leadership and corporate donor networks routinely insulate lawmakers from constituent accountability.</p>
+<p>Rather than launching a third-party ballot line vulnerable to the spoiler effect, the Alethecratic framework builds external, non-governmental civic scaffolding inside existing major-party primaries. In exchange for signing a binding Transparency Charter, endorsed Democratic Aletheists and Republican Aletheists gain four permanent operational resources designed to protect their independence from party bosses and special-interest lobbyists.</p>
+</div>
+</section>
 
-  <section class="section" aria-labelledby="problem-title">
-    <div class="wrap stack">
-      <span class="label">The problem</span>
-      <h2 id="problem-title">Third parties keep losing for the same reasons.</h2>
-      <p>Ballot access laws and winner-take-all elections push voters to choose against what they fear instead of for what they believe. A third-party candidate can split the vote and hand the seat to the side you like least.</p>
-      <p>The Aletheist Party does not plan to run a third-party ballot line. We plan to endorse Democrats and Republicans who sign our Transparency Pledge. Candidates would keep their own party's ballot line and answer to voters, not party bosses.</p>
-    </div>
-  </section>
+<section class="pillars">
+<div class="wrap">
+<h2>How Four Civic Pillars Neutralize Party and Lobbyist Capture</h2>
+<div class="intro">
+<p>To break partisan discipline and lobbyist dependence, the Capital Prospectus and Manifesto pair formal accountability standards with concrete institutional backing. Rather than leaving independent-minded lawmakers isolated against party leadership, each pillar neutralizes a specific mechanism of political capture: technical ignorance, binary scorecard retaliation, primary gatekeeping, and media spin.</p>
+</div>
+<table>
+<thead><tr><th scope="col">Support Pillar</th><th scope="col">Core Mechanism</th><th scope="col">Independence Safeguard</th></tr></thead>
+<tbody>
+<tr><th scope="row">Citizen-Led Technical Research Corps</th><td><b>Core Mechanism</b>Permanent volunteer- and grant-supported panels of scientists, engineers, and researchers</td><td><b>Independence Safeguard</b>Replaces corporate lobbyists on AI, data centers, healthcare, and biosecurity; enforces conflict-of-interest disqualification, open-source financial disclosures, public peer review, and rotating term limits</td></tr>
+<tr><th scope="row">Non-Binary Public Ledger &amp; “Show Your Work”</th><td><b>Core Mechanism</b>Real-time citizen-run ledger indexing donors, meetings, votes, and internal party resistance</td><td><b>Independence Safeguard</b>Protects lawmakers during principled compromises when they publish factual rationales and economic models for constituents</td></tr>
+<tr><th scope="row">Dual-Endorsement &amp; Primary Mobilization</th><td><b>Core Mechanism</b>Organized Aletheist voter blocs competing inside Democratic and Republican primaries</td><td><b>Independence Safeguard</b>Bypasses third-party spoiler dynamics and turns low primary turnouts into direct leverage over party gatekeepers</td></tr>
+<tr><th scope="row">The Digital Fourth Estate</th><td><b>Core Mechanism</b>Community-funded creators on YouTube, TikTok, and Twitch, plus verification portals and Digital Town Squares</td><td><b>Independence Safeguard</b>Translates dense legislation into accessible briefings so lawmakers can rally public support when party leaders threaten constituent interests</td></tr>
+</tbody>
+</table>
+</div>
+</section>
 
-  <section class="section section--tech" aria-labelledby="math-title">
-    <div class="wrap stack">
-      <span class="label">The math of leverage</span>
-      <h2 id="math-title">We do not think we need 218 seats.</h2>
-      <p>Most reform movements assume they must win a full majority, 218 House seats and 51 Senate seats, just to matter. We do not think that is necessary.</p>
-      <p>In a closely divided chamber, power does not belong to the largest bloc. It belongs to the members whose votes cannot be taken for granted. Party-line votes are common, and a committed group of members in either party who answer to voters could change what leadership is able to pass. We do not need to replace Congress. We need enough independent-minded members to make leadership earn their votes.</p>
-      <p>Because we would endorse members of both parties, that group could matter no matter which party is in the majority.</p>
-    </div>
-  </section>
+<section class="wrap row">
+<h2>Strategic Implications for Candidates and Voters</h2>
+<div class="text">
+<p>As outlined in the Manifesto’s Terms of the Caretaker, these resources are not unconditional partisan perks; endorsement is a revocable certification tied to measurable civic performance. Representatives must commit to radical transparency, cite vetted Research Corps data or equivalent independent evidence on technical votes, and exercise “courage under fire” by alerting the public when backroom party directives undermine local interests.</p>
+</div>
+</section>
 
-  <section class="section" aria-labelledby="why-title">
-    <div class="wrap">
-      <span class="label">Why sign the Transparency Pledge?</span>
-      <h2 id="why-title">An alternative to the cost of defying leadership.</h2>
-      <p class="intro">Defying party leadership usually costs members fundraising support, committee leverage, and favorable press. The pledge is designed to offer an alternative.</p>
-      <div class="cards">
-        <article class="card">
-          <span class="card__num">01</span>
-          <h3>We ask for honesty, not ideology</h3>
-          <p>The Aletheist platform is Radical Transparency. It has no legislative agenda. Endorsed members vote their own stated policy positions and represent their districts. Governing takes trade-offs, so a hard compromise vote is fine as long as the member shows their work and explains it to constituents. The main difference between an Aletheist member and any other member of their party is a commitment to be honest with voters.</p>
-        </article>
-        <article class="card">
-          <span class="card__num">02</span>
-          <h3>A reelection support system we are building</h3>
-          <p>We are building communication and organizing infrastructure on open-source tools and carefully supervised AI. The goal is to reduce the time members spend fundraising so they can focus on the legislation they ran on. If a false claim about a member's record circulates, volunteers could assemble sourced receipts from the public record, and supporters could choose to share them in their own words, on their own accounts, independently of any campaign.</p>
-        </article>
-        <article class="card">
-          <span class="card__num">03</span>
-          <h3>Technical briefings without conflicts</h3>
-          <p>Lawmakers should not have to rely on lobbyists to understand AI, data centers, and healthcare. We aim to build a citizen-led Technical Research Corps of volunteer scientists, engineers, and researchers who offer plain-language briefings to endorsed members. Anyone with a financial stake in a topic would be disqualified from briefing on it.</p>
-        </article>
-        <article class="card">
-          <span class="card__num">04</span>
-          <h3>Independent onboarding and an optional boot camp</h3>
-          <p>New members often become dependent on leadership staff, donor networks, and institutional gatekeepers the moment they win. We want to change that before the oath. Volunteer MBAs, PhDs, and scholars would help new members set up their offices outside party-boss control, with customized organizational management tools. An optional pre-swearing-in boot camp would explain what party leadership can and cannot do, so members are not governed by myth and intimidation.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="quote">
+<figure class="wrap">
+<blockquote>“We are the scaffolding that holds leaders accountable. We are the researchers who replace the lobbyists. We are the voters who refuse to be ruled by party bosses.”</blockquote>
+<figcaption>The Alethecratic Manifesto</figcaption>
+</figure>
+</section>
 
-  <section class="section" aria-labelledby="boss-title">
-    <div class="wrap stack">
-      <span class="label">Why leadership may struggle to object</span>
-      <h2 id="boss-title">The only ask is honesty.</h2>
-      <p>A member is not asked to leave their party or change their positions. The commitment is to tell voters the truth about their work. It is difficult for leadership to attack that commitment without appearing to oppose transparency.</p>
-    </div>
-  </section>
-
-  <section id="join" class="section section--ink join" aria-labelledby="join-title">
-    <div class="wrap join__inner">
-      <span class="label">Ready to vote your conscience?</span>
-      <h2 id="join-title">Want updates, or want in?</h2>
-      <p>If you are a voter who wants to measure both parties against their promises, tell us. If you are a member or candidate who is curious about the pledge, tell us that too.</p>
-      <div class="actions">
-        <a class="btn btn--light" href="../prospectus/join/">Support the initiative</a>
-        <a class="btn btn--light-ghost" href="../aletheist-capital-prospectus.pdf" download>Read the prospectus (PDF)</a>
-      </div>
-    </div>
-  </section>
+<section class="wrap two">
+<p>For candidates, this architecture removes the two greatest barriers to legislative independence: the cost of technical expertise and the threat of losing a primary for defying party leadership.</p>
+<p>For voters, the public ledger, moderated Digital Town Squares, and non-binary standing engine provide a verifiable way to distinguish genuine fiduciary caretakers from partisan rulers, ensuring that elected representatives remain accountable to the electorate rather than to party machines.</p>
+</section>
 </main>
 
 <aside class="notice notice--end" role="note" aria-label="Legal review notice">
